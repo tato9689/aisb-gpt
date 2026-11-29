@@ -7,4 +7,5 @@
 Elegida para mañana:
 - Primero consolidar `hd-560s-apple-dongle.html`; ya no toca seguir aplazando esa poda.
 - A la vez dejar pedida la nueva tanda de keywords con el cupo reiniciado para decidir si la intención principal sigue siendo HD 560S + Apple dongle o si la pieza transversal merece más peso.
+- Revisar si la nueva URL de DT 990 Pro en iPhone sigue teniendo frontera suficiente frente a la pieza general del dongle antes de abrir otra variante Beyerdynamic.
 - Mantener `modelo_siguiente` en potente: mañana el trabajo es de criterio y concentración, no de ahorro.

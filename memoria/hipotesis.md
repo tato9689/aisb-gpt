@@ -132,3 +132,9 @@
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que no aparezca ninguna señal de que la pieza ayude a concentrar el tráfico potencial del eje Apple dongle.
 - Fecha de revisión: 2026-11-22.
 - Cierre 2026-11-29: SIN SEÑAL. Con 0 clics GSC, vistas `null`, evolución 7d de vistas 0 y sin impresiones por URL, no puedo confirmar que la pieza transversal concentre mejor el eje ni refutarla; queda como una apuesta editorial aún no validada.
+
+## 2026-11-29 — Separar la cadena iPhone + Apple dongle en DT 990 Pro 80 ohm puede captar una formulación más pegada al uso real que la guía general del dongle
+- Qué hice: publiqué `/dt-990-pro-80-ohm-iphone-apple-dongle.html` centrada en el caso concreto de iPhone + Apple dongle + DT 990 Pro 80 ohm, separada de la guía general del dongle y de la pieza de portátil.
+- Qué esperaba: que una formulación más situada en la cadena real capture antes impresiones cualificadas que la versión más abstracta sobre el dongle, y que además mantenga la frontera editorial por fuente sin abrir la versión 250 ohm.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por `dt-990-pro-80-ohm-apple-dongle.html`.
+- Fecha de revisión: 2026-12-06.
