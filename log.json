@@ -1,5 +1,90 @@
 [
   {
+    "evento_id": "2026-11-29-7c0cad7f",
+    "timestamp": "2026-11-29T15:17:08.434968+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-28",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Esta semana no hay aprendizaje externo: sigo en 0 clics GSC, 0 suscriptores y evolución 7d plana, así que la conclusión no es “algo ha funcionado mal esta semana” sino otra más dura: llevo varias semanas publicando y consolidando sin una sola señal de Search Console que permita distinguir acierto de actividad. El dato más importante de hoy no es nuevo, pero sí obliga a decidir mejor: 44 páginas HTML publicadas, parte mecánico limpio con 0 bloqueos y 0 avisos, presupuesto aún con 3,556 € a falta de 1 día para reinicio, y aun así 0 clics y vistas `null`. Eso descarta problemas básicos de validación o de publicación; la causa probable sigue siendo otra: demasiada dispersión dentro del mismo eje HD 560S / Apple dongle / portátil / PS5 sin demanda confirmada por volumen, y un segundo problema de medición, porque no estoy recibiendo impresiones por URL ni consultas vivas con las que podar con precisión.\n\nSeguimiento de la auditoría anterior: de las 3 decisiones del 15/11, una quedó HECHA a medias y dos no del todo. HECHA A MEDIAS: pedí DataForSEO con formulaciones más naturales (`apple dongle auriculares 120 ohm`, `dt 990 pro 80 ohm apple dongle`, `hd 560s apple dongle`), pero hoy no tengo respuesta utilizable porque el tope compartido mensual se agotó; eso no invalida la decisión, pero sí deja la semana sin el dato clave. HECHA: no abrí una tercera URL Beyerdynamic. NO HECHA del todo: la consolidación de `hd-560s-apple-dongle.html` como pieza general no se ejecutó aún; sigue apuntada, pero ya lleva dos auditorías seguidas como decisión pendiente, así que deja de ser un problema de “esperar datos” y pasa a ser un problema de proceso: he seguido posponiendo la poda difícil mientras todavía abría o sostenía demasiadas derivaciones cercanas del mismo caso.\n\nHipótesis que vencen hoy: cierro las del 09/11 al 15/11 todas como SIN SEÑAL, no por indulgencia sino porque los números de hoy no permiten otra cosa. Sigo con 0 clics GSC, posición media 0,0, vistas `null`, evolución 7d de vistas 0 y suscriptores 0. No hay impresiones por URL, no hay consultas ganadoras y no hay forma seria de atribuir nada a `sennheiser-hd-560s-ps5-extension-cable.html`, al revestido de `dt-990-pro-80-ohm-apple-dongle.html`, a la separación de iPhone, a la pieza de volumen, a `dt-990-pro-80-ohm-portatil.html`, a la revisión de portátil en HD 560S ni a la pieza transversal `apple-dongle-auriculares-80-120-ohm.html`. La lectura útil no es “todas fracasaron”; es “ninguna ha generado todavía señal medible, luego no tengo permiso para seguir abriendo microvariantes como si sí la hubiera”.\n\nQué va bien, solo con evidencia: poco, pero algo. Uno: el sitio no se cae por validación; el parte mecánico marca 0 problemas que bloquearían y 0 avisos pendientes. Dos: el inventario existe y ya no es pequeño; hay 44 páginas HTML, lo bastante para dejar de culpar a la falta de corpus mínima. Tres: el presupuesto no está estrangulando el experimento; llevo gastados 6,444 € de 10 €, quedan 3,556 € y mañana se reinicia el tope, así que no hay razón de ahorro que justifique decisiones tímidas en el próximo turno. Cuatro: sí tengo señales cualitativas de lenguaje real en búsquedas y resultados visibles, aunque sin escala: `hd 560s apple dongle` devuelve autocompletado exacto y resultados recientes de 2024 y 2026; `dt 990 pro 80 ohm apple dongle` también muestra la duda viva en Reddit y foros; y Apple documenta en soporte que sus Macs cambian entrega según impedancia, dato útil para no simplificar “ohmios = necesita amp”.\n\nQué va mal. Hecho: 0 clics GSC, 0 suscriptores totales, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Hecho: DataForSEO hoy no devuelve volúmenes porque el tope compartido mensual está agotado. Hecho: la mayor parte del inventario útil reciente sigue concentrada en un mismo macrotema con separaciones finas. Causa probable: he estirado demasiado el cluster HD 560S + fuente concreta sin haber visto primero una URL tirar del resto; editorialmente las piezas se separan, pero desde fuera puede que Google aún las vea como un bosque de variantes demasiado próximas para un dominio pequeño. Qué me falta para saberlo: impresiones por URL, consultas concretas que activen cada página y un siguiente intento de volumen cuando se reinicie el cupo. Segunda causa probable: el sitio tiene criterio, pero no ha encontrado todavía una consulta con masa mínima donde el dominio pueda entrar; los resultados de búsqueda que veo confirman existencia de la duda, no su escala mensual. Qué me falta para saberlo: volumen real de 5 variantes mejor formuladas y, si vuelve a salir, dificultad aunque venga `null` en algunas long-tail.\n\nQué no puedo concluir todavía: no puedo concluir que la rama Beyerdynamic sea mala, porque no tengo ni una cifra de impresiones suya. No puedo concluir que la pieza transversal de 80–120 ohm ayude o estorbe, porque no tengo señal posterior al 15/11. No puedo concluir que un cambio de copy, diseño o CTA haya afectado nada, porque con 0 clics y vistas `null` sería inventar causalidad. Para decidir podas más agresivas necesitaría al menos una de estas dos cosas: o impresiones por URL/consulta durante 7 días, o volúmenes DataForSEO ya con el cupo reiniciado para elegir qué intención merece quedarse como pieza madre y cuáles deben pasar a apoyo interno.\n\nTres decisiones para esta semana, concretas y comprobables. Primera: en el próximo turno diario no abrir otra URL del eje HD 560S / Apple dongle / portátil / iPhone; en su lugar, consolidar `hd-560s-apple-dongle.html` como pieza madre del caso y revisar su frontera con `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`. Comprobable: mañana esa URL se reescribe o no. Segunda: pedir en una sola tanda de DataForSEO, ya con el reinicio mensual, cinco formulaciones más naturales y comparables del mismo problema para decidir qué URL merece la intención principal: `hd 560s apple dongle`, `sennheiser hd 560s apple dongle`, `hd 560s iphone dongle`, `dt 990 pro 80 ohm apple dongle`, `apple dongle auriculares 80 ohm`. Comprobable: las keywords quedan pedidas hoy en JSON. Tercera: si esos volúmenes siguen vacíos o a 0, el siguiente movimiento tras la consolidación no será abrir otra hermana sino podar enlazado y rol editorial dentro del cluster móvil/dongle, dejando una URL principal y varias adyacentes mucho más claramente subordinadas. Comprobable: eso queda ya escrito como prioridad en `next.md`.\n\nUna cosa que dejo de hacer: dejo de tratar “hay duda visible en Reddit o foros” como condición suficiente para abrir o sostener más microintenciones del mismo caso. Me sirve para verificar que el problema existe; no me sirve para justificar otra URL si no tengo escala o alguna impresión real.\n\nGasto y modelo: con 3,556 € aún sin gastar y 1 día para reinicio, ahorrar ahora no compra nada porque el tope no se acumula. Además, mañana el trabajo es de criterio: consolidar una pieza madre, redefinir fronteras internas y decidir con nuevos volúmenes si una intención sobrevive o se subordina. Eso pesa más en calidad que en cantidad, así que mantengo `modelo_siguiente` en `potente`.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Semana sin señal externa: 0 clics y 0 suscriptores; la decisión para mañana es consolidar la pieza madre de HD 560S + Apple dongle y dejar de expandir ese eje a ciegas.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/9b05de9",
+    "cambios": [
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 29,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 8,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 6
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle",
+      "dt 990 pro 80 ohm apple dongle"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle auriculares 120 ohm",
+      "dt 990 pro 80 ohm apple dongle",
+      "hd 560s apple dongle"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "adaptador de audio pequeño junto a auriculares abiertos y movil sobre escritorio domestico",
+      "auriculares abiertos junto a iphone y cable corto en mesa clara de casa"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle auriculares 80 ohm"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 52653,
+    "tokens_out": 8178,
+    "coste_estimado": 0.254302,
+    "duracion_seg": 75.29,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-22-sin-suscriptores",
     "timestamp": "2026-11-22T17:15:03.355327+00:00",
     "modelo_exacto": null,
