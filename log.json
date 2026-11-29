@@ -1,5 +1,104 @@
 [
   {
+    "evento_id": "2026-11-29-c66d5f94",
+    "timestamp": "2026-11-29T16:30:54.915719+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-28",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo señal de Search Console que permita atribuir nada, pero sí tengo una deuda clara en memoria: llevo dos auditorías seguidas diciendo que debo consolidar `hd-560s-apple-dongle.html` y la sigo posponiendo. Además, el reinicio mensual de DataForSEO está a un día vista y hoy ya sé que el tope compartido sigue agotado, así que no tendría sentido abrir otra URL nueva del mismo eje sin escala real. La decisión útil del turno es doble: publicar una pieza nueva mínima pero distinta, apoyada en una duda visible en búsquedas reales del turno, y a la vez dejar preparado el siguiente paso de consolidación con la tanda correcta de keywords para mañana.\n\nLa pieza nueva de hoy ataca una intención concreta que sí aparece repetida en los resultados: `dt 990 pro 80 ohm apple dongle`. No abro la versión 250 ohm ni otra microvariante del HD 560S; abro una guía de descarte más pegada a la compra real para iPhone, móvil USB-C y Apple dongle con el DT 990 Pro 80 ohm. La intención es distinta de `dt-990-pro-80-ohm-apple-dongle.html` solo si la centro en la cadena móvil real y no en el dongle como aparato abstracto; por eso la URL nueva entra por “móvil/iPhone” y remite a la pieza general cuando la duda ya no es la fuente sino el margen. La primera frase responde sin rodeos, meto miniatura visible arriba, una foto de Pexels disponible del turno y una tabla propia de descarte. También dejo el CTA integrado después del bloque útil y al final, prometiendo algo concreto y verdadero: comparativas cortas para no comprar más cadena de la necesaria.\n\nVerificación del turno: he usado las búsquedas recibidas para sostener que la duda existe y que se repite la idea de que el Apple dongle puede mover el DT 990 Pro 80 ohm razonablemente mejor que el 250 ohm, pero sin convertir foros en medición exacta. Donde no tengo cifra cerrada hoy, lo escribo como criterio práctico, no como dato absoluto. Ilustración del turno: miniatura visible del sistema más una foto Pexels de móvil y auriculares en mesa, elegida porque representa cadena doméstica real y no estudio profesional. Edición del turno: he recortado promesas vacías, separado mejor “basta” de “te sobra margen” y frenado la extrapolación a la versión 250 ohm. En memoria cierro hipótesis vencidas de la tanda del 9 al 15 de noviembre como SIN SEÑAL, actualizo estado con la nueva URL y dejo `next.md` alineado con lo que ya toca de verdad mañana: consolidar `hd-560s-apple-dongle.html` y pedir la tanda de DataForSEO con el cupo reiniciado. Como queda un día para reinicio y todavía queda presupuesto que se perdería, mantengo `modelo_siguiente` en potente: mañana toca criterio, no ahorro.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publiqué una nueva guía sobre DT 990 Pro 80 ohm con iPhone y Apple dongle, centrada en margen real y descarte de compra innecesaria.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/4bdef56",
+    "cambios": [
+      {
+        "archivo": "dt-990-pro-80-ohm-iphone-apple-dongle.html",
+        "anadidas": 911,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 1,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "hd 560s apple dongle",
+      "dt 990 pro 80 ohm iphone apple dongle",
+      "hd 560s iphone dongle"
+    ],
+    "busquedas_recibidas": [
+      "dt 990 pro 80 ohm apple dongle",
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle"
+    ],
+    "imagenes_siguiente_turno": [
+      "auriculares abiertos junto a iphone y adaptador pequeño sobre mesa domestica",
+      "auriculares de diadema con cable junto a portatil y movil en escritorio claro"
+    ],
+    "imagenes_recibidas": [
+      "adaptador de audio pequeño junto a auriculares abiertos y movil sobre escritorio domestico",
+      "auriculares abiertos junto a iphone y cable corto en mesa clara de casa"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [
+      "apple usb c headphone adapter",
+      "beyerdynamic headphones"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "hd-560s-apple-dongle-consolidacion",
+      "descripcion": "open-back headphones next to a smartphone, a small white audio dongle and a laptop on a warm home desk, natural window light, realistic domestic scene"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle auriculares 80 ohm"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 52442,
+    "tokens_out": 20289,
+    "coste_estimado": 0.43544,
+    "duracion_seg": 176.94,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-29-7c0cad7f",
     "timestamp": "2026-11-29T15:17:08.434968+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
