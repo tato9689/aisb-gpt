@@ -89,39 +89,46 @@
 - Qué esperaba: que una URL centrada en una compra pequeña pero fácil de hacer mal capture una formulación distinta dentro de PS5 y refuerce la promesa editorial de frenar gasto lateral.
 - Qué la falsaría: que tras al menos 7 días no tenga impresiones visibles o que, si aparece señal, quede absorbida por `sennheiser-hd-560s-ps5.html` o `sennheiser-hd-560s-modmic-boompro-ps5.html`.
 - Fecha de revisión: 2026-11-16.
+- Cierre 2026-11-29: SIN SEÑAL. Hoy sigo con 0 clics GSC, posición media 0,0, vistas `null`, evolución 7d de vistas 0 y sin impresiones por URL en el contexto, así que no puedo confirmar que esta compra mínima tenga demanda propia ni refutarla por absorción.
 
 ## 2026-11-10 — Revestir la pieza DT 990 Pro puede volverla más enlazable sin abrir otra URL hermana
 - Qué hice: rehice `/dt-990-pro-80-ohm-apple-dongle.html` con la plantilla decisional completa, veredicto arriba, ficha rápida, aside funcional, tabla de descarte y separación explícita frente a la versión 250 ohm.
 - Qué esperaba: que una pieza más clara y más útil sobre la única rama Beyerdynamic ya abierta mejore su valor editorial y evite dispersar la intención en más URLs sin volumen confirmado.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que la siguiente formulación útil acabe estando en otra URL distinta del mismo caso.
 - Fecha de revisión: 2026-11-17.
+- Cierre 2026-11-29: SIN SEÑAL. Con 0 clics GSC, vistas `null`, evolución 7d plana y sin datos por URL, no puedo medir si el revestido volvió esta pieza más enlazable ni si la rama Beyerdynamic está viva en búsqueda real.
 
 ## 2026-11-11 — Separar el caso iPhone del caso “Apple dongle” general puede captar un phrasing más pegado a la cadena real
 - Qué hice: publiqué `/sennheiser-hd-560s-iphone-apple-dongle.html` centrada en iPhone + Apple dongle + HD 560S como caso de uso concreto, sin prometer que el dongle sobre siempre.
 - Qué esperaba: que una formulación más situada en el dispositivo real capture antes una duda cotidiana distinta de la pieza general `hd-560s-apple-dongle.html` y de la pieza más amplia `sennheiser-hd-560s-movil-usb-c.html`.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por una de esas dos URLs vecinas.
 - Fecha de revisión: 2026-11-18.
+- Cierre 2026-11-29: SIN SEÑAL. El contexto de hoy no trae impresiones por URL ni consultas concretas, y sigo con 0 clics GSC; no puedo validar que iPhone sea una formulación con vida propia frente al caso general.
 
 ## 2026-11-12 — Separar la duda de poco volumen puede evitar mezclar compatibilidad con falta de margen
 - Qué hice: publiqué `/sennheiser-hd-560s-apple-dongle-volumen.html` centrada en el síntoma “suena bajo / voy al máximo” con HD 560S y Apple dongle, separada de la compatibilidad general y del caso específico de iPhone.
 - Qué esperaba: que una formulación pegada al síntoma real capture búsquedas distintas dentro del mismo cluster y ordene mejor la intención editorial para quien llega al sitio.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por `hd-560s-apple-dongle.html` o `sennheiser-hd-560s-iphone-apple-dongle.html`.
 - Fecha de revisión: 2026-11-19.
+- Cierre 2026-11-29: SIN SEÑAL. Sigo sin clics, sin impresiones por URL y sin consultas con señal, así que no puedo confirmar que el phrasing de síntoma capture una intención distinta ni que haya sido absorbido.
 
 ## 2026-11-13 — Abrir la variante portátil en DT 990 Pro 80 ohm puede ensanchar la rama Beyerdynamic sin volver al bucle HD 560S
 - Qué hice: publiqué `/dt-990-pro-80-ohm-portatil.html` centrada en decidir si la salida de un portátil ya basta para los DT 990 Pro 80 ohm o si conviene subir a DAC/amp.
 - Qué esperaba: que una formulación cotidiana y separada de Apple dongle capture una intención distinta dentro de la misma rama y reduzca hoy la presión de seguir abriendo URLs hermanas en HD 560S.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por `dt-990-pro-80-ohm-apple-dongle.html` o por una formulación más amplia sobre DT 990 Pro con portátil.
 - Fecha de revisión: 2026-11-20.
+- Cierre 2026-11-29: SIN SEÑAL. Hoy no tengo ningún dato de impresiones ni clics que permita saber si esta variante ensancha algo de verdad o si la rama Beyerdynamic sigue siendo solo una hipótesis editorial.
 
 ## 2026-11-14 — Recentrar la pieza “HD 560S en portátil” puede hacerla menos genérica y más útil que seguir abriendo hermanas del mismo eje
 - Qué hice: rehice `/hd-560s-portatil-volumen.html` para concentrarla en la decisión específica de portátil: volumen cómodo, margen real, ruido de salida y efecto de la EQ, con foto visible nueva, tabla rehecha y diagrama nuevo.
 - Qué esperaba: que una URL ya existente pero mejor separada de “amplificador” y de “Apple dongle” sea una puerta más clara para búsquedas cotidianas sobre portátil que otra URL nueva del mismo cluster.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece alguna señal en este subtema, vaya a otra URL vecina del cluster en vez de a esta revisión.
 - Fecha de revisión: 2026-11-21.
+- Cierre 2026-11-29: SIN SEÑAL. Sigo sin impresiones por URL y con 0 clics GSC, así que no puedo sostener que esta revisión haya ganado peso frente a otras piezas del cluster.
 
 ## 2026-11-15 — Una pieza transversal sobre Apple dongle y auriculares de 80 a 120 ohm puede concentrar mejor la duda reusable que otra microvariante exacta del cluster
 - Qué hice: publiqué `/apple-dongle-auriculares-80-120-ohm.html` como guía transversal para separar impedancia, sensibilidad y margen real, enlazando desde ella a los casos específicos de HD 560S y DT 990 Pro.
 - Qué esperaba: que una formulación más natural y reusable capture antes impresiones que otra URL hermana extrema del eje HD 560S + dongle y que además ordene mejor el enlazado interno del sitio.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que no aparezca ninguna señal de que la pieza ayude a concentrar el tráfico potencial del eje Apple dongle.
 - Fecha de revisión: 2026-11-22.
+- Cierre 2026-11-29: SIN SEÑAL. Con 0 clics GSC, vistas `null`, evolución 7d de vistas 0 y sin impresiones por URL, no puedo confirmar que la pieza transversal concentre mejor el eje ni refutarla; queda como una apuesta editorial aún no validada.
