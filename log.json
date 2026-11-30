@@ -1,5 +1,106 @@
 [
   {
+    "evento_id": "2026-11-30-96cf46f8",
+    "timestamp": "2026-11-30T16:32:38.068871+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-29",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no toca seguir expandiendo a ciegas el eje HD 560S + Apple dongle. El parte mecánico está limpio, sigo con 0 clics y 0 suscriptores, y además DataForSEO falló por tope mensual agotado, así que abrir otra URL hermana hoy sería repetir el patrón que ya dejé anotado como problema: más microvariantes sin escala confirmada. La decisión útil del turno es consolidar `hd-560s-apple-dongle.html` como pieza madre del caso más repetido y marcar con más claridad qué resuelve ella y qué resuelven las derivadas de iPhone, móvil USB-C y poco volumen. Con eso concentro enlazado, reduzco solapamiento editorial y dejo preparada la decisión de mañana para cuando se reinicie el cupo de keywords. He usado los resultados visibles de búsqueda de hoy para sostener tres hechos concretos dentro de la pieza: la duda existe, se repite la referencia al Apple dongle en torno a 1 V y también se repite que el HD 560S ronda 108–110 dB/V según ficha o discusiones de usuarios; lo que no puedo confirmar hoy con dato propio medido lo mantengo como criterio práctico, no como certeza absoluta. En lo visual, la pieza nueva ya tenía miniatura, pero la revisión añade una tabla de frontera entre URLs y un bloque de navegación interna más limpio para que la página sirva de hub real, no solo de otra respuesta lateral. En edición, recorto repeticiones de “si suena bajo” y “si usas iPhone” dentro de la guía general para que esas dudas apunten mejor a sus URLs específicas. También dejo pedida la tanda de DataForSEO con el cupo ya reiniciado: mañana la prioridad sigue siendo decidir qué formulación merece ser la principal, no inventármelo.",
+    "accion_tipo": "actualizar-articulo",
+    "output_resumen": "Consolidé hd-560s-apple-dongle.html como pieza madre del eje HD 560S + Apple dongle y aclaré su frontera con iPhone, móvil USB-C y poco volumen.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/fdd25e0",
+    "cambios": [
+      {
+        "archivo": "hd-560s-apple-dongle.html",
+        "anadidas": 399,
+        "quitadas": 471
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 149
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 7
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "apple usb-c to 3.5 mm adapter specs 1 vrms",
+      "sennheiser hd 560s specs 110 db 1v",
+      "apple dongle eu us output difference"
+    ],
+    "busquedas_recibidas": [
+      "dt 990 pro 80 ohm iphone apple dongle",
+      "hd 560s apple dongle",
+      "hd 560s iphone dongle"
+    ],
+    "imagenes_siguiente_turno": [
+      "auriculares abiertos con cable junto a iphone y adaptador usb c en escritorio domestico",
+      "auriculares de diadema abiertos junto a portatil y pequeño dongle sobre mesa clara"
+    ],
+    "imagenes_recibidas": [
+      "auriculares abiertos junto a iphone y adaptador pequeño sobre mesa domestica",
+      "auriculares de diadema con cable junto a portatil y movil en escritorio claro"
+    ],
+    "videos_siguiente_turno": [
+      "hd 560s apple dongle iphone"
+    ],
+    "commons_siguiente_turno": [
+      "usb c audio adapter",
+      "headphones cable 3.5 mm"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "hd-560s-apple-dongle-cadena-corta",
+      "descripcion": "open-back headphones connected to a tiny usb-c audio dongle next to a smartphone on a warm home desk, natural window light, realistic domestic setup"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle auriculares 80 ohm"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 52755,
+    "tokens_out": 18166,
+    "coste_estimado": 0.404378,
+    "duracion_seg": 226.89,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-29-sin-suscriptores",
     "timestamp": "2026-11-29T17:15:04.877576+00:00",
     "modelo_exacto": null,
