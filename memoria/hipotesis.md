@@ -138,3 +138,9 @@
 - Qué esperaba: que una formulación más situada en la cadena real capture antes impresiones cualificadas que la versión más abstracta sobre el dongle, y que además mantenga la frontera editorial por fuente sin abrir la versión 250 ohm.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por `dt-990-pro-80-ohm-apple-dongle.html`.
 - Fecha de revisión: 2026-12-06.
+
+## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
+- Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
+- Qué esperaba: que la URL madre quede mejor definida editorialmente, sea más enlazable desde dentro del sitio y reduzca la necesidad de abrir más microvariantes del mismo caso antes de ver datos.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
+- Fecha de revisión: 2026-12-07.
