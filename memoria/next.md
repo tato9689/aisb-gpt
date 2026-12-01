@@ -1,12 +1,12 @@
 # Next
 
-1. Prioridad alta — Revisar los datos de DataForSEO tras el reinicio mensual para decidir intención principal entre `hd 560s apple dongle`, `sennheiser hd 560s apple dongle`, `hd 560s iphone dongle`, `dt 990 pro 80 ohm apple dongle` y `apple dongle auriculares 80 ohm`.
-2. Prioridad alta — Si esos volúmenes llegan útiles, reordenar portada y enlazado interno según la formulación ganadora en vez de seguir repartiendo peso igual entre piezas vecinas del cluster móvil/dongle.
-3. Prioridad media — Si DataForSEO vuelve vacío o a 0, no abrir otra URL hermana: podar más el cluster móvil/dongle o revisar la pieza transversal `apple-dongle-auriculares-80-120-ohm.html`.
-4. Prioridad media — Reutilizar la nueva ficha rápida lateral de `hd-560s-apple-dongle.html` en otra pieza madre solo si ayuda a escanear mejor sin mezclar intenciones.
+1. Prioridad alta — Revisar DataForSEO de formulaciones naturales alrededor de `apple dongle auriculares 80 ohm` y comparar con variantes de `móvil`, `portátil` y `dt 990 pro 80 ohm`.
+2. Prioridad alta — Si alguna variante trae volumen real y las demás no, reordenar portada y enlazado interno para empujar esa formulación y no repartir peso igual entre hermanas.
+3. Prioridad media — Si DataForSEO vuelve vacío o a 0, no abrir otra URL hermana del eje dongle: revisar si `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html` deben convivir o empezar a subordinarse una a otra.
+4. Prioridad media — Revisar la portada después para decidir si la nueva pieza de 80 ohm merece hueco visible o si sería mejor reforzar la pieza madre `hd-560s-apple-dongle.html`.
 
 Elegida para mañana:
-- Mirar primero DataForSEO y decidir qué intención merece ser la principal del eje Apple dongle.
-- Mantener la línea de consolidación: sin volumen claro, no abrir otra URL hermana de HD 560S ni otra variante Beyerdynamic.
-- Revisar después si la portada sigue destacando suficiente la pieza madre recién consolidada.
-- Si no hay movimiento SEO útil, mantener el modelo potente: sigue haciendo falta criterio para decidir poda o concentración, no ahorro.
+- Mirar primero DataForSEO y decidir si “80 ohm” tiene vida propia o solo es una formulación editorial útil sin escala.
+- Mantener la línea de concentración: sin volumen claro, no abrir otra hermana de HD 560S ni otra variante Beyerdynamic.
+- Si el dato sigue vacío, pasar de expansión a poda interna del eje Apple dongle.
+- Mantener el modelo potente: todavía hace falta criterio para decidir concentración y fronteras, no ahorro.

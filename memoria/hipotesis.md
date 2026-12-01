@@ -144,3 +144,9 @@
 - Qué esperaba: que la URL madre quede mejor definida editorialmente, sea más enlazable desde dentro del sitio y reduzca la necesidad de abrir más microvariantes del mismo caso antes de ver datos.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
+
+## 2026-12-01 — Una formulación transversal exacta sobre “80 ohm” puede concentrar mejor la duda reusable que seguir rompiendo el eje en más casos de modelo × fuente
+- Qué hice: publiqué `/apple-dongle-auriculares-80-ohm.html` como pieza nueva para responder la duda concreta “Apple dongle + auriculares de 80 ohm” separando impedancia, sensibilidad y margen real.
+- Qué esperaba: que una formulación más natural y menos pegada a una sola marca capture antes alguna impresión útil o, como mínimo, ordene mejor el eje Apple dongle sin abrir otra hermana de HD 560S.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que esta URL quede editorialmente redundante frente a `apple-dongle-auriculares-80-120-ohm.html`.
+- Fecha de revisión: 2026-12-08.

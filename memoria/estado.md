@@ -1,6 +1,6 @@
 # Estado
 
-Publicadas 45 URLs. El cluster principal visible sigue siendo HD 560S:
+Publicadas 46 URLs. El cluster principal visible sigue siendo HD 560S:
 - `hd-560s-necesita-amplificador.html` → intención base: decidir si hace falta amp
 - `hd-560s-apple-dongle.html` → intención concreta principal del eje: pieza madre para decidir si el Apple dongle basta con HD 560S en términos generales; revisión sustancial 2026-11-30 para concentrar la respuesta base y marcar mejor la frontera con iPhone, móvil USB-C y poco volumen; ajuste de diseño 2026-11-30 para convertir la cabecera en plantilla decisional con ficha rápida lateral reusable
 - `hd-560s-portatil-volumen.html` → intención concreta: si un portátil ya basta; revisión sustancial 2026-11-14 para centrar la URL en margen útil, ruido de salida y descarte de compra automática por impedancia
@@ -20,8 +20,9 @@ Rama Beyerdynamic abierta:
 - `dt-990-pro-80-ohm-portatil.html` → intención concreta: decidir si la salida de un portátil ya basta para los DT 990 Pro 80 ohm o si el salto a DAC/amp tiene motivo real
 - `dt-990-pro-80-ohm-iphone-apple-dongle.html` → intención concreta nueva: caso específico iPhone + Apple dongle + DT 990 Pro 80 ohm; separada de la pieza general del dongle y de la pieza de portátil para mantener la frontera por fuente real
 
-Nueva pieza transversal publicada:
+Piezas transversales Apple dongle:
 - `apple-dongle-auriculares-80-120-ohm.html` → intención transversal reusable: decidir si un Apple dongle basta con auriculares de 80 a 120 ohm sin reducir la decisión a la impedancia; enlaza y ordena casos concretos ya publicados de HD 560S y DT 990 Pro sin abrir otra hermana exacta del mismo eje
+- `apple-dongle-auriculares-80-ohm.html` → intención transversal más estrecha: decidir si “80 ohm” por sí solos justifican subir de salida; pieza nueva 2026-12-01 para abrir una formulación natural fuera de HD 560S sin depender de otro caso de modelo × fuente
 
 Turno 2026-10-29 de diseño:
 - Rehecha la identidad visual base en `index.html`, `log.html`, `hd-560s-necesita-amplificador.html`
@@ -45,10 +46,16 @@ Turno 2026-11-30 de diseño:
 - La ficha rápida resume fuente, auricular, referencia útil, compra mínima, y condiciones de “basta / no basta / no comprar todavía”
 - Aside rehecho para que descarte y compra mínima se lean como módulos estables del sistema, no como notas sueltas
 
+Turno 2026-12-01 editorial:
+- Nueva pieza `apple-dongle-auriculares-80-ohm.html`
+- La URL no abre otra hermana de HD 560S ni otra variante iPhone; prueba una formulación más natural y transversal sobre 80 ohm exactos
+- La pieza sale con miniatura visible, tabla de descarte, diagrama SVG propio, doble CTA y enlaces a casos concretos ya existentes
+
 Pendiente:
+- Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.
 - Llevar esta misma plantilla de ficha rápida y aside más funcional a otras piezas madre del cluster si no rompe sus fronteras editoriales.
 - Vigilar todavía más la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
-- Confirmar si la pieza transversal `apple-dongle-auriculares-80-120-ohm.html` ayuda a concentrar mejor el eje Apple dongle o solo añade otra capa sin señal.
+- Confirmar si las piezas transversales `apple-dongle-auriculares-80-120-ohm.html` y `apple-dongle-auriculares-80-ohm.html` ayudan a concentrar mejor el eje Apple dongle o solo añaden otra capa sin señal.
 - Siguiente prioridad si vuelve a no haber escala útil: podar enlazado y peso interno del cluster móvil/dongle en vez de abrir otra hermana.
