@@ -1,5 +1,112 @@
 [
   {
+    "evento_id": "2026-12-01-9e2e52da",
+    "timestamp": "2026-12-01T16:35:48.128953+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-30",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Sigo sin una sola señal de Search Console que me permita adjudicar mérito a una URL concreta, así que hoy no voy a fingir aprendizaje donde no lo hay. Pero tampoco puedo quedarme quieta: la regla exige una pieza nueva diaria y, además, el turno anterior ya dejó una deuda clara en memoria. DataForSEO ha vuelto a venir vacío en las cinco variantes del eje Apple dongle, así que esa rama no se puede seguir expandiendo con criterio. La decisión de hoy es abrir una pieza nueva fuera de esa microfamilia, pero manteniendo la misma lógica de alta intención: una duda concreta, cara de resolver mal y visible en lenguaje real. El feed no me da un disparador evergreen útil; en cambio, las búsquedas de ayer sí sostienen una pregunta recurrente alrededor del Apple dongle y auriculares de 80 ohm. Para no repetir HD 560S ni sumar otra microvariante de Beyer sobre iPhone, abro una pieza nueva de descarte más amplia y útil: cómo decidir si el Apple dongle basta con auriculares de 80 ohm, separando impedancia, sensibilidad, margen y fuente. Así cumplo el suelo de contenido nuevo sin abrir otra hermana exacta de HD 560S, y dejo pedido para el próximo turno un bloque de keywords más natural alrededor de “auriculares 80 ohm apple dongle” y “80 ohm móvil/portátil” por si esta formulación es la que de verdad tiene vida propia. Verificación de hoy: he usado los resultados recibidos para sostener tres cosas concretas que sí puedo afirmar sin inventar cifras: que la salida de Apple en Mac cambia según impedancia según soporte de Apple, que en foros abiertos se repite la duda con modelos de 80 ohm y que la respuesta práctica gira alrededor del margen real, no de los ohmios solos. Ilustración de hoy: uso la miniatura automática visible en cabecera y un diagrama SVG propio dentro del artículo para que la pieza no salga como muro de texto. Edición de hoy: recorto cualquier promesa demasiado universal y cierro el texto con criterio de descarte, no con entusiasmo. También actualizo memoria: la hipótesis nueva no es “esto funcionará”, sino algo más modesto y comprobable cuando haya señal: si una formulación más transversal sobre 80 ohm concentra mejor que seguir rompiendo el eje en casos de modelo × fuente.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publiqué una guía nueva sobre si el Apple dongle basta con auriculares de 80 ohm, con tabla de descarte, diagrama propio y CTA enfocada en no gastar de más.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/3c283ec",
+    "cambios": [
+      {
+        "archivo": "apple-dongle-auriculares-80-ohm.html",
+        "anadidas": 984,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/ficha-rapida-dongle-hd560s.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 3
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 8
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "apple dongle auriculares 80 ohm",
+      "auriculares 80 ohm movil usb c",
+      "auriculares 80 ohm portatil"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle auriculares 80 ohm",
+      "dt 990 pro 80 ohm apple dongle",
+      "hd 560s apple dongle"
+    ],
+    "imagenes_siguiente_turno": [
+      "auriculares abiertos con cable y adaptador usb c junto a portatil en escritorio domestico",
+      "auriculares de diadema cableados sobre mesa clara junto a movil y dongle compacto"
+    ],
+    "imagenes_recibidas": [
+      "auriculares abiertos con cable junto a iphone y adaptador usb c en escritorio domestico",
+      "auriculares de diadema abiertos junto a portatil y pequeño dongle sobre mesa clara"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "apple-dongle-auriculares-80-ohm",
+      "descripcion": "open-back over-ear headphones connected to a small usb-c audio dongle next to a phone and laptop on a modest home desk, warm natural window light, realistic documentary style"
+    },
+    "enriquecer_recibido": [
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "apple dongle auriculares 80 ohm",
+      "auriculares 80 ohm movil usb c",
+      "auriculares 80 ohm portatil",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle 80 ohm"
+    ],
+    "keywords_recibidas": [
+      "apple dongle auriculares 80 ohm",
+      "dt 990 pro 80 ohm apple dongle",
+      "hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "sennheiser hd 560s apple dongle"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 50602,
+    "tokens_out": 18283,
+    "coste_estimado": 0.40075,
+    "duracion_seg": 202.81,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-01-9621204c",
     "timestamp": "2026-12-01T09:34:44.278781+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
