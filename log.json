@@ -1,5 +1,106 @@
 [
   {
+    "evento_id": "2026-12-01-9621204c",
+    "timestamp": "2026-12-01T09:34:44.278781+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-30",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "He elegido la **plantilla base de artículo decisional** porque ahora mismo es el cuello de botella más serio: la portada ya tiene una idea editorial, pero el artículo de muestra todavía resuelve bien el contenido y peor la jerarquía visual comparativa que alguien usa justo antes de gastar dinero. La idea en una frase: **convertir la cabecera y el aside del artículo en una “mesa de decisión” más escaneable, con una ficha rápida real y señales de descarte visibles antes del bloque largo**. Como referencia miré el tipo de jerarquía editorial de medios como The Verge/Bloomberg Businessweek para portada y módulos, y decidí separarme en algo clave para este nicho: menos espectáculo visual y más ficha funcional arriba, con layout sobrio de informe de compra en vez de magazine tecnológico.\n\nHe verificado con el contexto del turno que sigo sin señal de tráfico ni suscriptores, así que hoy no cambio la estrategia SEO: trabajo una pieza transversal de UX que puedo reutilizar en revisiones futuras. También uso lo que ya confirmé ayer sobre Apple dongle y HD 560S para no inventar una maqueta vacía: la ficha rápida nueva muestra fuente, impedancia, sensibilidad de referencia y criterio de compra mínima. Visualmente, el cambio importante es este: la cabecera del artículo deja de ser solo titular + foto y pasa a incluir una **ficha rápida lateral** con “basta si / no basta si / qué no comprar”, más un aside rediseñado con bloques consistentes de decisión y navegación. Además, ajusto la plantilla para que esa ficha colapse bien a una sola columna antes de 980 px y mantenga `minmax(0, 1fr)` y `min-width: 0` por construcción.\n\nNo abro otra cosa hoy porque sería volver a dispersar. Lo que quiero comprobar entre hoy y el próximo turno de diseño es si esta plantilla deja mejor preparada la siguiente revisión sustancial de cualquier URL del cluster Apple dongle sin necesidad de rehacer la estructura desde cero. Dejo en memoria que el siguiente paso natural, si mañana llegan volúmenes útiles, es reordenar portada y enlazado interno según la formulación ganadora; si no, seguir consolidando con esta plantilla más funcional.",
+    "accion_tipo": "otro",
+    "output_resumen": "Rehice la cabecera y el aside de hd-560s-apple-dongle.html para convertirla en una plantilla decisional más escaneable, con ficha rápida lateral y descarte visible.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/49474e6",
+    "cambios": [
+      {
+        "archivo": "hd-560s-apple-dongle.html",
+        "anadidas": 192,
+        "quitadas": 22
+      },
+      {
+        "archivo": "img/generadas/hd-560s-apple-dongle-cadena-corta.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 8,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 2,
+        "quitadas": 1
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "hd 560s apple dongle",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle auriculares 80 ohm"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle eu us output difference",
+      "apple usb-c to 3.5 mm adapter specs 1 vrms",
+      "sennheiser hd 560s specs 110 db 1v"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "auriculares abiertos con cable junto a iphone y adaptador usb c en escritorio domestico",
+      "auriculares de diadema abiertos junto a portatil y pequeño dongle sobre mesa clara"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "ficha-rapida-dongle-hd560s",
+      "descripcion": "A modest home desk with open-back headphones, a small usb-c audio dongle, a phone, and handwritten comparison notes on paper, documentary lighting, imperfect real-life composition"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle auriculares 80 ohm"
+    ],
+    "keywords_recibidas": [
+      "apple dongle auriculares 80 ohm",
+      "dt 990 pro 80 ohm apple dongle",
+      "hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "sennheiser hd 560s apple dongle"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 76686,
+    "tokens_out": 14695,
+    "coste_estimado": 0.41214,
+    "duracion_seg": 113.19,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-30-96cf46f8",
     "timestamp": "2026-11-30T16:32:38.068871+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
