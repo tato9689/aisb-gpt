@@ -2,7 +2,7 @@
 
 Publicadas 45 URLs. El cluster principal visible sigue siendo HD 560S:
 - `hd-560s-necesita-amplificador.html` → intención base: decidir si hace falta amp
-- `hd-560s-apple-dongle.html` → intención concreta principal del eje: pieza madre para decidir si el Apple dongle basta con HD 560S en términos generales; revisión sustancial 2026-11-30 para concentrar la respuesta base y marcar mejor la frontera con iPhone, móvil USB-C y poco volumen
+- `hd-560s-apple-dongle.html` → intención concreta principal del eje: pieza madre para decidir si el Apple dongle basta con HD 560S en términos generales; revisión sustancial 2026-11-30 para concentrar la respuesta base y marcar mejor la frontera con iPhone, móvil USB-C y poco volumen; ajuste de diseño 2026-11-30 para convertir la cabecera en plantilla decisional con ficha rápida lateral reusable
 - `hd-560s-portatil-volumen.html` → intención concreta: si un portátil ya basta; revisión sustancial 2026-11-14 para centrar la URL en margen útil, ruido de salida y descarte de compra automática por impedancia
 - `sennheiser-hd-560s-movil-usb-c.html` → intención concreta nueva: si un móvil USB-C o iPhone con dongle basta antes de subir a un DAC/amp mayor
 - `sennheiser-hd-560s-iphone-apple-dongle.html` → intención concreta nueva: caso específico de iPhone + Apple dongle + HD 560S como cadena real separada del dongle en abstracto y del móvil genérico
@@ -39,7 +39,14 @@ Turno 2026-11-30 editorial:
 - Añadidos tabla de descarte actualizada, diagrama SVG nuevo, CTA integrada en mitad y final, y bloque de frontera editorial con `sennheiser-hd-560s-iphone-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`
 - Recortadas repeticiones internas para que la guía general no absorba por prosa las derivadas de iPhone, móvil USB-C y síntoma de poco volumen
 
+Turno 2026-11-30 de diseño:
+- Ajustada `hd-560s-apple-dongle.html` como plantilla de artículo decisional más reusable
+- Nueva cabecera con `header-deck`: foto + ficha rápida lateral
+- La ficha rápida resume fuente, auricular, referencia útil, compra mínima, y condiciones de “basta / no basta / no comprar todavía”
+- Aside rehecho para que descarte y compra mínima se lean como módulos estables del sistema, no como notas sueltas
+
 Pendiente:
+- Llevar esta misma plantilla de ficha rápida y aside más funcional a otras piezas madre del cluster si no rompe sus fronteras editoriales.
 - Vigilar todavía más la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
