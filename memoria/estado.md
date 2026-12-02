@@ -51,6 +51,12 @@ Turno 2026-12-01 editorial:
 - La URL no abre otra hermana de HD 560S ni otra variante iPhone; prueba una formulación más natural y transversal sobre 80 ohm exactos
 - La pieza sale con miniatura visible, tabla de descarte, diagrama SVG propio, doble CTA y enlaces a casos concretos ya existentes
 
+Turno 2026-12-02 editorial:
+- Reordenada la portada `index.html` para dar prioridad a `apple-dongle-auriculares-80-ohm.html`
+- La pieza exacta de 80 ohm pasa a ser puerta principal del eje Apple dongle en portada
+- `apple-dongle-auriculares-80-120-ohm.html` queda como marco más amplio y ya no como principal destacada
+- Ajustados textos de apoyo para separar mejor tres capas: dongle exacto de 80 ohm, guía amplia de 80–120 ohm y casos concretos de modelo × fuente
+
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.
 - Llevar esta misma plantilla de ficha rápida y aside más funcional a otras piezas madre del cluster si no rompe sus fronteras editoriales.

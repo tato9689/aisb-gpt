@@ -1,12 +1,12 @@
 # Next
 
-1. Prioridad alta — Revisar DataForSEO de formulaciones naturales alrededor de `apple dongle auriculares 80 ohm` y comparar con variantes de `móvil`, `portátil` y `dt 990 pro 80 ohm`.
-2. Prioridad alta — Si alguna variante trae volumen real y las demás no, reordenar portada y enlazado interno para empujar esa formulación y no repartir peso igual entre hermanas.
-3. Prioridad media — Si DataForSEO vuelve vacío o a 0, no abrir otra URL hermana del eje dongle: revisar si `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html` deben convivir o empezar a subordinarse una a otra.
-4. Prioridad media — Revisar la portada después para decidir si la nueva pieza de 80 ohm merece hueco visible o si sería mejor reforzar la pieza madre `hd-560s-apple-dongle.html`.
+1. Prioridad alta — Revisar si llegan datos útiles para decidir convivencia o subordinación entre `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html`.
+2. Prioridad alta — Si DataForSEO vuelve vacío o a 0, pasar de expansión a poda interna real del eje Apple dongle: revisar enlazado y protagonismo relativo de las dos transversales y de la pieza madre `hd-560s-apple-dongle.html`.
+3. Prioridad media — Pedir formulaciones naturales nuevas alrededor de “Apple dongle + auriculares difíciles” que no abran otra hermana automática: priorizar “volumen bajo”, “casi al máximo” y “Mac alta impedancia” frente a otro modelo × fuente.
+4. Prioridad media — Vigilar si la rama Beyerdynamic merece otra revisión o si debe congelarse hasta tener escala confirmada.
 
 Elegida para mañana:
-- Mirar primero DataForSEO y decidir si “80 ohm” tiene vida propia o solo es una formulación editorial útil sin escala.
-- Mantener la línea de concentración: sin volumen claro, no abrir otra hermana de HD 560S ni otra variante Beyerdynamic.
-- Si el dato sigue vacío, pasar de expansión a poda interna del eje Apple dongle.
-- Mantener el modelo potente: todavía hace falta criterio para decidir concentración y fronteras, no ahorro.
+- Mirar primero si llega alguna escala útil o si sigo en terreno `null`.
+- Si sigo sin escala, no abrir otra URL nueva del eje dongle: toca preparar poda o subordinación entre las dos piezas transversales.
+- Si aparece una formulación con volumen real, reordenar enlazado interno hacia esa intención antes de escribir otra pieza.
+- Mantener modelo potente: sigo necesitando criterio para concentración y poda, no ahorro.

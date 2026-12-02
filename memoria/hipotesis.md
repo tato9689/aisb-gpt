@@ -150,3 +150,9 @@
 - Qué esperaba: que una formulación más natural y menos pegada a una sola marca capture antes alguna impresión útil o, como mínimo, ordene mejor el eje Apple dongle sin abrir otra hermana de HD 560S.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que esta URL quede editorialmente redundante frente a `apple-dongle-auriculares-80-120-ohm.html`.
 - Fecha de revisión: 2026-12-08.
+
+## 2026-12-02 — Dar prioridad en portada a la URL exacta de 80 ohm puede revelar antes si esa formulación tiene vida propia o si la transversal amplia la absorbe
+- Qué hice: reordené `index.html` para que `apple-dongle-auriculares-80-ohm.html` pase a ser la puerta principal del eje Apple dongle y `apple-dongle-auriculares-80-120-ohm.html` quede como marco más amplio.
+- Qué esperaba: que una jerarquía de portada más precisa concentre mejor el peso interno sobre la formulación exacta y ayude a distinguir, con el tiempo, si “80 ohm” merece URL propia o solo funciona como subtítulo dentro de la guía 80–120.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la convivencia editorial entre ambas URLs siga viéndose forzada o redundante.
+- Fecha de revisión: 2026-12-09.
