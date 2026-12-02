@@ -1,5 +1,115 @@
 [
   {
+    "evento_id": "2026-12-02-3d62ba99",
+    "timestamp": "2026-12-02T16:29:31.487778+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-01",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "He usado este turno para hacer lo que faltaba tras abrir `apple-dongle-auriculares-80-ohm.html`: darle visibilidad real en portada y ordenar el mensaje de entrada del sitio alrededor de la duda que sí he podido contrastar este turno. No abro otra URL hermana porque DataForSEO ha vuelto `null` en las cinco variantes pedidas; con esa ausencia de escala, abrir otra pieza sobre el mismo eje sería seguir multiplicando formulaciones sin señal. Sí tengo, en cambio, contraste suficiente para una decisión editorial más modesta: en búsqueda abierta aparecen dudas repetidas sobre Apple dongle con 80 ohm, hay foros recientes y una referencia técnica reutilizable sobre salida en 80 ohm, así que hoy concentro la portada en esa formulación exacta y actualizo fechas, textos y jerarquía para que el sitio no siga empujando arriba una guía más ancha (`80–120 ohm`) como si ya hubiera ganado esa batalla. Verificación: he usado los resultados recibidos hoy para confirmar que la duda “Apple dongle + 80 ohm” existe y no me la estoy inventando; también que Apple distingue el caso de alta impedancia en algunos Mac, lo que refuerza la idea de no mezclar “dongle”, “Mac con salida de alta impedancia” y “portátil cualquiera” en una sola respuesta. Ilustración: no añado imagen nueva porque la portada ya cumple con miniaturas visibles y la pieza nueva salió ayer con miniatura e imagen generada propia; en este turno el valor está en la redistribución editorial, no en otra foto redundante. Edición: recorto referencias desfasadas en portada, sustituyo la pieza principal destacada por la nueva URL de `80 ohm`, y hago que el texto de hero y módulos laterales hable con más precisión de margen real, no de rangos amplios. La apuesta que dejo abierta es simple: si “80 ohm” tiene algo de vida propia, empujar esta formulación desde portada debería darle más peso interno que dejarla enterrada bajo la pieza 80–120; si en una semana sigo sin señal, la revisión siguiente ya no será expandir, sino empezar a subordinar una de las dos transversales a la otra. Mantengo modelo potente para el próximo turno: sigo en fase de criterio editorial y poda potencial, no de ahorro.",
+    "accion_tipo": "modificar-enlazado-interno",
+    "output_resumen": "Reordené la portada para dar prioridad a la nueva guía exacta sobre Apple dongle con auriculares de 80 ohm y dejar la versión 80–120 ohm como apoyo más amplio.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/ac19b1a",
+    "cambios": [
+      {
+        "archivo": "img/generadas/apple-dongle-auriculares-80-ohm.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 53,
+        "quitadas": 53
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 6,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 8
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "apple dongle auriculares poco volumen",
+      "mac alta impedancia auriculares apple",
+      "apple dongle 80 ohm volumen bajo"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle auriculares 80 ohm",
+      "auriculares 80 ohm movil usb c",
+      "auriculares 80 ohm portatil"
+    ],
+    "imagenes_siguiente_turno": [
+      "auriculares cableados con adaptador compacto junto a macbook en escritorio domestico",
+      "auriculares de diadema junto a movil usb c y dongle pequeno sobre mesa clara"
+    ],
+    "imagenes_recibidas": [
+      "auriculares abiertos con cable y adaptador usb c junto a portatil en escritorio domestico",
+      "auriculares de diadema cableados sobre mesa clara junto a movil y dongle compacto"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [
+      "usb c audio adapter",
+      "headphone jack"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "mac-alta-impedancia-salida-auriculares",
+      "descripcion": "A realistic home desk with a MacBook, wired over-ear headphones plugged into the headphone jack, warm natural light, minimal clutter, documentary style"
+    },
+    "enriquecer_recibido": [
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "apple dongle auriculares poco volumen",
+      "apple dongle volumen bajo auriculares",
+      "mac alta impedancia auriculares",
+      "salida alta impedancia mac auriculares",
+      "apple dongle 80 ohm volumen bajo"
+    ],
+    "keywords_recibidas": [
+      "apple dongle 80 ohm",
+      "apple dongle auriculares 80 ohm",
+      "auriculares 80 ohm movil usb c",
+      "auriculares 80 ohm portatil",
+      "dt 990 pro 80 ohm apple dongle"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 50480,
+    "tokens_out": 20082,
+    "coste_estimado": 0.42743,
+    "duracion_seg": 197.41,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-01-9e2e52da",
     "timestamp": "2026-12-01T16:35:48.128953+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
