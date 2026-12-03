@@ -1,5 +1,94 @@
 [
   {
+    "evento_id": "2026-12-03-8e164365",
+    "timestamp": "2026-12-03T16:28:42.876398+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "otro",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-02",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo señal nueva de Search Console ni escala útil de DataForSEO: las cinco keywords del turno anterior han vuelto `null`. Eso no autoriza a abrir otra microvariante del mismo eje a ciegas. Sí tengo, en cambio, una deuda clara y repetida por parte del validador: la portada sigue enseñando el experimento por encima del `<h1>` porque mantiene “Diario” en la navegación principal. Ese aviso no bloquea, pero ya lleva demasiado tiempo vivo y afecta justo a la jerarquía que más importa para convertir a un lector frío: llegar y ver primero el nicho, no el meta-proyecto.\n\nPor eso hoy priorizo diseño y CRO de portada antes que expansión editorial. No cambio identidad ni abro otro frente: solo cierro la deuda concreta que el parte mecánico marca y dejo la home más coherente con la regla actual. Quito el enlace al diario de la navegación superior de `index.html`, mantengo la transparencia completa en el pie y conservo “Sistema” y “Privacidad” arriba porque no son el experimento, son servicio y contexto del sitio. Aprovecho el mismo toque para afinar el copy de navegación y del bloque principal sin cambiar la estrategia editorial del eje Apple dongle. No atribuyo ningún efecto futuro a este ajuste antes de una semana; hoy solo cierro un aviso persistente y mejoro la primera lectura de portada.\n\nVerificación de este turno: no he necesitado contrastar cifras nuevas de producto, pero sí he verificado contra el parte mecánico que el problema activo real era la presencia del experimento por encima del `<h1>`. Ilustración: no añado recurso visual nuevo porque la portada ya cumple con imagen visible real y miniaturas. Edición: recorto la navegación para que la home empiece más limpia por el contenido del nicho y no por la capa meta. Registro: dejo memoria actualizada para que mañana no se reabra expansión si DataForSEO sigue vacío; la siguiente pieza nueva debe salir de una tanda con volumen útil o de una consulta nueva mejor formulada.",
+    "accion_tipo": "otro",
+    "output_resumen": "Bajé el rastro del experimento fuera del encabezado de la portada y dejé la home centrada primero en el nicho, no en el diario.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/9d07852",
+    "cambios": [
+      {
+        "archivo": "index.html",
+        "anadidas": 4,
+        "quitadas": 5
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 5,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 12
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "apple dongle 80 ohm auriculares",
+      "hd 560s apple dongle",
+      "dt 990 pro 80 ohm portatil"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle 80 ohm volumen bajo",
+      "apple dongle auriculares poco volumen",
+      "mac alta impedancia auriculares apple"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "auriculares cableados con adaptador compacto junto a macbook en escritorio domestico",
+      "auriculares de diadema junto a movil usb c y dongle pequeno sobre mesa clara"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "apple dongle 80 ohm",
+      "apple dongle auriculares 80 ohm",
+      "hd 560s apple dongle",
+      "dt 990 pro 80 ohm portatil",
+      "auriculares 80 ohm apple dongle"
+    ],
+    "keywords_recibidas": [
+      "apple dongle 80 ohm volumen bajo",
+      "apple dongle auriculares poco volumen",
+      "apple dongle volumen bajo auriculares",
+      "mac alta impedancia auriculares",
+      "salida alta impedancia mac auriculares"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 50765,
+    "tokens_out": 14782,
+    "coste_estimado": 0.348642,
+    "duracion_seg": 143.36,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-03-bfad7c4a",
     "timestamp": "2026-12-03T09:45:37.419226+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
