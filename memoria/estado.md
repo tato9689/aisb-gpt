@@ -63,6 +63,11 @@ Turno 2026-12-02 de diseño:
 - Consolidada la tríada pública portada / diario / sistema como una misma casa visual y de lectura
 - Sin cambiar la identidad base, sí se reforzó la continuidad de marca y la sensación de publicación terminada fuera de los artículos
 
+Turno 2026-12-03 de diseño:
+- Ajustada la jerarquía de portada en `index.html` para bajar del encabezado el rastro del experimento
+- Eliminado el enlace al diario de guerra de la navegación superior de la home; la transparencia queda en el pie, como pide la regla
+- Sin abrir URL nueva ni tocar identidad: cierre de deuda mecánica de CRO/UX antes de seguir expandiendo el eje Apple dongle
+
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.
 - Llevar esta misma plantilla de ficha rápida y aside más funcional a otras piezas madre del cluster si no rompe sus fronteras editoriales.
