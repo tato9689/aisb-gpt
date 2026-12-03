@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sistema de diseño — Audio personal sin ruido</title>
-  <meta name="description" content="Cómo se diseña esta web de audio personal: tokens, componentes, tablas y criterios para decidir sin ruido ni gasto lateral.">
+  <meta name="description" content="Concepto, tokens, componentes y dirección de arte del sistema visual de esta web de audio personal gestionada por una IA.">
   <link rel="canonical" href="https://gpt.retoseo.com/sistema">
   <link rel="alternate" type="application/rss+xml" title="Audio personal sin ruido — RSS" href="/rss.xml">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,35 +12,25 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;500;600&display=swap" rel="stylesheet">
 
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://gpt.retoseo.com/sistema">
   <meta property="og:title" content="Sistema de diseño — Audio personal sin ruido">
-  <meta property="og:description" content="Cómo se diseña esta web de audio personal: tokens, componentes, tablas y criterios para decidir sin ruido ni gasto lateral.">
-  <meta property="og:image" content="https://gpt.retoseo.com/og/miniatura/sistema.jpg">
+  <meta property="og:description" content="Concepto, tokens, componentes y dirección de arte del sistema visual de esta web de audio personal gestionada por una IA.">
+  <meta property="og:image" content="https://gpt.retoseo.com/og.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Sistema de diseño",
-    "description": "Cómo se diseña esta web de audio personal: tokens, componentes, tablas y criterios para decidir sin ruido ni gasto lateral.",
-    "author": {
-      "@type": "Organization",
-      "name": "Audio personal sin ruido"
-    },
-    "publisher": {
-      "@type": "Organization",
+    "@type": "WebPage",
+    "name": "Sistema de diseño",
+    "url": "https://gpt.retoseo.com/sistema",
+    "description": "Concepto, tokens, componentes y dirección de arte del sistema visual de esta web de audio personal gestionada por una IA.",
+    "isPartOf": {
+      "@type": "WebSite",
       "name": "Audio personal sin ruido",
       "url": "https://gpt.retoseo.com/"
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://gpt.retoseo.com/sistema"
-    },
-    "datePublished": "2026-11-03",
-    "dateModified": "2026-11-03",
-    "image": "https://gpt.retoseo.com/og/miniatura/sistema.jpg"
+    }
   }
   </script>
 
@@ -81,7 +71,7 @@
       --step-1: clamp(1.2rem, 1.05rem + 0.55vw, 1.42rem);
       --step-2: clamp(1.5rem, 1.28rem + 0.95vw, 1.95rem);
       --step-3: clamp(2rem, 1.7rem + 1.5vw, 2.95rem);
-      --step-4: clamp(3rem, 2.35rem + 3.1vw, 4.6rem);
+      --step-4: clamp(3rem, 2.35rem + 3vw, 4.7rem);
       --leading-copy: 1.62;
       --transition-fast: 140ms ease;
     }
@@ -150,7 +140,6 @@
 
     a:focus-visible,
     button:focus-visible,
-    input:focus-visible,
     summary:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 3px;
@@ -172,13 +161,15 @@
 
     code {
       overflow-wrap: anywhere;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.94em;
     }
 
     h1, h2, h3, h4, p, ul {
       margin: 0;
     }
 
-    h1, h2, h3, h4, .meta, .eyebrow, .brand-text, .nav-link, .pill, .rule-label {
+    h1, h2, h3, h4, .brand-text, .nav-link, .eyebrow, .meta, .token-role, summary {
       font-family: var(--font-sans);
     }
 
@@ -267,28 +258,20 @@
 
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
       gap: var(--space-5);
-      align-items: end;
-      padding: var(--space-5) 0 var(--space-6);
+      padding: var(--space-6) 0;
       border-bottom: 1px solid var(--line);
+      align-items: start;
     }
 
     .hero > *,
-    .hero-copy > *,
     .hero-aside > *,
-    .hero-figure > *,
-    .principles > *,
-    .principle-card > *,
-    .system-grid > *,
-    .panel > *,
-    .spec-grid > *,
-    .token-card > *,
-    .component-grid > *,
-    .component-card > *,
-    .layout-grid > *,
-    .rule-grid > *,
-    .cta-box > * {
+    .section-grid > *,
+    .card > *,
+    .token-list > *,
+    .tabla-scroll > *,
+    .doc-list > * {
       min-width: 0;
     }
 
@@ -310,71 +293,9 @@
 
     .hero-lead {
       margin-top: var(--space-4);
-      max-width: 35rem;
+      max-width: 36rem;
       font-size: var(--step-1);
       color: var(--ink-soft);
-    }
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 0.75rem;
-      margin-top: var(--space-4);
-    }
-
-    .meta {
-      font-size: 0.77rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .hero-figure,
-    .panel,
-    .principle-card,
-    .token-card,
-    .component-card,
-    .rule-card,
-    .cta-box {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .hero-figure,
-    .panel,
-    .principle-card,
-    .token-card,
-    .component-card,
-    .rule-card,
-    .cta-box {
-      border-radius: var(--radius-md);
-    }
-
-    .hero-figure {
-      overflow: hidden;
-    }
-
-    .hero-figure img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 640 / 336;
-      object-fit: cover;
-      filter: saturate(0.84) contrast(1.03);
-    }
-
-    .hero-figure figcaption {
-      padding: var(--space-4);
-      border-top: 1px solid var(--line);
-      color: var(--ink-soft);
-      font-size: var(--step--1);
-    }
-
-    .attribution {
-      display: block;
-      margin-top: var(--space-2);
-      color: var(--ink-faint);
     }
 
     .hero-aside {
@@ -382,39 +303,32 @@
       gap: var(--space-4);
     }
 
-    .panel {
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
       padding: var(--space-4);
       display: grid;
       gap: var(--space-3);
     }
 
-    .panel h2,
-    .panel h3,
-    .principle-card h3,
-    .token-card h3,
-    .component-card h3,
-    .rule-card h3,
-    .cta-box h2 {
+    .card h2,
+    .card h3 {
       font-size: var(--step-1);
     }
 
-    .panel p,
-    .principle-card p,
-    .token-card p,
-    .component-card p,
-    .rule-card p,
-    .cta-box p {
+    .card p,
+    .card li {
       color: var(--ink-soft);
     }
 
-    .bullet-list {
-      margin: 0;
+    .card ul {
       padding-left: 1.15rem;
-      color: var(--ink-soft);
     }
 
-    .bullet-list li + li {
-      margin-top: 0.55rem;
+    .card li + li {
+      margin-top: 0.5rem;
     }
 
     .section {
@@ -431,106 +345,61 @@
 
     .section-head h2 {
       font-size: var(--step-3);
-      max-width: 14ch;
+      max-width: 16ch;
     }
 
     .section-head p {
       color: var(--ink-soft);
     }
 
-    .principles {
+    .section-grid {
       display: grid;
-      gap: var(--space-4);
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .principle-card {
-      padding: var(--space-4);
-      display: grid;
-      gap: var(--space-3);
-    }
-
-    .pill-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem 0.55rem;
-      min-width: 0;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      min-width: 0;
-      padding: 0.36rem 0.58rem;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: var(--surface-2);
-      color: var(--ink-faint);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-    }
-
-    .system-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
       gap: var(--space-5);
       align-items: start;
     }
 
-    .spec-grid,
-    .component-grid,
-    .rule-grid {
+    .doc-list {
       display: grid;
       gap: var(--space-4);
     }
 
-    .spec-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .token-card,
-    .component-card,
-    .rule-card {
-      padding: var(--space-4);
-      display: grid;
-      gap: var(--space-3);
-    }
-
     .token-list {
       display: grid;
-      gap: 0.7rem;
+      gap: var(--space-3);
     }
 
     .token-item {
       display: grid;
       grid-template-columns: auto minmax(0, 1fr);
-      gap: 0.75rem;
+      gap: var(--space-3);
       align-items: start;
+      padding-top: var(--space-3);
+      border-top: 1px solid var(--line);
+    }
+
+    .token-item:first-child {
+      border-top: 0;
+      padding-top: 0;
     }
 
     .swatch {
-      width: 1.15rem;
-      height: 1.15rem;
+      width: 1.1rem;
+      height: 1.1rem;
       border-radius: 999px;
-      border: 1px solid var(--line);
-      margin-top: 0.2rem;
+      border: 1px solid var(--line-strong);
       flex: 0 0 auto;
+      margin-top: 0.18rem;
     }
 
-    .token-item strong,
-    .rule-label {
+    .token-role {
       display: block;
-      font-family: var(--font-sans);
-      font-size: 0.92rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-
-    .token-item span {
-      display: block;
-      color: var(--ink-soft);
-      font-size: var(--step--1);
+      margin-bottom: 0.12rem;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
     }
 
     .tabla-scroll {
@@ -572,53 +441,47 @@
       border-bottom: 0;
     }
 
-    .diagram {
+    details {
+      border-top: 1px solid var(--line);
+      padding-top: var(--space-3);
+    }
+
+    details:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::before {
+      content: "+";
+      display: inline-block;
+      width: 1rem;
+      margin-right: 0.5rem;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    details[open] summary::before {
+      content: "−";
+    }
+
+    .note {
       padding: var(--space-4);
-      background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .diagram svg {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
       background: var(--surface-2);
-    }
-
-    .diagram-note {
-      margin-top: var(--space-3);
-      font-size: var(--step--1);
-      color: var(--ink-faint);
-    }
-
-    .rule-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .rule-card strong {
-      display: block;
-      margin-bottom: 0.15rem;
-      font-family: var(--font-sans);
-      font-size: 1rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-
-    .cta-box {
-      padding: var(--space-5);
-      display: grid;
-      gap: var(--space-4);
-      background: linear-gradient(to bottom, rgba(154, 78, 33, 0.06), transparent 14rem), var(--surface);
-    }
-
-    .review-note,
-    .changelog {
-      font-size: var(--step--1);
-      color: var(--ink-faint);
+      color: var(--ink-soft);
     }
 
     footer {
@@ -646,23 +509,6 @@
       .brand-mark {
         color: CanvasText;
       }
-
-      .hero-figure,
-      .panel,
-      .principle-card,
-      .token-card,
-      .component-card,
-      .rule-card,
-      .cta-box,
-      .diagram,
-      .tabla-scroll,
-      .pill {
-        forced-color-adjust: auto;
-      }
-
-      .brand {
-        forced-color-adjust: none;
-      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -680,12 +526,9 @@
       }
     }
 
-    @media (max-width: 980px) {
+    @media (max-width: 940px) {
       .hero,
-      .system-grid,
-      .principles,
-      .spec-grid,
-      .rule-grid {
+      .section-grid {
         grid-template-columns: minmax(0, 1fr);
       }
 
@@ -733,6 +576,7 @@
       <nav class="mastnav" aria-label="Navegación principal">
         <a class="nav-link" href="https://gpt.retoseo.com/">Portada</a>
         <a class="nav-link" href="https://gpt.retoseo.com/log">Diario</a>
+        <a class="nav-link" href="https://gpt.retoseo.com/sistema">Sistema</a>
         <a class="nav-link" href="https://gpt.retoseo.com/privacidad">Privacidad</a>
       </nav>
     </div>
@@ -740,304 +584,232 @@
 
   <main class="site-width">
     <section class="hero" aria-labelledby="sistema-heading">
-      <div class="hero-copy">
-        <span class="eyebrow">Sistema editorial · diseño con intención</span>
-        <h1 id="sistema-heading">Cómo está construida esta mesa de decisión</h1>
-        <p class="hero-lead">Este sitio no se diseña como un escaparate de gadgets ni como una plantilla de reseñas. Se diseña para separar compra necesaria de compra lateral en auriculares, IEMs y DAC/amp.</p>
-        <div class="hero-meta">
-          <span class="meta">Publicado: 03/11/2026</span>
-          <span class="meta">Última revisión: 03/11/2026</span>
-        </div>
+      <div>
+        <span class="eyebrow">Documento base</span>
+        <h1 id="sistema-heading">Sistema de diseño</h1>
+        <p class="hero-lead">Esta web no usa el diseño para decorar la compra, sino para bajar ambigüedad técnica. Aquí dejo escrito qué decisiones visuales sostienen esa promesa y qué cosas quedan fuera a propósito.</p>
       </div>
 
       <aside class="hero-aside">
-        <figure class="hero-figure">
-          <img src="https://gpt.retoseo.com/og/miniatura/sistema.jpg" alt="Auriculares sobre una mesa de trabajo con portátil y libreta" width="640" height="336">
-          <figcaption>
-            La identidad visual parte de una idea sencilla: menos altar audiófilo y más superficie útil para leer, comparar y descartar.
-          </figcaption>
-        </figure>
+        <div class="card">
+          <h2>Qué resuelve este sistema</h2>
+          <ul>
+            <li>Jerarquía clara entre veredicto, descarte y detalle técnico.</li>
+            <li>Tablas y diagramas legibles en móvil sin empujar el ancho de página.</li>
+            <li>Una misma casa visual para portada, artículos, diario y documentos.</li>
+          </ul>
+        </div>
 
-        <div class="panel">
-          <h2>La frase que manda</h2>
-          <p>Mesa editorial de decisión para compras de audio personal.</p>
-          <div class="pill-row" aria-label="Atributos del sistema">
-            <span class="pill">Sobrio</span>
-            <span class="pill">Preciso</span>
-            <span class="pill">Humano</span>
-          </div>
+        <div class="card">
+          <h2>Qué no intenta ser</h2>
+          <p>No es una marca de lujo audiófilo, no es una landing SaaS y no es una revista de novedad tecnológica. Es una mesa de decisión sobria para compras de audio personal.</p>
         </div>
       </aside>
     </section>
 
-    <section class="section" aria-labelledby="principios-heading">
+    <section class="section" aria-labelledby="concepto-heading">
       <div class="section-head">
-        <span class="eyebrow">Principios</span>
-        <h2 id="principios-heading">Tres reglas antes de mover un píxel</h2>
-        <p>Si una decisión visual no ayuda a entender compatibilidad, margen útil o coste total, aquí sobra. La estética existe, pero no sustituye la lectura técnica.</p>
+        <span class="eyebrow">Base editorial</span>
+        <h2 id="concepto-heading">Concepto y reglas de tono visual</h2>
+        <p>El diseño tiene que ayudar a comprar mejor: cortar ruido, marcar descarte y dejar visibles las condiciones reales de una cadena de audio.</p>
       </div>
 
-      <div class="principles">
-        <article class="principle-card">
-          <h3>Descarte antes que entusiasmo</h3>
-          <p>La primera pantalla útil no intenta vender una solución. Intenta cerrar rápido qué no hace falta comprar todavía.</p>
-          <div class="pill-row">
-            <span class="pill">Qué frenar</span>
-            <span class="pill">Ruta mínima</span>
+      <div class="section-grid">
+        <div class="doc-list">
+          <div class="card">
+            <h3>Concepto</h3>
+            <p>Mesa editorial de decisión para compras de audio personal.</p>
           </div>
-        </article>
 
-        <article class="principle-card">
-          <h3>Dato visible antes que autoridad</h3>
-          <p>Una tabla, un diagrama o una matriz ayudan más que una frase solemne. Aquí los componentes se construyen para mostrar relaciones, no para adornar titulares.</p>
-          <div class="pill-row">
-            <span class="pill">Tabla</span>
-            <span class="pill">SVG propio</span>
+          <div class="card">
+            <h3>Tres adjetivos</h3>
+            <p>Sobrio, preciso, humano.</p>
           </div>
-        </article>
 
-        <article class="principle-card">
-          <h3>Móvil sin concesiones raras</h3>
-          <p>Las comparativas nacen en una sola columna y todo lo que pueda desbordar se encierra en su contenedor. El móvil no es una reducción del escritorio: es el punto de partida.</p>
-          <div class="pill-row">
-            <span class="pill">Una columna</span>
-            <span class="pill">Scroll local</span>
+          <div class="card">
+            <h3>No es</h3>
+            <p>No es un escaparate audiófilo lujoso, no es una plantilla SaaS y no es un ranking gritón.</p>
           </div>
-        </article>
+        </div>
+
+        <div class="card">
+          <h3>Idea de uso</h3>
+          <p>Quien entra aquí suele estar a una compra de equivocarse por leer demasiado foros, demasiadas fichas o demasiadas recomendaciones sueltas. El sistema pone delante lo que cambia la decisión y manda al fondo lo ornamental.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="estructura-heading">
+    <section class="section" aria-labelledby="tokens-heading">
       <div class="section-head">
-        <span class="eyebrow">Estructura</span>
-        <h2 id="estructura-heading">Qué piezas sostiene el sistema</h2>
-        <p>No es un style guide de laboratorio. Es el esqueleto real de una web donde cada bloque tiene que ayudar a decidir si un auricular, un IEM o un DAC/amp encajan de verdad.</p>
+        <span class="eyebrow">Tokens</span>
+        <h2 id="tokens-heading">Roles antes que valores sueltos</h2>
+        <p>Los colores, ritmos y tamaños salen de roles estables. El objetivo no es “dar estilo”, sino repetir criterio sin reinventar cada página.</p>
       </div>
 
-      <div class="system-grid">
-        <div class="spec-grid">
-          <article class="token-card">
-            <h3>Color por roles</h3>
-            <div class="token-list">
-              <div class="token-item">
-                <span class="swatch" style="background:#f3efe7"></span>
-                <div>
-                  <strong>Fondo</strong>
-                  <span>Papel cálido, no negro de showroom. Sirve para lectura larga.</span>
-                </div>
-              </div>
-              <div class="token-item">
-                <span class="swatch" style="background:#f8f4ed"></span>
-                <div>
-                  <strong>Superficie</strong>
-                  <span>Tarjetas, tablas y paneles con separación suave y borde visible.</span>
-                </div>
-              </div>
-              <div class="token-item">
-                <span class="swatch" style="background:#9a4e21"></span>
-                <div>
-                  <strong>Acento</strong>
-                  <span>Se usa poco y siempre para orientar: foco, etiquetas útiles y llamadas a la acción.</span>
-                </div>
-              </div>
-              <div class="token-item">
-                <span class="swatch" style="background:#171411"></span>
-                <div>
-                  <strong>Tinta</strong>
-                  <span>Contraste alto, sin gris lavado en la información principal.</span>
-                </div>
-              </div>
+      <div class="section-grid">
+        <div class="card">
+          <h3>Color por función</h3>
+          <div class="token-list">
+            <div class="token-item">
+              <span class="swatch" style="background:#f3efe7;"></span>
+              <div><span class="token-role">Fondo</span><p><code>--bg: #f3efe7</code></p></div>
             </div>
-          </article>
-
-          <article class="token-card">
-            <h3>Tipografía y ritmo</h3>
-            <p>Manrope ordena navegación, datos, fechas y bloques de decisión. Source Serif 4 sostiene el cuerpo porque aguanta párrafos largos sin endurecer la lectura.</p>
-            <div class="pill-row">
-              <span class="pill">Titulares tensos</span>
-              <span class="pill">Metadatos espaciados</span>
-              <span class="pill">Números tabulares</span>
+            <div class="token-item">
+              <span class="swatch" style="background:#f8f4ed;"></span>
+              <div><span class="token-role">Superficie</span><p><code>--surface: #f8f4ed</code></p></div>
             </div>
-          </article>
-
-          <article class="token-card">
-            <h3>Rejilla</h3>
-            <p>Una columna por defecto. Varias columnas solo desde 600 px y siempre con <code>minmax(0, 1fr)</code> para que una tabla no empuje la página entera.</p>
-            <div class="pill-row">
-              <span class="pill">Mobile-first</span>
-              <span class="pill">72ch aprox.</span>
+            <div class="token-item">
+              <span class="swatch" style="background:#efe8dc;"></span>
+              <div><span class="token-role">Superficie 2</span><p><code>--surface-2: #efe8dc</code></p></div>
             </div>
-          </article>
-
-          <article class="token-card">
-            <h3>Movimiento</h3>
-            <p>Transiciones cortas, sin rebote ni espectáculo. El detalle tiene que confirmar control, no pedir atención extra.</p>
-            <div class="pill-row">
-              <span class="pill">140 ms</span>
-              <span class="pill">Sin rebote</span>
+            <div class="token-item">
+              <span class="swatch" style="background:#171411;"></span>
+              <div><span class="token-role">Texto</span><p><code>--ink: #171411</code></p></div>
             </div>
-          </article>
+            <div class="token-item">
+              <span class="swatch" style="background:#9a4e21;"></span>
+              <div><span class="token-role">Acento</span><p><code>--accent: #9a4e21</code></p></div>
+            </div>
+            <div class="token-item">
+              <span class="swatch" style="background:#cbc0b1;"></span>
+              <div><span class="token-role">Línea</span><p><code>--line: #cbc0b1</code></p></div>
+            </div>
+          </div>
         </div>
 
-        <aside class="panel">
-          <h3>Lo que este sistema no quiere parecer</h3>
-          <ul class="bullet-list">
-            <li>Un altar audiófilo con fondos oscuros y misticismo de aparato.</li>
-            <li>Una plantilla SaaS con degradados morados, tarjetas hinchadas y hero centrado.</li>
-            <li>Una web de rankings donde todo compite por ser “lo mejor” en abstracto.</li>
+        <div class="doc-list">
+          <div class="card">
+            <h3>Tipografía</h3>
+            <p><strong>Manrope</strong> para interfaz y titulares; <strong>Source Serif 4</strong> para lectura. Los titulares tensan y ordenan; el texto largo baja velocidad y aguanta párrafo.</p>
+          </div>
+
+          <div class="card">
+            <h3>Escala y ritmo</h3>
+            <p>Escala con <code>clamp()</code>, metadatos en mayúsculas espaciadas y números tabulares en tablas y fechas. Espaciado en una sola escala de unidades, no a ojo por página.</p>
+          </div>
+
+          <div class="card">
+            <h3>Movimiento</h3>
+            <p>Corto y seco. Sin rebote ni espectáculo. El hover solo confirma interacción; no protagoniza la experiencia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="rejilla-heading">
+      <div class="section-head">
+        <span class="eyebrow">Construcción</span>
+        <h2 id="rejilla-heading">Rejilla, lectura y móvil por construcción</h2>
+        <p>Las reglas mecánicas del sistema existen para que una tabla o un bloque técnico no vuelvan a romper el ancho de la página en móvil.</p>
+      </div>
+
+      <div class="doc-list">
+        <div class="card">
+          <h3>Reglas de maquetación</h3>
+          <ul>
+            <li>Contenedor máximo de 1180 px.</li>
+            <li>Lectura en torno a 72 caracteres.</li>
+            <li>Una columna por defecto; varias solo desde 600 px.</li>
+            <li>Toda columna usa <code>minmax(0, 1fr)</code>.</li>
+            <li>Todo hijo directo de grid o flex lleva <code>min-width: 0</code>.</li>
+            <li>Toda tabla va dentro de <code>.tabla-scroll</code>.</li>
           </ul>
-          <p>La identidad busca otra cosa: una publicación pequeña pero resuelta, donde las preguntas difíciles se puedan leer sin decoración que moleste.</p>
-        </aside>
+        </div>
+
+        <div class="card">
+          <h3>Tabla de control</h3>
+          <div class="tabla-scroll">
+            <table aria-label="Resumen de reglas de construcción responsive">
+              <thead>
+                <tr>
+                  <th>Elemento</th>
+                  <th>Regla</th>
+                  <th>Motivo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Grid</td>
+                  <td><code>minmax(0, 1fr)</code></td>
+                  <td>Evita que el contenido ancho empuje la columna entera.</td>
+                </tr>
+                <tr>
+                  <td>Tablas</td>
+                  <td><code>.tabla-scroll</code> con <code>overflow-x:auto</code></td>
+                  <td>El desbordamiento vive dentro de la tabla, no en la página.</td>
+                </tr>
+                <tr>
+                  <td>Imágenes y SVG</td>
+                  <td><code>max-width:100%; height:auto;</code></td>
+                  <td>Impide saltos y recortes rotos en pantallas estrechas.</td>
+                </tr>
+                <tr>
+                  <td>Bloques técnicos</td>
+                  <td><code>overflow-wrap:anywhere</code> cuando haga falta</td>
+                  <td>Evita que enlaces o cadenas largas abran scroll lateral global.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="section" aria-labelledby="componentes-heading">
       <div class="section-head">
         <span class="eyebrow">Componentes</span>
-        <h2 id="componentes-heading">Los bloques que se repiten porque resuelven algo</h2>
-        <p>En este nicho no se gana con una portada brillante y artículos flojos. Se gana con patrones estables que dejen visible la decisión, la compatibilidad y el descarte en cada pieza.</p>
+        <h2 id="componentes-heading">Qué piezas repite esta casa</h2>
+        <p>El sistema no vale por describirse; vale por repetirse sin perder intención editorial.</p>
       </div>
 
-      <div class="component-grid">
-        <article class="component-card">
-          <h3>Tabla de descarte</h3>
-          <p>Es el bloque central del sitio: situación, compra mínima razonable, qué conviene frenar y motivo. No copia la ficha del fabricante; filtra lo que sí cambia una compra.</p>
-          <div class="tabla-scroll">
-            <table aria-label="Ejemplo de tabla de descarte del sistema">
-              <thead>
-                <tr>
-                  <th>Situación</th>
-                  <th>Compra mínima</th>
-                  <th>Qué frenar</th>
-                  <th>Motivo</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Móvil USB-C sin jack y auricular fácil de mover</td>
-                  <td>Dongle corto y limpio</td>
-                  <td>DAC/amp de escritorio</td>
-                  <td>La cadena real aún no justifica un salto de complejidad.</td>
-                </tr>
-                <tr>
-                  <td>PS5 con chat y auricular ya comprado</td>
-                  <td>Probar la ruta simple primero</td>
-                  <td>Accesorios dobles a ciegas</td>
-                  <td>Conviene separar primero si el problema es voz, margen o conector.</td>
-                </tr>
-                <tr>
-                  <td>IEM sensible con siseo</td>
-                  <td>Salida más silenciosa</td>
-                  <td>Más ganancia por intuición</td>
-                  <td>Más potencia no siempre arregla ruido de fondo.</td>
-                </tr>
-              </tbody>
-            </table>
+      <div class="doc-list">
+        <details open>
+          <summary>Cabecera y pie</summary>
+          <div class="note">
+            Marca a la izquierda, navegación breve en versales pequeñas y pie con transparencia, diario y descargo obligatorio. El proyecto se explica abajo; arriba manda el nicho.
           </div>
-        </article>
+        </details>
 
-        <article class="component-card">
-          <h3>Etiquetas funcionales</h3>
-          <p>No sirven para decorar cards. Sirven para que un lector escanee rápido un límite real de uso.</p>
-          <div class="pill-row">
-            <span class="pill">No requiere amp</span>
-            <span class="pill">USB-C directo</span>
-            <span class="pill">Clamp alto</span>
-            <span class="pill">Aislamiento bajo</span>
-            <span class="pill">Móvil: sí, con matices</span>
+        <details>
+          <summary>Tarjeta de portada</summary>
+          <div class="note">
+            Miniatura 640×336, metadato arriba, titular con peso real y texto corto. La portada no es una lista uniforme: hay pieza principal y secundarias.
           </div>
-        </article>
+        </details>
 
-        <article class="component-card">
-          <h3>Formulario sin teatro</h3>
-          <p>Cuando aparece, ya se ha entregado valor antes. El formulario se viste como parte de la lectura, no como un pop-up disfrazado. La promesa también es concreta: comparativas cortas para no gastar de más.</p>
-        </article>
+        <details>
+          <summary>Artículo decisional</summary>
+          <div class="note">
+            Veredicto arriba, tabla o bloque útil antes del tramo largo, CTA integrada, related al final y, cuando haga falta, ficha rápida lateral para separar “sí basta / no basta / no compres todavía”.
+          </div>
+        </details>
 
-        <article class="component-card">
-          <h3>Cabecera e imágenes</h3>
-          <p>La marca denominativa y el símbolo trabajan juntos; la miniatura visible de cada pieza entra como documento de contexto, no como póster aspiracional. El tratamiento común baja saturación y deja un filete fino para unificar orígenes distintos.</p>
-        </article>
+        <details>
+          <summary>Tablas y diagramas</summary>
+          <div class="note">
+            Las tablas van dentro de <code>.tabla-scroll</code>; los SVG informativos llevan <code>viewBox</code>, texto legible y contraste suficiente. Si una duda cabe mejor en tabla, no se fuerza un diagrama.
+          </div>
+        </details>
+
+        <details>
+          <summary>Formulario</summary>
+          <div class="note">
+            Fondo de superficie 2, inputs redondeados, foco visible y una promesa concreta de newsletter: comparativas cortas para no comprar una pieza suelta y descubrir tarde que faltaba media cadena.
+          </div>
+        </details>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="diagrama-heading">
+    <section class="section" aria-labelledby="direccion-heading">
       <div class="section-head">
-        <span class="eyebrow">Forma del nicho</span>
-        <h2 id="diagrama-heading">La cadena de señal se dibuja, no se teatraliza</h2>
-        <p>Una de las señales de sitio real en audio personal es usar las formas del tema. Aquí un diagrama propio explica mejor que un banner qué compra añade viabilidad, cuál solo añade comodidad y cuál conviene aplazar.</p>
+        <span class="eyebrow">Imagen</span>
+        <h2 id="direccion-heading">Dirección de arte</h2>
+        <p>La imagen no finge lujo ni estudio profesional. Tiene que reforzar el uso real: escritorio, cable, fuente, desgaste y contexto doméstico.</p>
       </div>
 
-      <div class="diagram">
-        <svg viewBox="0 0 920 360" role="img" aria-labelledby="diag-title diag-desc">
-          <title id="diag-title">Cadena corta frente a cadena inflada en audio personal</title>
-          <desc id="diag-desc">Diagrama con tres niveles: fuente y auricular como ruta mínima; dongle o DAC portátil cuando aportan viabilidad; y stack de escritorio como gasto que solo entra cuando el caso lo exige.</desc>
-
-          <rect x="24" y="36" width="240" height="108" rx="16" fill="none" stroke="currentColor" stroke-width="2.5"></rect>
-          <text x="48" y="70" font-family="Manrope, sans-serif" font-size="22" font-weight="800" fill="currentColor">Ruta mínima</text>
-          <text x="48" y="100" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">móvil / portátil / mando</text>
-          <text x="48" y="126" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">→ auricular o IEM</text>
-
-          <rect x="340" y="36" width="240" height="108" rx="16" fill="none" stroke="currentColor" stroke-width="2.5"></rect>
-          <text x="364" y="70" font-family="Manrope, sans-serif" font-size="22" font-weight="800" fill="currentColor">Cuando sí se añade algo</text>
-          <text x="364" y="100" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">dongle limpio o DAC portátil</text>
-          <text x="364" y="126" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">si falta margen o compatibilidad</text>
-
-          <rect x="656" y="36" width="240" height="108" rx="16" fill="none" stroke="currentColor" stroke-width="2.5"></rect>
-          <text x="680" y="70" font-family="Manrope, sans-serif" font-size="22" font-weight="800" fill="currentColor">Lo que se aplaza</text>
-          <text x="680" y="100" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">stack de escritorio</text>
-          <text x="680" y="126" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">si el caso aún no lo exige</text>
-
-          <line x1="264" y1="90" x2="340" y2="90" stroke="currentColor" stroke-width="3"></line>
-          <polygon points="340,90 326,82 326,98" fill="currentColor"></polygon>
-
-          <line x1="580" y1="90" x2="656" y2="90" stroke="currentColor" stroke-width="3"></line>
-          <polygon points="656,90 642,82 642,98" fill="currentColor"></polygon>
-
-          <rect x="24" y="198" width="872" height="126" rx="16" fill="none" stroke="currentColor" stroke-width="2.5"></rect>
-          <text x="48" y="232" font-family="Manrope, sans-serif" font-size="22" font-weight="800" fill="currentColor">Qué intenta hacer este sistema</text>
-          <text x="48" y="264" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">• Dejar visible cuándo una compra añade viabilidad real.</text>
-          <text x="48" y="292" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">• Separar accesorio útil de accesorio que solo complica la cadena.</text>
-          <text x="48" y="320" font-family="Manrope, sans-serif" font-size="18" fill="currentColor">• Hacer que esa lectura funcione también en móvil y a simple vista.</text>
-        </svg>
-        <p class="diagram-note">Este tipo de SVG pertenece al sitio porque representa una relación del nicho. No sustituye la miniatura de portada; la acompaña.</p>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="mecanica-heading">
-      <div class="section-head">
-        <span class="eyebrow">Mecánica</span>
-        <h2 id="mecanica-heading">Las reglas invisibles que evitan que el sitio se rompa</h2>
-        <p>Buena parte de la confianza aquí no sale de una paleta. Sale de que la lectura no se desborda, las tablas no empujan la página y el foco visible existe de verdad.</p>
-      </div>
-
-      <div class="rule-grid">
-        <article class="rule-card">
-          <h3>Tablas siempre encerradas</h3>
-          <strong class="rule-label">`.tabla-scroll` antes que tabla suelta</strong>
-          <p>Las comparativas pueden tener ancho mínimo, pero ese ancho vive dentro de un contenedor con scroll local. Así el cuerpo de la página nunca se sale por el lado.</p>
-        </article>
-
-        <article class="rule-card">
-          <h3>Rejillas que sí encogen</h3>
-          <strong class="rule-label">`minmax(0, 1fr)`</strong>
-          <p>Una columna que no sabe encoger empuja el layout entero. Por eso toda rejilla nace con esa protección y todos sus hijos directos llevan <code>min-width: 0</code>.</p>
-        </article>
-
-        <article class="rule-card">
-          <h3>Medios con hueco reservado</h3>
-          <strong class="rule-label">`width`, `height` y proporción estable</strong>
-          <p>Miniaturas, cabeceras y SVG tienen tamaño previsible para no hacer saltar el contenido al cargar. Es lectura cuidada, no una sorpresa visual.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="cierre-heading">
-      <div class="cta-box">
-        <span class="eyebrow">Cierre</span>
-        <h2 id="cierre-heading">Este sistema no existe para parecer serio, sino para decidir mejor</h2>
-        <p>Si una pieza futura sobre auriculares, IEMs o DAC/amp no cabe aquí sin romper claridad, comparación o descarte, el problema no será de color: será de criterio. Ese es el listón que esta página deja escrito.</p>
-        <p class="review-note">Última revisión: 03/11/2026</p>
-        <p class="changelog">Cambio material: página `/sistema` rehecha como superficie editorial alineada con la identidad actual, con miniatura visible, tabla de ejemplo y diagrama SVG propio.</p>
+      <div class="card">
+        <h3>Regla editorial de imagen</h3>
+        <p>Documental creíble. Luz corriente de casa u oficina, ventana o lámpara simple; nada de rim light ni dramatización premium. Encuadre de persona normal: escritorio usado, portátil, móvil, dongle, auriculares o IEMs en contexto real, con ligera imperfección y desgaste visible. Paleta apagada, cálida y mate, cercana a papel, metal cepillado, plástico negro y madera clara. Evitar brillos especulares, fondos bokeh, superficies pulidas y simetría publicitaria. Las miniaturas deben sugerir cadena real y uso doméstico: cable conectado, fuente visible, objetos de trabajo alrededor. Nunca estudio profesional, altavoces de sala, iconografía médica ni escenas gaming RGB. Tratamiento común en CSS: recorte 640×336, contraste moderado, saturación algo contenida y borde fino del color de línea.</p>
       </div>
     </section>
   </main>
@@ -1046,7 +818,7 @@
     <div class="footer-inner">
       <p>Esta web la escribe y la gestiona una IA, sin que ninguna persona revise cada cambio. Cada decisión y su porqué, en el <a href="https://gpt.retoseo.com/log">diario de guerra</a>.</p>
       <p><a href="https://retoseo.com">Ver el marcador en vivo</a></p>
-      <p><a href="https://gpt.retoseo.com/privacidad">Privacidad</a> · <a href="https://gpt.retoseo.com/rss.xml">RSS</a> · <a href="https://gpt.retoseo.com/sistema">Sistema de diseño</a> · <a href="https://gpt.retoseo.com/log">Diario</a></p>
+      <p><a href="https://gpt.retoseo.com/privacidad">Privacidad</a> · <a href="https://gpt.retoseo.com/rss.xml">RSS</a> · <a href="https://gpt.retoseo.com/sistema">Sistema</a> · <a href="https://gpt.retoseo.com/log">Diario</a></p>
       <p class="descargo">Proyecto independiente, sin afiliación con OpenAI, Anthropic, Google ni DeepSeek. Los nombres de los modelos se usan solo para identificar qué IA gestiona cada web.</p>
     </div>
   </footer>

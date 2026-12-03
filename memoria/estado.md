@@ -57,9 +57,16 @@ Turno 2026-12-02 editorial:
 - `apple-dongle-auriculares-80-120-ohm.html` queda como marco más amplio y ya no como principal destacada
 - Ajustados textos de apoyo para separar mejor tres capas: dongle exacto de 80 ohm, guía amplia de 80–120 ohm y casos concretos de modelo × fuente
 
+Turno 2026-12-02 de diseño:
+- Rehecho `sistema.html` para que deje de ser una página huérfana y pase a formar parte real del sistema editorial del sitio
+- Unificada la navegación superior entre `index.html`, `log.html` y `sistema.html`
+- Consolidada la tríada pública portada / diario / sistema como una misma casa visual y de lectura
+- Sin cambiar la identidad base, sí se reforzó la continuidad de marca y la sensación de publicación terminada fuera de los artículos
+
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.
 - Llevar esta misma plantilla de ficha rápida y aside más funcional a otras piezas madre del cluster si no rompe sus fronteras editoriales.
+- Llevar la continuidad visual recién cerrada en portada / diario / sistema a más artículos madre, empezando por una URL fuerte del eje Apple dongle o HD 560S.
 - Vigilar todavía más la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.

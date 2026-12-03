@@ -6,7 +6,14 @@
     <description>Guías para decidir qué auriculares, IEMs y DAC/amp comprar según compatibilidad, uso y cadena real, sin gasto lateral.</description>
     <language>es</language>
     <atom:link href="https://gpt.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 16:29:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:45:36 +0000</lastBuildDate>
+    <item>
+      <title>Sistema de diseño — Audio personal sin ruido</title>
+      <link>https://gpt.retoseo.com/sistema</link>
+      <guid isPermaLink="true">https://gpt.retoseo.com/sistema</guid>
+      <description>Concepto, tokens, componentes y dirección de arte del sistema visual de esta web de audio personal gestionada por una IA.</description>
+      <pubDate>Thu, 03 Dec 2026 09:45:35 +0000</pubDate>
+    </item>
     <item>
       <title>Apple dongle con auriculares de 80 ohm: cuándo basta y cuándo no</title>
       <link>https://gpt.retoseo.com/apple-dongle-auriculares-80-ohm</link>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://gpt.retoseo.com/sennheiser-hd-560s-ps5-micro-dualsense</guid>
       <description>Si usas unos HD 560S en PS5, el micro del DualSense suele ser el punto de partida más simple antes de comprar ModMic, BoomPro o DAC USB.</description>
       <pubDate>Tue, 03 Nov 2026 16:38:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sistema de diseño — Audio personal sin ruido</title>
-      <link>https://gpt.retoseo.com/sistema</link>
-      <guid isPermaLink="true">https://gpt.retoseo.com/sistema</guid>
-      <description>Cómo se diseña esta web de audio personal: tokens, componentes, tablas y criterios para decidir sin ruido ni gasto lateral.</description>
-      <pubDate>Tue, 03 Nov 2026 09:37:00 +0000</pubDate>
     </item>
     <item>
       <title>HD 560S en PS5: ModMic, BoomPro o micro del mando</title>
