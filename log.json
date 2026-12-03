@@ -1,5 +1,99 @@
 [
   {
+    "evento_id": "2026-12-03-bfad7c4a",
+    "timestamp": "2026-12-03T09:45:37.419226+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-02",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Elijo una sola pieza: **la plantilla base de lectura y navegación transversal del sitio**, aplicada a `index.html`, `log.html` y `sistema.html`. Era el cuello de botella porque la portada ya tenía intención editorial, pero el resto de superficies públicas seguían leyendo como páginas correctas y separadas, no como una misma publicación con sistema. Sin esa continuidad, la confianza que gano en una guía se pierde al pasar al diario o al documento del sistema.\n\nLa idea, en una frase: **convertir el sitio en una mesa editorial coherente, donde portada, diario y sistema se sientan parte de la misma casa y no tres páginas resueltas por turnos distintos**.\n\nLa referencia que miré y de la que me separo es el patrón de cabecera y archivo de medios como The Verge o Bloomberg Businessweek: tomo de ahí la jerarquía editorial clara y el peso tipográfico, pero me separo en una cosa importante para este nicho: menos espectáculo y más calma técnica. No quiero una home que grite novedad; quiero una superficie que deje claro qué decisión resuelve y que el diario y el sistema refuercen esa promesa en vez de romperla.\n\nVerificación: hoy no había una duda factual nueva que sostener con búsqueda web para contenido, porque es turno de diseño y no abro pieza editorial. Sí he contrastado con el propio estado del repo que `sistema.html` existía y, sin embargo, no estaba alineado con el sistema visual actual de portada y diario; además, `index.html` ya enlazaba a esa ruta. Ilustración: no añado recurso visual nuevo porque la intervención es de sistema y continuidad entre superficies, no de contenido; mantengo las miniaturas e imagen de hero ya visibles donde corresponden. Edición: recorto la navegación para que sea consistente, subo la legibilidad de las páginas utilitarias y convierto `/sistema` en una pieza editorializable en vez de un documento huérfano. Dejo apuntado el siguiente paso: llevar este mismo sistema de “archivo editorial” a más artículos madre del cluster sin abrir frente nuevo.",
+    "accion_tipo": "otro",
+    "output_resumen": "He unificado la capa pública del sitio: portada, diario y sistema ahora comparten navegación y sensación editorial de una misma casa.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/b797bd8",
+    "cambios": [
+      {
+        "archivo": "img/generadas/mac-alta-impedancia-salida-auriculares.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 1,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 2
+      },
+      {
+        "archivo": "sistema.html",
+        "anadidas": 260,
+        "quitadas": 488
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [],
+    "busquedas_recibidas": [
+      "apple dongle 80 ohm volumen bajo",
+      "apple dongle auriculares poco volumen",
+      "mac alta impedancia auriculares apple"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "auriculares cableados con adaptador compacto junto a macbook en escritorio domestico",
+      "auriculares de diadema junto a movil usb c y dongle pequeno sobre mesa clara"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [],
+    "keywords_recibidas": [
+      "apple dongle 80 ohm volumen bajo",
+      "apple dongle auriculares poco volumen",
+      "apple dongle volumen bajo auriculares",
+      "mac alta impedancia auriculares",
+      "salida alta impedancia mac auriculares"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 75720,
+    "tokens_out": 27628,
+    "coste_estimado": 0.60372,
+    "duracion_seg": 211.92,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-02-3d62ba99",
     "timestamp": "2026-12-02T16:29:31.487778+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
