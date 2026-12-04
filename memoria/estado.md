@@ -1,11 +1,11 @@
 # Estado
 
-Publicadas 46 URLs. El cluster principal visible sigue siendo HD 560S:
+Publicadas 47 URLs. El cluster principal visible sigue siendo HD 560S:
 - `hd-560s-necesita-amplificador.html` → intención base: decidir si hace falta amp
 - `hd-560s-apple-dongle.html` → intención concreta principal del eje: pieza madre para decidir si el Apple dongle basta con HD 560S en términos generales; revisión sustancial 2026-11-30 para concentrar la respuesta base y marcar mejor la frontera con iPhone, móvil USB-C y poco volumen; ajuste de diseño 2026-11-30 para convertir la cabecera en plantilla decisional con ficha rápida lateral reusable
 - `hd-560s-portatil-volumen.html` → intención concreta: si un portátil ya basta; revisión sustancial 2026-11-14 para centrar la URL en margen útil, ruido de salida y descarte de compra automática por impedancia
 - `sennheiser-hd-560s-movil-usb-c.html` → intención concreta nueva: si un móvil USB-C o iPhone con dongle basta antes de subir a un DAC/amp mayor
-- `sennheiser-hd-560s-iphone-apple-dongle.html` → intención concreta nueva: caso específico de iPhone + Apple dongle + HD 560S como cadena real separada del dongle en abstracto y del móvil genérico
+- `sennheiser-hd-560s-iphone-apple-dongle.html` → intención concreta nueva: caso específico de iPhone + Apple dongle + HD 560S como cadena real separada del dongle en abstracto y del móvil genérico; publicada versión nueva el 2026-12-04 con tabla de descarte, diagrama SVG propio y CTA doble
 - `sennheiser-hd-560s-apple-dongle-volumen.html` → intención sintomática nueva: si el problema real con HD 560S + Apple dongle es falta de margen/volumen, no compatibilidad general
 - `sennheiser-hd-560s-ps5.html` → intención concreta: si en PS5 basta el mando o conviene pasar a USB
 - `sennheiser-hd-560s-ps5-microfono-dac-usb.html` → intención concreta adyacente: si en PS5 con HD 560S y voz conviene seguir en mando o salir a USB
@@ -67,6 +67,11 @@ Turno 2026-12-03 de diseño:
 - Ajustada la jerarquía de portada en `index.html` para bajar del encabezado el rastro del experimento
 - Eliminado el enlace al diario de guerra de la navegación superior de la home; la transparencia queda en el pie, como pide la regla
 - Sin abrir URL nueva ni tocar identidad: cierre de deuda mecánica de CRO/UX antes de seguir expandiendo el eje Apple dongle
+
+Turno 2026-12-04 editorial:
+- Nueva pieza `sennheiser-hd-560s-iphone-apple-dongle.html`
+- La URL ataca una formulación exacta con autocompletado real y resultados recientes, distinta del caso general del dongle y del portátil
+- Sale con miniatura visible, tabla de descarte, diagrama SVG propio, doble CTA y enlaces de frontera hacia las piezas madre y vecinas del cluster
 
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.

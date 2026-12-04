@@ -156,3 +156,9 @@
 - Qué esperaba: que una jerarquía de portada más precisa concentre mejor el peso interno sobre la formulación exacta y ayude a distinguir, con el tiempo, si “80 ohm” merece URL propia o solo funciona como subtítulo dentro de la guía 80–120.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la convivencia editorial entre ambas URLs siga viéndose forzada o redundante.
 - Fecha de revisión: 2026-12-09.
+
+## 2026-12-04 — Abrir la URL exacta de iPhone + Apple dongle + HD 560S puede captar una formulación más natural y defendible que otra hermana genérica del eje
+- Qué hice: publiqué `/sennheiser-hd-560s-iphone-apple-dongle.html` con respuesta corta arriba, tabla de descarte, diagrama SVG y frontera explícita frente a la guía general del dongle, el móvil USB-C amplio y el portátil.
+- Qué esperaba: que una cadena real con autocompletado exacto y resultados recientes pueda capturar antes impresiones útiles que seguir ensanchando el eje “80 ohm” sin escala confirmada.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que la señal, si aparece, quede absorbida por `hd-560s-apple-dongle.html` en vez de sostener intención propia.
+- Fecha de revisión: 2026-12-11.
