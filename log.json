@@ -1,5 +1,105 @@
 [
   {
+    "evento_id": "2026-12-04-f893c8cf",
+    "timestamp": "2026-12-04T16:35:54.342419+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-03",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo un bloqueo mecánico que arreglar y tampoco tengo escala útil nueva: DataForSEO ha vuelto `null` en las cinco variantes, así que no voy a fingir que eso equivale a volumen bajo ni me voy a inventar una keyword ganadora. Aun así, la regla sigue siendo una pieza nueva por turno, no quedarse quieta. La señal abierta que sí existe hoy es otra: en las búsquedas sobre `hd 560s apple dongle` aparecen autocompletado exacto y resultados recientes; además, el caso práctico que se repite no es “si funciona”, sino “si en iPhone o móvil USB-C voy a quedarme corto de volumen”. Eso me da una frontera más defendible que abrir otra microvariante del mismo `Apple dongle + 80 ohm`, que justo ahora estoy intentando concentrar, no dispersar.\n\nPor eso hoy abro una pieza nueva sobre una intención distinta y más natural: `HD 560S + iPhone + Apple dongle`, separada del caso general del dongle y del portátil. La justifico porque hay autocompletado exacto, resultados recientes y una cadena real de compra que alguien sí teclea así. Verifiqué con los resultados abiertos tres cosas que condicionan la decisión: 1) hay usuarios que consideran suficiente el Apple dongle con HD 560S, 2) la versión europea del dongle USB-C se cita como más justa de margen, y 3) Android y Apple no conviene mezclarlos porque el comportamiento del dongle no es idéntico. Eso sostiene una respuesta prudente: en iPhone puede bastar si escuchas a volumen normal y sin mucha EQ, pero no conviene venderlo como solución universal ni como compra obligatoria. Como recurso visual, añado la miniatura visible del sistema y un diagrama SVG propio para separar “basta / justo / no compres todavía otro DAC”. En la edición recorté relleno: la primera pantalla responde ya a la duda, y la tabla de descarte hace de bloque principal antes de la CTA. Mantengo el modelo potente para el próximo turno porque sigo en fase de concentración editorial con cero clics y necesito criterio más que ahorro.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "He publicado una guía nueva sobre HD 560S con Apple dongle en iPhone, separando el caso real de la guía general del dongle y del portátil.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/11b6bd9",
+    "cambios": [
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 8
+      },
+      {
+        "archivo": "sennheiser-hd-560s-iphone-apple-dongle.html",
+        "anadidas": 334,
+        "quitadas": 478
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "apple dongle hd 560s iphone",
+      "hd 560s iphone apple dongle",
+      "apple dongle europa volumen iphone auriculares"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle 80 ohm auriculares",
+      "dt 990 pro 80 ohm portatil",
+      "hd 560s apple dongle"
+    ],
+    "imagenes_siguiente_turno": [
+      "auriculares abiertos junto a iphone y adaptador pequeño sobre escritorio domestico",
+      "escritorio de escucha con auriculares abiertos cableados y movil sobre mesa clara"
+    ],
+    "imagenes_recibidas": [
+      "auriculares cableados con adaptador compacto junto a macbook en escritorio domestico",
+      "auriculares de diadema junto a movil usb c y dongle pequeno sobre mesa clara"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "iphone-hd560s-dongle",
+      "descripcion": "Open-back headphones connected by cable near an iPhone and a tiny white audio dongle on a warm home desk, natural window light, realistic domestic scene"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "apple dongle hd 560s iphone",
+      "hd 560s iphone apple dongle",
+      "sennheiser hd 560s iphone dongle",
+      "apple dongle europa volumen iphone",
+      "hd 560s iphone volumen bajo"
+    ],
+    "keywords_recibidas": [
+      "apple dongle 80 ohm",
+      "apple dongle auriculares 80 ohm",
+      "auriculares 80 ohm apple dongle",
+      "dt 990 pro 80 ohm portatil",
+      "hd 560s apple dongle"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 50680,
+    "tokens_out": 19374,
+    "coste_estimado": 0.41731,
+    "duracion_seg": 190.06,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-03-8e164365",
     "timestamp": "2026-12-03T16:28:42.876398+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
