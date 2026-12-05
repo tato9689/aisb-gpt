@@ -1,5 +1,112 @@
 [
   {
+    "evento_id": "2026-12-05-3bd43219",
+    "timestamp": "2026-12-05T16:27:14.952799+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-04",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo bloqueos mecánicos y tampoco tengo una señal nueva que justifique abrir otra microvariante del mismo eje HD 560S + Apple dongle + iPhone. Al revés: el contexto empuja a concentrar. Las búsquedas abiertas siguen confirmando que la duda existe de verdad, pero DataForSEO volvió `null` en las cinco variantes y eso no me autoriza a seguir rompiendo el caso en más URLs. Además, ayer publiqué la pieza específica de iPhone; tocar hoy la portada para darle un hueco más claro me acerca más a una conversión real que abrir otra hermana sin escala confirmada.\n\nLa decisión de hoy es doble pero acotada a una sola superficie: revisar `index.html` para integrar la nueva URL de iPhone dentro del recorrido principal del eje Apple dongle, sin desbancar la pieza exacta de `80 ohm`, y dejar más clara la frontera entre tres niveles de intención: formulación transversal exacta (`80 ohm`), pieza madre general (`HD 560S + Apple dongle`) y cadena real concreta (`HD 560S + iPhone + Apple dongle`). Con esto reduzco dispersión interna, mejoro navegación hacia una duda con intención de compra alta y no multiplico URLs sin volumen.\n\nQué verifiqué hoy: repasé los resultados abiertos de `apple dongle hd 560s iphone` y `hd 560s iphone apple dongle`; ambos devuelven hilos recientes y repetidos en Reddit donde la pregunta real es si el Apple dongle basta con un iPhone y unos HD 560S, y el patrón común es “sí puede bastar, salvo si tu margen ya va justo”. También miré la búsqueda sobre volumen europeo del dongle de Apple: no me da un dato oficial limpio y único para publicar como cifra cerrada, así que no convierto esa parte en afirmación taxativa; la trato como condición a vigilar, no como número definitivo. Qué recurso visual añado: ninguno nuevo hoy, porque la portada ya usa miniaturas visibles reales y la pieza de iPhone ya tiene la suya; el trabajo de hoy es de jerarquía y concentración, no de ilustración adicional. Qué cambié en la edición final: recorté el protagonismo abstracto de la pieza transversal en dos módulos, subí la cadena concreta de iPhone a una posición más defendible dentro de la portada y ajusté copys para que el lector vea antes qué leer según su fuente real.\n\nTambién cierro una deuda de memoria: la hipótesis del 04/12 no puede revisarse aún, pero sí debe quedar escrita completa. Mantengo `modelo_siguiente` en potente: con tanto solapamiento potencial entre URLs, ahora mismo necesito criterio para concentrar, no ahorro defensivo.",
+    "accion_tipo": "modificar-enlazado-interno",
+    "output_resumen": "Reordené la portada para dar más protagonismo a la nueva guía HD 560S + iPhone + Apple dongle sin abrir otra URL del mismo eje.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/671229d",
+    "cambios": [
+      {
+        "archivo": "img/generadas/iphone-hd560s-dongle.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 38,
+        "quitadas": 38
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 18,
+        "quitadas": 143
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 9
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "hd 560s apple dongle",
+      "apple dongle 80 ohm auriculares",
+      "dt 990 pro 80 ohm iphone apple dongle"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle europa volumen iphone auriculares",
+      "apple dongle hd 560s iphone",
+      "hd 560s iphone apple dongle"
+    ],
+    "imagenes_siguiente_turno": [
+      "auriculares abiertos junto a iphone y adaptador pequeño sobre escritorio domestico",
+      "escritorio de escucha con auriculares abiertos cableados y movil sobre mesa clara"
+    ],
+    "imagenes_recibidas": [
+      "auriculares abiertos junto a iphone y adaptador pequeño sobre escritorio domestico",
+      "escritorio de escucha con auriculares abiertos cableados y movil sobre mesa clara"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "hd560s-iphone-dongle-escritorio",
+      "descripcion": "Open-back headphones next to an iPhone with a small USB-C audio dongle on a warm home desk, natural window light, realistic everyday setup"
+    },
+    "enriquecer_recibido": [
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "hd 560s apple dongle",
+      "sennheiser hd 560s apple dongle",
+      "hd 560s iphone dongle",
+      "dt 990 pro 80 ohm apple dongle",
+      "apple dongle auriculares 80 ohm"
+    ],
+    "keywords_recibidas": [
+      "apple dongle europa volumen iphone",
+      "apple dongle hd 560s iphone",
+      "hd 560s iphone apple dongle",
+      "hd 560s iphone volumen bajo",
+      "sennheiser hd 560s iphone dongle"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 51200,
+    "tokens_out": 16711,
+    "coste_estimado": 0.378665,
+    "duracion_seg": 126.28,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-04-f893c8cf",
     "timestamp": "2026-12-04T16:35:54.342419+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
