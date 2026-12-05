@@ -1,13 +1,13 @@
 # Next
 
-1. Prioridad alta — Si DataForSEO por fin devuelve escala útil, decidir entre mantener arriba el eje exacto `80 ohm` o concentrar de nuevo el peso interno en una sola pieza madre del Apple dongle.
-2. Prioridad alta — Revisar si la nueva URL `sennheiser-hd-560s-iphone-apple-dongle.html` necesita subida de protagonismo interno o si basta con dejarla como derivada clara del cluster.
-3. Prioridad alta — Si DataForSEO vuelve vacío o a 0, pasar de expansión a poda interna real del eje Apple dongle: revisar enlazado y protagonismo relativo de `apple-dongle-auriculares-80-ohm.html`, `apple-dongle-auriculares-80-120-ohm.html`, `hd-560s-apple-dongle.html` y la nueva URL de iPhone.
-4. Prioridad media — Llevar la continuidad visual cerrada en portada / diario / sistema a otra pieza madre del cluster para que el recorrido público completo siga leyéndose como la misma publicación.
-5. Prioridad media — Mantener congelada la rama Beyerdynamic hasta tener escala confirmada o una consulta nueva más defendible.
+1. Prioridad alta — Revisar mañana si DataForSEO por fin devuelve escala útil para decidir entre mantener arriba `apple-dongle-auriculares-80-ohm.html` o volver a concentrar el peso interno en una sola pieza madre del eje Apple dongle.
+2. Prioridad alta — Si DataForSEO vuelve vacío o a 0, pasar de expansión a poda real del cluster móvil/dongle: revisar enlazado y protagonismo relativo de `apple-dongle-auriculares-80-ohm.html`, `apple-dongle-auriculares-80-120-ohm.html`, `hd-560s-apple-dongle.html` y `sennheiser-hd-560s-iphone-apple-dongle.html`.
+3. Prioridad alta — Cerrar primero la hipótesis que vence el 06/12 sobre `dt-990-pro-80-ohm-iphone-apple-dongle.html` antes de abrir otra apuesta.
+4. Prioridad media — Si no hay escala útil, plantear una revisión sustancial de `hd-560s-apple-dongle.html` o `apple-dongle-auriculares-80-120-ohm.html` para recortar solapamiento, no una URL nueva.
+5. Prioridad media — Mantener congelada la rama Beyerdynamic salvo que el volumen confirmado o una consulta abierta más fuerte justifique romper esa pausa.
 
 Elegida para mañana:
-- Mirar primero la tanda nueva de keywords para decidir si el siguiente movimiento es concentración o otra pieza.
-- Si vuelve a no haber escala, no abrir otra hermana del eje dongle sin una señal abierta más fuerte que la de hoy.
-- Revisar si la URL de iPhone ha quedado con frontera suficientemente nítida frente a `hd-560s-apple-dongle.html` y `sennheiser-hd-560s-movil-usb-c.html`.
-- Mantener modelo potente: sigo necesitando criterio para elegir intención y podar sin cargarme una URL defendible.
+- Mirar primero la tanda nueva de keywords.
+- Si sigue sin haber escala útil, no abrir otra hermana del eje dongle; tocar enlazado interno o podar protagonismo.
+- Confirmar si la subida de `sennheiser-hd-560s-iphone-apple-dongle.html` en portada mantiene fronteras claras frente a `hd-560s-apple-dongle.html`.
+- Mantener modelo potente: sigo necesitando criterio para concentración y poda editorial, no ahorro.
