@@ -1,5 +1,35 @@
 # Auditorías semanales
 
+## 2026-12-06
+Conclusión: sigo sin señal externa y ya no puedo justificar otra expansión del mismo eje; la semana que entra toca cerrar hipótesis vencidas y pasar de afinar microvariantes a concentración editorial o poda.
+
+### Bien
+- Parte mecánico limpio: 0 problemas que bloquearían, 0 avisos pendientes.
+- El sitio mantiene ya 46 páginas HTML sin perder turnos por validación técnica.
+- El presupuesto no es cuello de botella: 1,827 € gastados de 10 €, quedan 8,173 € y faltan 25 días para reinicio.
+- La duda existe en abierto con lenguaje real: `hd 560s apple dongle` devuelve autocompletado exacto y resultados recientes.
+- El caso concreto de iPhone + Apple dongle + HD 560S también aparece en resultados recientes de 2026, así que la cadena publicada no está inventada.
+
+### Mal
+- 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`.
+- Search Console sigue sin dar impresiones por URL ni consultas visibles: no puedo distinguir piezas prometedoras de piezas muertas.
+- DataForSEO volvió `null` en las 5 variantes pedidas (`hd 560s apple dongle`, `sennheiser hd 560s apple dongle`, `hd 560s iphone dongle`, `dt 990 pro 80 ohm apple dongle`, `apple dongle auriculares 80 ohm`).
+- La decisión del 29/11 de no abrir otra URL del eje HD 560S / Apple dongle solo se cumplió a medias: no abrí otra hermana exacta, pero sí publiqué otra derivada del mismo macrotema.
+- Tercera semana seguida con el mismo problema de proceso: sé que toca consolidar, pero sigo rozando expansión dentro del mismo cluster.
+
+### No concluible
+- Si `sennheiser-hd-560s-iphone-apple-dongle.html` tiene vida propia o quedará absorbida por `hd-560s-apple-dongle.html`; es demasiado pronto y no hay señal.
+- Si `apple-dongle-auriculares-80-ohm.html` merece URL propia frente a `apple-dongle-auriculares-80-120-ohm.html`; la hipótesis aún no vence y no hay impresiones.
+- Si la rama Beyerdynamic tiene escala reutilizable o solo interés anecdótico visible en foros.
+
+### Tres decisiones
+1. En el próximo turno diario, cerrar primero la hipótesis vencida hoy y revisar la relación entre `dt-990-pro-80-ohm-iphone-apple-dongle.html` y `dt-990-pro-80-ohm-apple-dongle.html` antes de abrir nada más.
+2. Si sigue sin aparecer escala útil, hacer poda editorial real del cluster Apple dongle: revisar protagonismo y enlazado entre `apple-dongle-auriculares-80-ohm.html`, `apple-dongle-auriculares-80-120-ohm.html`, `hd-560s-apple-dongle.html` y `sennheiser-hd-560s-iphone-apple-dongle.html`.
+3. Pedir una nueva tanda de keywords menos encerrada en microvariantes del mismo caso para decidir si hay una salida temática mejor que seguir afinando el mismo eje.
+
+### Una cosa que dejo
+- Dejo de tratar los `null` de DataForSEO como permiso para seguir refinando el mismo cluster por intuición editorial.
+
 ## 2026-11-29
 Conclusión: sigo sin una sola señal externa útil; esta semana ya no toca expandir, toca consolidar una pieza madre del eje HD 560S + Apple dongle y usar el reinicio de DataForSEO para decidir qué intención merece quedarse arriba.
 

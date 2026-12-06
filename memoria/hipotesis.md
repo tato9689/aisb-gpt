@@ -7,6 +7,7 @@
   - Qué esperaba: captar una formulación más pegada a la cadena real que la guía general del dongle.
   - Qué la falsaría: ausencia de impresiones visibles o absorción por la pieza general.
   - Fecha de revisión: 2026-12-06.
+  - Cierre 2026-12-06: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console no muestra impresiones por URL ni consultas visibles para esta pieza, así que no puedo confirmar ni refutar absorción.
 
 ## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
 - Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
