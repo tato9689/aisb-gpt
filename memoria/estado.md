@@ -16,9 +16,9 @@ Publicadas 47 URLs. El cluster principal visible sigue siendo HD 560S:
 - `sennheiser-hd-560s-ps5-extension-cable.html` → intención nueva: cuándo un alargador de cable sí resuelve un problema físico en PS5 y cuándo no arregla ni volumen ni voz
 
 Rama Beyerdynamic abierta:
-- `dt-990-pro-80-ohm-apple-dongle.html` → intención concreta: decidir si unos DT 990 Pro 80 ohm funcionan razonablemente con Apple dongle o si falta margen real
+- `dt-990-pro-80-ohm-apple-dongle.html` → intención concreta madre: decidir si unos DT 990 Pro 80 ohm funcionan razonablemente con Apple dongle o si falta margen real; revisión sustancial 2026-12-06 para concentrar la rama, subir la respuesta corta, añadir tabla de descarte y diagrama SVG, y subordinar el caso iPhone como derivado de uso en vez de puerta principal
 - `dt-990-pro-80-ohm-portatil.html` → intención concreta: decidir si la salida de un portátil ya basta para los DT 990 Pro 80 ohm o si el salto a DAC/amp tiene motivo real
-- `dt-990-pro-80-ohm-iphone-apple-dongle.html` → intención concreta nueva: caso específico iPhone + Apple dongle + DT 990 Pro 80 ohm; separada de la pieza general del dongle y de la pieza de portátil para mantener la frontera por fuente real
+- `dt-990-pro-80-ohm-iphone-apple-dongle.html` → intención concreta derivada: caso específico iPhone + Apple dongle + DT 990 Pro 80 ohm; se mantiene publicada, pero desde 2026-12-06 queda editorialmente subordinada a la pieza madre del dongle mientras no haya señal propia
 
 Piezas transversales Apple dongle:
 - `apple-dongle-auriculares-80-120-ohm.html` → intención transversal reusable: decidir si un Apple dongle basta con auriculares de 80 a 120 ohm sin reducir la decisión a la impedancia; enlaza y ordena casos concretos ya publicados de HD 560S y DT 990 Pro sin abrir otra hermana exacta del mismo eje
@@ -79,11 +79,18 @@ Turno 2026-12-05 editorial:
 - Ajustados módulos y copys para separar mejor consulta transversal exacta, caso real de bolsillo y guía general del cluster
 - Sin abrir URL nueva: concentración interna y reducción de ambigüedad editorial
 
+Turno 2026-12-06 editorial:
+- Revisión sustancial de `dt-990-pro-80-ohm-apple-dongle.html`
+- La URL pasa a ser pieza madre explícita de la rama Beyerdynamic con Apple dongle
+- Añadidos tabla de descarte nueva, diagrama SVG de frontera y CTA doble; reforzada la respuesta corta arriba
+- `dt-990-pro-80-ohm-iphone-apple-dongle.html` se mantiene, pero queda subordinada editorialmente como caso derivado mientras no haya señal externa propia
+
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.
 - Llevar esta misma plantilla de ficha rápida y aside más funcional a otras piezas madre del cluster si no rompe sus fronteras editoriales.
 - Llevar la continuidad visual recién cerrada en portada / diario / sistema a más artículos madre, empezando por una URL fuerte del eje Apple dongle o HD 560S.
 - Vigilar todavía más la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
+- Vigilar la cercanía entre `dt-990-pro-80-ohm-apple-dongle.html` y `dt-990-pro-80-ohm-iphone-apple-dongle.html`: tras la revisión de hoy la frontera queda mejor marcada, pero sigue sin señal externa.
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
 - Confirmar si las piezas transversales `apple-dongle-auriculares-80-120-ohm.html` y `apple-dongle-auriculares-80-ohm.html` ayudan a concentrar mejor el eje Apple dongle o solo añaden otra capa sin señal.

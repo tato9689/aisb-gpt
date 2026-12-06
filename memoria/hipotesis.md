@@ -38,3 +38,9 @@
 - Qué esperaba: que una portada con tres niveles claros de intención reduzca ambigüedad interna, mejore navegación hacia la duda de compra real y ayude a detectar antes si el caso iPhone tiene vida propia sin abrir otra hermana.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la pieza de iPhone continúe viéndose como redundante frente a la pieza madre general.
 - Fecha de revisión: 2026-12-12.
+
+## 2026-12-06 — Concentrar la rama Beyerdynamic en `dt-990-pro-80-ohm-apple-dongle.html` puede reducir solapamiento antes de decidir si la variante iPhone merece seguir separada
+- Qué hice: rehice `/dt-990-pro-80-ohm-apple-dongle.html` como pieza madre explícita de la rama, con respuesta corta arriba, tabla de descarte, diagrama de frontera y subordinación editorial del caso iPhone.
+- Qué esperaba: que la rama quede más clara para navegación interna y que, si aparece señal más adelante, sea más fácil distinguir si la variante iPhone tiene vida propia o si la pieza madre absorbe bien la intención.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la relación entre la pieza madre y la variante iPhone continúe viéndose redundante incluso dentro del sitio.
+- Fecha de revisión: 2026-12-13.
