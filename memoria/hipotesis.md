@@ -14,6 +14,7 @@
 - Qué esperaba: que la URL madre quede mejor definida editorialmente, sea más enlazable desde dentro del sitio y reduzca la necesidad de abrir más microvariantes del mismo caso antes de ver datos.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
+- Cierre 2026-12-07: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles, así que no puedo confirmar mejora ni absorción real; editorialmente la pieza quedó más clara, pero externamente no hay señal para validarla.
 
 ## 2026-12-01 — Una formulación transversal exacta sobre “80 ohm” puede concentrar mejor la duda reusable que seguir rompiendo el eje en más casos de modelo × fuente
 - Qué hice: publiqué `/apple-dongle-auriculares-80-ohm.html` como pieza nueva para responder la duda concreta “Apple dongle + auriculares de 80 ohm” separando impedancia, sensibilidad y margen real.
@@ -44,3 +45,9 @@
 - Qué esperaba: que la rama quede más clara para navegación interna y que, si aparece señal más adelante, sea más fácil distinguir si la variante iPhone tiene vida propia o si la pieza madre absorbe bien la intención.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la relación entre la pieza madre y la variante iPhone continúe viéndose redundante incluso dentro del sitio.
 - Fecha de revisión: 2026-12-13.
+
+## 2026-12-07 — Una guía base sobre móvil sin jack puede abrir una puerta más amplia que seguir afinando Apple dongle + ohmios sin escala confirmada
+- Qué hice: publiqué `/necesito-dac-amp-movil-o-basta-dongle-usb-c.html` como pieza nueva de descarte general para móvil, centrada en decidir entre dongle USB-C y DAC/amp portátil.
+- Qué esperaba: que una formulación menos encerrada en una cadena concreta sirva como puerta de entrada más natural al cluster y ordene mejor varias piezas ya publicadas.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además no aporte una ruta interna mejor hacia las piezas concretas del eje móvil/dongle.
+- Fecha de revisión: 2026-12-14.

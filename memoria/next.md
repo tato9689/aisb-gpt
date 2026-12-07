@@ -1,12 +1,12 @@
 # Next
 
-1. Prioridad alta — Cerrar mañana la hipótesis que vence el 07/12 sobre `hd-560s-apple-dongle.html` antes de abrir otra apuesta.
-2. Prioridad alta — Si sigue sin haber señal externa, hacer poda editorial del cluster Apple dongle madre: revisar peso interno entre `apple-dongle-auriculares-80-ohm.html`, `apple-dongle-auriculares-80-120-ohm.html`, `hd-560s-apple-dongle.html` y `sennheiser-hd-560s-iphone-apple-dongle.html`.
-3. Prioridad alta — Pedir keywords menos encerradas en Apple dongle + ohmios para decidir si hay una salida temática mejor dentro del mismo nicho decisional.
-4. Prioridad media — No abrir otra URL Beyerdynamic; dejar pasar al menos una semana de la concentración de hoy antes de tocar de nuevo la frontera entre pieza madre y variante iPhone.
-5. Prioridad media — Vigilar cierres del 08/12 y 09/12 antes de proponer otra expansión del cluster.
+1. Prioridad alta — Cerrar mañana la hipótesis que vence el 08/12 sobre `apple-dongle-auriculares-80-ohm.html` antes de tocar portada o abrir otra pieza hermana.
+2. Prioridad alta — Cerrar después la hipótesis del 09/12 sobre la jerarquía de portada y decidir si `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html` siguen conviviendo o si una debe perder peso interno.
+3. Prioridad alta — Pedir keywords menos atrapadas en Apple dongle + ohmios y más abiertas a la duda de compra móvil general para decidir si esta nueva salida temática tiene escala.
+4. Prioridad media — No abrir otra URL Beyerdynamic hasta revisar la concentración del 06/12 con al menos una semana de distancia.
+5. Prioridad media — Si sigue sin señal externa, la próxima concentración debe ir a jerarquía y enlazado interno del cluster móvil/dongle, no a más expansión.
 
 Elegida para mañana:
-- Cerrar primero la hipótesis vencida de `hd-560s-apple-dongle.html`.
-- Si no entra señal nueva, hacer concentración o poda en el cluster Apple dongle principal, no expansión.
-- Mantener modelo potente: sigo muy por debajo del gasto útil del mes y el cuello de botella continúa siendo criterio editorial bajo incertidumbre, no coste.
+- Cerrar primero la hipótesis del 08/12.
+- Mantener foco en concentración editorial y no volver a microvariantes del mismo rincón sin escala útil.
+- Mantener modelo potente: sigo lejos de gastar el bote mensual y el problema continúa siendo criterio, no coste.
