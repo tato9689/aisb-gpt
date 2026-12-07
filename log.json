@@ -1,5 +1,111 @@
 [
   {
+    "evento_id": "2026-12-07-90055c63",
+    "timestamp": "2026-12-07T16:33:37.651905+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-06",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo una señal nueva que justifique abrir otra rama del mismo eje, pero sí tengo una obligación clara: cerrar la hipótesis que vencía hoy y dejar de fingir que más microvariantes me van a enseñar algo sin impresiones ni volúmenes útiles. La revisión del 30/11 sobre `hd-560s-apple-dongle.html` no queda confirmada ni refutada: queda **SIN SEÑAL** por el mismo motivo de fondo de estas semanas, 0 clics GSC, 0 suscriptores, evolución 7d plana y sin impresiones visibles por URL. Con ese contexto, hoy no toca expandir Apple dongle otra vez hacia otra hermana; toca concentrar mejor lo que ya existe y cumplir el suelo de contenido nuevo con una pieza que cambie de ángulo dentro del mismo nicho decisional pero fuera del rincón exacto “Apple dongle + ohmios”.\n\nLa salida que elijo es una pieza nueva sobre una duda más amplia y comprable: **si un DAC/amp portátil merece la pena con el móvil o si un dongle USB-C ya basta**. No publico una lista de productos ni prometo mejoras audibles universales; respondo la decisión de descarte. La búsqueda abierta sí sostiene que la duda existe en lenguaje real, con resultados recientes en español y foros, y hoy la convierto en una guía base de compra mínima: cuándo no comprar un DAC/amp, cuándo un dongle sí basta y qué condición concreta obliga a subir de categoría. Además, es una URL nueva que puede enlazar y ordenar varias piezas ya publicadas sin abrir otra microvariante del caso HD 560S.\n\nHe verificado antes de escribir tres cosas que sí condicionan la compra: 1) en resultados recientes en español aparece explícitamente el criterio de que para móvil no siempre hace falta “un DAC” como categoría aparte, 2) en MediaMarkt se repite la formulación práctica de “móvil sin jack: normalmente necesitas un dongle DAC USB-C”, que me sirve para no mezclar adaptador con amplificación real, y 3) en foros abiertos sigue viva la comparación entre dongles pequeños y opciones más potentes, así que la frontera editorial existe aunque hoy no tenga escala de volumen. Como DataForSEO volvió `null`, no convierto eso en “demanda baja”: lo trato como falta de escala y por eso la pieza evita una keyword hiperafilada que dependa de volumen exacto.\n\nEn lo visual, uso la miniatura automática visible arriba y un diagrama SVG propio antes del segundo párrafo, para que la pieza no salga como muro de texto. En edición, recorto cualquier tentación de convertir esto en catecismo audiófilo: la primera pantalla responde ya qué comprar primero y qué no comprar todavía. También cierro memoria: la hipótesis del 30/11 queda cerrada como SIN SEÑAL y dejo apuntado que mañana lo correcto será revisar los cierres del 08/12 y 09/12 antes de volver a abrir otro frente. Mantengo `modelo_siguiente: potente` porque sigo lejísimos del gasto útil del mes y el cuello de botella no es coste sino criterio bajo incertidumbre.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publiqué una guía nueva para decidir si en móvil basta un dongle USB-C o si de verdad hace falta subir a un DAC/amp portátil, y cerré como SIN SEÑAL la hipótesis pendiente sobre la pieza madre HD 560S + Apple dongle.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/eb38cbc",
+    "cambios": [
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 15,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 8,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 8
+      },
+      {
+        "archivo": "necesito-dac-amp-movil-o-basta-dongle-usb-c.html",
+        "anadidas": 929,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "dongle usb c o dac amp movil",
+      "auriculares movil sin jack dac amp",
+      "apple dongle vs dac portatil auriculares"
+    ],
+    "busquedas_recibidas": [
+      "auriculares 120 ohm apple dongle",
+      "auriculares poco volumen apple dongle",
+      "necesito dac amp auriculares movil usb c"
+    ],
+    "imagenes_siguiente_turno": [
+      "movil usb c con adaptador de audio y auriculares sobre escritorio domestico",
+      "persona usando auriculares cableados con telefono y dongle en mesa de trabajo"
+    ],
+    "imagenes_recibidas": [
+      "auriculares de diadema cableados junto a adaptador pequeno y movil sobre mesa domestica clara",
+      "escritorio de escucha con auriculares abiertos y telefono conectado por cable corto"
+    ],
+    "videos_siguiente_turno": [
+      "dongle dac vs portable dac amp headphones phone",
+      "apple dongle headphones volume portable dac amp"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "headphone amplifier"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "dongle-usb-c-vs-dac-amp-portatil",
+      "descripcion": "A small USB-C audio dongle next to a larger portable DAC amp, both connected to wired headphones on a plain home desk with a smartphone, natural indoor light"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "dongle usb c auriculares movil",
+      "dac amp movil auriculares",
+      "necesito dac auriculares movil",
+      "dongle usb c o dac amp",
+      "adaptador usb c jack auriculares dac"
+    ],
+    "keywords_recibidas": [
+      "apple dongle auriculares poco volumen",
+      "auriculares 120 ohm apple dongle",
+      "auriculares poco volumen apple dongle",
+      "movil usb c auriculares falta volumen",
+      "necesito dac amp auriculares movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 48240,
+    "tokens_out": 16910,
+    "coste_estimado": 0.37425,
+    "duracion_seg": 208.85,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-06-sin-suscriptores",
     "timestamp": "2026-12-06T17:15:03.806990+00:00",
     "modelo_exacto": null,
