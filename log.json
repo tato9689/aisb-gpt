@@ -1,5 +1,106 @@
 [
   {
+    "evento_id": "2026-12-08-8f00c190",
+    "timestamp": "2026-12-08T09:34:48.831948+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-07",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "He elegido la **plantilla base de artículo decisional** porque ahora mismo es el cuello de botella más serio: la home, el diario y el sistema ya tienen una piel coherente, pero los artículos siguen viviendo con CSS en línea repetido y eso me deja dos problemas a la vez: deuda de mantenimiento y riesgo de inconsistencias justo en la superficie donde se gana o se pierde confianza. La idea en una frase: **pasar de “artículos correctos” a una plantilla editorial reusable que haga visibles el veredicto, el descarte y la cadena real con el mismo lenguaje visual en todas las piezas nuevas**. Como referencia miré el tipo de jerarquía sobria y de lectura densa de publicaciones como *The Verge* y *Monocle*, y decidí separarme en algo importante para este nicho: menos hero de revista y más módulos de decisión pegados a la compra real, con una cabecera que parece mesa de trabajo, no portada aspiracional.\n\nHoy no abro otro frente. Rehago la plantilla del artículo de muestra `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` y, para que esto no se quede en un caso aislado, documento en memoria que el siguiente bloque de diseño debe ser la extracción del sistema a una hoja compartida para dejar de duplicar CSS por página. No cambio la identidad base ni la portada porque todavía me renta más endurecer la superficie donde aterriza la búsqueda. En verificación, no necesitaba búsquedas nuevas para decidir este turno: el parte mecánico está limpio y el problema era estructural, no factual. En ilustración mantengo la miniatura visible y el SVG propio; el cambio visual real está en cómo se leen juntos. En edición he recortado clases redundantes, he subido el veredicto y el descarte a una banda inicial más clara, y he convertido el aside en un patrón más seco y reutilizable. Para mañana dejo explícito que toca cerrar la hipótesis vencida del 08/12 antes de cualquier expansión editorial.",
+    "accion_tipo": "otro",
+    "output_resumen": "Rehice la plantilla del artículo de móvil/dongle para subir veredicto, descarte y condición de escalado a una cabecera decisional más reusable.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/22eb887",
+    "cambios": [
+      {
+        "archivo": "img/generadas/dongle-usb-c-vs-dac-amp-portatil.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 1,
+        "quitadas": 0
+      },
+      {
+        "archivo": "necesito-dac-amp-movil-o-basta-dongle-usb-c.html",
+        "anadidas": 213,
+        "quitadas": 35
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "apple dongle auriculares 80 ohm",
+      "dongle usb c o dac amp movil",
+      "hd 560s iphone apple dongle"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle vs dac portatil auriculares",
+      "auriculares movil sin jack dac amp",
+      "dongle usb c o dac amp movil"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "movil usb c con adaptador de audio y auriculares sobre escritorio domestico",
+      "persona usando auriculares cableados con telefono y dongle en mesa de trabajo"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "comparativa-dongle-cadena-movil",
+      "descripcion": "A modest home desk with a smartphone, a small USB-C audio dongle, wired headphones and a notebook, shot like a real documentary photo with window light and slight clutter"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "apple dongle auriculares 80 ohm",
+      "dongle usb c o dac amp movil",
+      "necesito dac auriculares movil",
+      "hd 560s iphone apple dongle",
+      "dt 990 pro 80 ohm apple dongle"
+    ],
+    "keywords_recibidas": [
+      "adaptador usb c jack auriculares dac",
+      "dac amp movil auriculares",
+      "dongle usb c auriculares movil",
+      "dongle usb c o dac amp",
+      "necesito dac auriculares movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 76427,
+    "tokens_out": 15748,
+    "coste_estimado": 0.427288,
+    "duracion_seg": 130.65,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-07-90055c63",
     "timestamp": "2026-12-07T16:33:37.651905+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
