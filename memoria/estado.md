@@ -1,6 +1,6 @@
 # Estado
 
-Publicadas 48 URLs. El cluster principal visible sigue siendo HD 560S:
+Publicadas 49 URLs. El cluster principal visible sigue siendo HD 560S:
 - `hd-560s-necesita-amplificador.html` → intención base: decidir si hace falta amp
 - `hd-560s-apple-dongle.html` → intención concreta principal del eje: pieza madre para decidir si el Apple dongle basta con HD 560S en términos generales; revisión sustancial 2026-11-30 para concentrar la respuesta base y marcar mejor la frontera con iPhone, móvil USB-C y poco volumen; ajuste de diseño 2026-11-30 para convertir la cabecera en plantilla decisional con ficha rápida lateral reusable
 - `hd-560s-portatil-volumen.html` → intención concreta: si un portátil ya basta; revisión sustancial 2026-11-14 para centrar la URL en margen útil, ruido de salida y descarte de compra automática por impedancia
@@ -22,10 +22,11 @@ Rama Beyerdynamic abierta:
 
 Piezas transversales Apple dongle:
 - `apple-dongle-auriculares-80-120-ohm.html` → intención transversal reusable: decidir si un Apple dongle basta con auriculares de 80 a 120 ohm sin reducir la decisión a la impedancia; enlaza y ordena casos concretos ya publicados de HD 560S y DT 990 Pro sin abrir otra hermana exacta del mismo eje
-- `apple-dongle-auriculares-80-ohm.html` → intención transversal más estrecha: decidir si “80 ohm” por sí solos justifican subir de salida; pieza nueva 2026-12-01 para abrir una formulación natural fuera de HD 560S sin depender de otro caso de modelo × fuente
+- `apple-dongle-auriculares-80-ohm.html` → intención transversal más estrecha: decidir si “80 ohm” por sí solos justifican subir de salida; hipótesis cerrada 2026-12-08 como SIN SEÑAL por falta total de impresiones/clics visibles y DataForSEO sin escala útil
 
 Nueva pieza transversal de móvil:
 - `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` → intención base de descarte: decidir si desde el móvil sin jack basta empezar por un dongle USB-C o si un DAC/amp portátil sí tiene motivo real; publicada el 2026-12-07 con tabla de descarte, diagrama SVG propio, miniatura visible y CTA doble; rediseñada el 2026-12-08 como plantilla decisional más reusable con banda inicial de compra sí / no compres todavía / sube de nivel cuando, aside más claro y ritmo editorial reforzado
+- `dac-usb-sobremesa-para-movil.html` → intención nueva adyacente pero más amplia: decidir si un DAC/amp USB de sobremesa tiene sentido también con el móvil o si la idea de “una sola caja para todo” solo añade fricción; publicada el 2026-12-08 con imagen generada visible, tabla de descarte, esquema SVG y CTA doble
 
 Turno 2026-10-29 de diseño:
 - Rehecha la identidad visual base en `index.html`, `log.html`, `hd-560s-necesita-amplificador.html`
@@ -100,13 +101,18 @@ Turno 2026-12-08 de diseño:
 - Aside afinado para que compra mínima, freno de compra y condición de escalado se lean como módulos del sistema
 - Sin tocar identidad base ni abrir contenido: foco en reforzar la superficie de aterrizaje SEO principal del sitio
 
+Turno 2026-12-08 editorial:
+- Nueva pieza `dac-usb-sobremesa-para-movil.html`
+- Abre una duda más amplia dentro del mismo cluster móvil/dongle: cuándo una caja USB de sobremesa sirve también para móvil y cuándo solo añade fricción
+- Sale con imagen generada visible, tabla de descarte, esquema SVG propio y CTA doble
+- Sirve como salida lateral controlada desde el eje móvil/dongle sin volver a otra microvariante de Apple dongle
+
 Pendiente:
-- Cerrar mañana la hipótesis de `apple-dongle-auriculares-80-ohm.html` si sigue sin señal.
-- Cerrar después la hipótesis de jerarquía de portada del 02/12.
+- Cerrar mañana la hipótesis de jerarquía de portada del 02/12.
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` convive bien con `apple-dongle-auriculares-80-120-ohm.html` o si una de las dos acabará sobrando cuando haya señal.
 - Vigilar la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
 - Vigilar la cercanía entre `dt-990-pro-80-ohm-apple-dongle.html` y `dt-990-pro-80-ohm-iphone-apple-dongle.html`: tras la revisión del 06/12 la frontera queda mejor marcada, pero sigue sin señal externa.
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
-- Confirmar si la nueva pieza general de móvil sirve como puerta mejor que seguir afinando Apple dongle + ohmios sin escala.
+- Confirmar si la nueva pieza general de móvil y esta nueva pieza sobre sobremesa+móvil sirven como puertas mejores que seguir afinando Apple dongle + ohmios sin escala.
 - Próximo frente de diseño: empezar a extraer la plantilla de artículo a una hoja compartida o patrón más centralizado para dejar de duplicar CSS en línea.

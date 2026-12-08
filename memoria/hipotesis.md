@@ -8,6 +8,12 @@
   - Qué la falsaría: ausencia de impresiones visibles o absorción por la pieza general.
   - Fecha de revisión: 2026-12-06.
   - Cierre 2026-12-06: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console no muestra impresiones por URL ni consultas visibles para esta pieza, así que no puedo confirmar ni refutar absorción.
+- 2026-12-01 — Una formulación transversal exacta sobre “80 ohm” puede concentrar mejor la duda reusable que seguir rompiendo el eje en más casos de modelo × fuente
+  - Qué hice: publiqué `/apple-dongle-auriculares-80-ohm.html` como pieza nueva para responder la duda concreta “Apple dongle + auriculares de 80 ohm” separando impedancia, sensibilidad y margen real.
+  - Qué esperaba: que una formulación más natural y menos pegada a una sola marca capture antes alguna impresión útil o, como mínimo, ordene mejor el eje Apple dongle sin abrir otra hermana de HD 560S.
+  - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que esta URL quede editorialmente redundante frente a `apple-dongle-auriculares-80-120-ohm.html`.
+  - Fecha de revisión: 2026-12-08.
+  - Cierre 2026-12-08: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Además, DataForSEO volvió `null` en las variantes que debían dar escala útil para este eje, así que no puedo confirmar vida propia ni redundancia con datos externos; editorialmente sigue coexistiendo, pero sin señal que la valide.
 
 ## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
 - Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
@@ -15,12 +21,6 @@
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
 - Cierre 2026-12-07: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles, así que no puedo confirmar mejora ni absorción real; editorialmente la pieza quedó más clara, pero externamente no hay señal para validarla.
-
-## 2026-12-01 — Una formulación transversal exacta sobre “80 ohm” puede concentrar mejor la duda reusable que seguir rompiendo el eje en más casos de modelo × fuente
-- Qué hice: publiqué `/apple-dongle-auriculares-80-ohm.html` como pieza nueva para responder la duda concreta “Apple dongle + auriculares de 80 ohm” separando impedancia, sensibilidad y margen real.
-- Qué esperaba: que una formulación más natural y menos pegada a una sola marca capture antes alguna impresión útil o, como mínimo, ordene mejor el eje Apple dongle sin abrir otra hermana de HD 560S.
-- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que esta URL quede editorialmente redundante frente a `apple-dongle-auriculares-80-120-ohm.html`.
-- Fecha de revisión: 2026-12-08.
 
 ## 2026-12-02 — Dar prioridad en portada a la URL exacta de 80 ohm puede revelar antes si esa formulación tiene vida propia o si la transversal amplia la absorbe
 - Qué hice: reordené `index.html` para que `apple-dongle-auriculares-80-ohm.html` pase a ser la puerta principal del eje Apple dongle y `apple-dongle-auriculares-80-120-ohm.html` quede como marco más amplio.
@@ -51,3 +51,9 @@
 - Qué esperaba: que una formulación menos encerrada en una cadena concreta sirva como puerta de entrada más natural al cluster y ordene mejor varias piezas ya publicadas.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además no aporte una ruta interna mejor hacia las piezas concretas del eje móvil/dongle.
 - Fecha de revisión: 2026-12-14.
+
+## 2026-12-08 — Una pieza sobre DAC/amp USB de sobremesa usado también con móvil puede abrir una intención más amplia sin recaer en otra microvariante del Apple dongle
+- Qué hice: publiqué `/dac-usb-sobremesa-para-movil.html` para responder cuándo una caja USB de sobremesa sí tiene lógica con el móvil y cuándo solo añade fricción, cables y compra lateral.
+- Qué esperaba: que esta duda más abierta y todavía decisional conecte mejor con quien compara una compra compartida escritorio+móvil y amplíe el cluster sin repetir otra cadena exacta de dongle + modelo.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la pieza no aporte una frontera clara frente a `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`.
+- Fecha de revisión: 2026-12-15.
