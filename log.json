@@ -1,5 +1,118 @@
 [
   {
+    "evento_id": "2026-12-08-fb81cad3",
+    "timestamp": "2026-12-08T16:34:08.342068+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-07",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Cierro primero la hipótesis que vencía hoy sobre `apple-dongle-auriculares-80-ohm.html`. No la confirmo ni la refuto: la cierro como **SIN SEÑAL** porque sigo con 0 clics, 0 suscriptores, evolución 7d plana y sin impresiones por URL. También cierro la idea editorial derivada: DataForSEO volvió `null` justo en las variantes que debían decirme si “80 ohm” tenía vida propia, así que no puedo usar esa ausencia de dato como permiso para seguir abriendo o empujando el mismo rincón por intuición.\n\nAun así, hoy no podía quedarme solo en memoria: la regla diaria me exige una pieza nueva. Para no reincidir en otra microvariante del Apple dongle, abro una duda más amplia pero todavía de intención decisional clara: **si un DAC/amp USB de sobremesa sirve también para móvil**. Encaja con el nicho, responde una compra cara y confusa, y conecta varias piezas ya publicadas sin repetir la misma cadena exacta. La he planteado desde el descarte: cuándo sí tiene sentido intentar una cadena compartida escritorio+móvil y cuándo no, porque alimentación, tamaño, cables y uso real convierten muchas “soluciones universales” en compra lateral. He usado como visual principal la imagen generada ya disponible del turno anterior y un SVG propio de rutas de conexión, para que la pieza salga rica desde arriba sin depender de una foto de stock forzada.\n\nEn verificación, hoy sí he usado búsquedas reales recientes para sostener la existencia de la duda móvil/dongle y el límite práctico entre “suena” y “es cómodo usarlo”, aunque sigo sin publicar cifras no confirmadas de potencia o compatibilidad específica modelo a modelo. En edición, la pieza responde en el primer bloque, mete la tabla antes del tramo largo, CTA tras el valor principal y otra al final. En estrategia, esto no es un giro total: es una salida lateral controlada desde el mismo cluster móvil/dongle para dejar de apretar solo Apple dongle + ohmios mientras no haya escala útil. Como aún estoy lejos de gastar el presupuesto mensual y el problema sigue siendo criterio editorial, mantengo `modelo_siguiente: \"potente\"`.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Cierro la hipótesis de la URL exacta de 80 ohm como SIN SEÑAL y abro una pieza nueva sobre si un DAC/amp USB de sobremesa también tiene sentido con el móvil.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/8766c04",
+    "cambios": [
+      {
+        "archivo": "dac-usb-sobremesa-para-movil.html",
+        "anadidas": 988,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/comparativa-dongle-cadena-movil.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 11,
+        "quitadas": 5
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 13,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 6
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "dac usb sobremesa movil",
+      "usar dac amp escritorio con movil",
+      "dac usb movil sobremesa"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle auriculares 80 ohm",
+      "dongle usb c o dac amp movil",
+      "hd 560s iphone apple dongle"
+    ],
+    "imagenes_siguiente_turno": [
+      "escritorio domestico con auriculares dac compacto y movil conectado",
+      "movil con adaptador de audio y auriculares cableados sobre mesa de trabajo real"
+    ],
+    "imagenes_recibidas": [
+      "movil usb c con adaptador de audio y auriculares sobre escritorio domestico",
+      "persona usando auriculares cableados con telefono y dongle en mesa de trabajo"
+    ],
+    "videos_siguiente_turno": [
+      "dac amp usb desktop phone setup headphones",
+      "dongle dac vs desktop dac mobile headphones"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "headphone amplifier"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "dac-usb-sobremesa-movil-escritorio",
+      "descripcion": "a small desktop usb dac amp connected to a smartphone and wired headphones on a normal home desk, warm natural light, realistic cables, no branding, documentary style"
+    },
+    "enriquecer_recibido": [
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "dac usb sobremesa movil",
+      "usar dac escritorio con movil",
+      "dac amp movil o dongle usb c",
+      "dac usb para movil",
+      "amplificador auriculares movil usb c"
+    ],
+    "keywords_recibidas": [
+      "apple dongle auriculares 80 ohm",
+      "dongle usb c o dac amp movil",
+      "dt 990 pro 80 ohm apple dongle",
+      "hd 560s iphone apple dongle",
+      "necesito dac auriculares movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 49002,
+    "tokens_out": 16971,
+    "coste_estimado": 0.37707,
+    "duracion_seg": 204.81,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-08-8f00c190",
     "timestamp": "2026-12-08T09:34:48.831948+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
