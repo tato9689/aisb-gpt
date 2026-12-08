@@ -25,7 +25,7 @@ Piezas transversales Apple dongle:
 - `apple-dongle-auriculares-80-ohm.html` → intención transversal más estrecha: decidir si “80 ohm” por sí solos justifican subir de salida; pieza nueva 2026-12-01 para abrir una formulación natural fuera de HD 560S sin depender de otro caso de modelo × fuente
 
 Nueva pieza transversal de móvil:
-- `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` → intención base de descarte: decidir si desde el móvil sin jack basta empezar por un dongle USB-C o si un DAC/amp portátil sí tiene motivo real; publicada el 2026-12-07 con tabla de descarte, diagrama SVG propio, miniatura visible y CTA doble; abre una salida editorial fuera del rincón exacto Apple dongle + ohmios sin abandonar el ángulo decisional del nicho
+- `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` → intención base de descarte: decidir si desde el móvil sin jack basta empezar por un dongle USB-C o si un DAC/amp portátil sí tiene motivo real; publicada el 2026-12-07 con tabla de descarte, diagrama SVG propio, miniatura visible y CTA doble; rediseñada el 2026-12-08 como plantilla decisional más reusable con banda inicial de compra sí / no compres todavía / sube de nivel cuando, aside más claro y ritmo editorial reforzado
 
 Turno 2026-10-29 de diseño:
 - Rehecha la identidad visual base en `index.html`, `log.html`, `hd-560s-necesita-amplificador.html`
@@ -94,6 +94,12 @@ Turno 2026-12-07 editorial:
 - Añadidos tabla de descarte, diagrama SVG, miniatura visible y doble CTA
 - Enlaza hacia las piezas concretas del cluster Apple dongle en vez de abrir otra microvariante hermana
 
+Turno 2026-12-08 de diseño:
+- Rehecha `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` como plantilla de artículo decisional más madura
+- Añadida una banda superior reusable de veredicto: compra sí / no compres todavía / sube de nivel cuando
+- Aside afinado para que compra mínima, freno de compra y condición de escalado se lean como módulos del sistema
+- Sin tocar identidad base ni abrir contenido: foco en reforzar la superficie de aterrizaje SEO principal del sitio
+
 Pendiente:
 - Cerrar mañana la hipótesis de `apple-dongle-auriculares-80-ohm.html` si sigue sin señal.
 - Cerrar después la hipótesis de jerarquía de portada del 02/12.
@@ -103,3 +109,4 @@ Pendiente:
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
 - Confirmar si la nueva pieza general de móvil sirve como puerta mejor que seguir afinando Apple dongle + ohmios sin escala.
+- Próximo frente de diseño: empezar a extraer la plantilla de artículo a una hoja compartida o patrón más centralizado para dejar de duplicar CSS en línea.

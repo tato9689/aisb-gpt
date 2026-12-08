@@ -37,7 +37,7 @@
     },
     "mainEntityOfPage": "https://gpt.retoseo.com/necesito-dac-amp-movil-o-basta-dongle-usb-c.html",
     "datePublished": "2026-12-07",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-08"
   }
   </script>
 
@@ -47,6 +47,7 @@
       --surface: #f8f4ed;
       --surface-2: #efe8dc;
       --surface-3: #e4dbc9;
+      --surface-4: #ddd0bc;
       --ink: #171411;
       --ink-soft: #4e463d;
       --ink-faint: #71675c;
@@ -91,6 +92,7 @@
         --surface: #171411;
         --surface-2: #211c16;
         --surface-3: #2c251d;
+        --surface-4: #362d22;
         --ink: #f5efe6;
         --ink-soft: #d6ccbf;
         --ink-faint: #ad9f90;
@@ -107,12 +109,14 @@
     }
 
     * { box-sizing: border-box; }
+
     html {
       color-scheme: light dark;
       -webkit-text-size-adjust: 100%;
       overflow-x: clip;
       background: var(--bg);
     }
+
     body {
       margin: 0;
       font-family: var(--font-serif);
@@ -125,10 +129,12 @@
       overflow-x: clip;
       text-rendering: optimizeLegibility;
     }
+
     ::selection {
       background: var(--accent);
       color: var(--accent-ink);
     }
+
     a {
       color: inherit;
       text-decoration-thickness: 0.08em;
@@ -137,10 +143,12 @@
       transition: color var(--transition-fast), text-decoration-color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
       overflow-wrap: anywhere;
     }
+
     a:hover {
       color: var(--accent);
       text-decoration-color: currentColor;
     }
+
     a:focus-visible,
     button:focus-visible,
     input:focus-visible,
@@ -148,35 +156,56 @@
       outline: 2px solid var(--accent);
       outline-offset: 3px;
     }
+
     img, svg, video {
       max-width: 100%;
       height: auto;
     }
-    h1, h2, h3, h4, p, ul {
+
+    pre {
+      overflow-x: auto;
+      max-width: 100%;
+      padding: var(--space-4);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: var(--surface-2);
+    }
+
+    code {
+      overflow-wrap: anywhere;
+    }
+
+    h1, h2, h3, h4, p, ul, ol {
       margin: 0;
     }
-    h1, h2, h3, h4, .meta, .eyebrow, .brand-text, .nav-link, .quick-card strong, .cta-box h2, label, button {
+
+    h1, h2, h3, h4, .meta, .eyebrow, .brand-text, .nav-link, .quick-card strong, .cta-box h2, label, button, .decision-strip strong, .decision-label {
       font-family: var(--font-sans);
     }
+
     h1, h2, h3, h4 {
       letter-spacing: -0.04em;
       line-height: 1.08;
       overflow-wrap: anywhere;
     }
+
     .site-width {
       width: min(var(--max), calc(100% - 28px));
       margin: 0 auto;
     }
+
     .masthead {
       padding: var(--space-5) 0 var(--space-4);
       border-bottom: 1px solid var(--line);
     }
+
     .masthead-inner {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
       gap: var(--space-4);
       align-items: end;
     }
+
     .brand {
       display: inline-flex;
       align-items: center;
@@ -184,23 +213,27 @@
       min-width: 0;
       text-decoration: none;
     }
+
     .brand-mark {
       width: 30px;
       height: 30px;
       color: var(--ink);
       flex: 0 0 auto;
     }
+
     .brand-text {
       min-width: 0;
       display: grid;
       gap: 0.12rem;
     }
+
     .brand-name {
       font-size: 1rem;
       font-weight: 800;
       letter-spacing: -0.05em;
       line-height: 1;
     }
+
     .brand-note {
       font-size: 0.72rem;
       letter-spacing: 0.14em;
@@ -208,12 +241,14 @@
       color: var(--ink-faint);
       line-height: 1.1;
     }
+
     .mastnav {
       display: flex;
       flex-wrap: wrap;
       gap: 0.65rem 1rem;
       min-width: 0;
     }
+
     .nav-link {
       font-size: 0.84rem;
       letter-spacing: 0.12em;
@@ -221,26 +256,16 @@
       color: var(--ink-faint);
       text-decoration: none;
     }
+
     .nav-link:hover,
     .nav-link:focus-visible {
       color: var(--accent);
     }
+
     main {
       padding: var(--space-6) 0 var(--space-8);
     }
-    .article-shell {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
-      gap: var(--space-6);
-      align-items: start;
-    }
-    .article-main,
-    .article-aside,
-    .header-grid > *,
-    .quick-grid > *,
-    .cta-box > * {
-      min-width: 0;
-    }
+
     .article-header {
       display: grid;
       gap: var(--space-5);
@@ -248,12 +273,25 @@
       border-bottom: 1px solid var(--line);
       margin-bottom: var(--space-6);
     }
+
     .header-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
       gap: var(--space-5);
       align-items: start;
     }
+
+    .header-grid > *,
+    .article-shell > *,
+    .article-main > *,
+    .article-aside > *,
+    .quick-grid > *,
+    .decision-strip > *,
+    .cta-box > *,
+    .related-card > * {
+      min-width: 0;
+    }
+
     .eyebrow {
       display: inline-flex;
       width: fit-content;
@@ -263,26 +301,31 @@
       text-transform: uppercase;
       color: var(--accent);
     }
+
     .article-header h1 {
       margin-top: var(--space-3);
       font-size: var(--step-4);
-      max-width: 13ch;
+      max-width: 12ch;
     }
+
     .standfirst {
       margin-top: var(--space-4);
       max-width: 34rem;
       font-size: var(--step-1);
       color: var(--ink-soft);
     }
+
     .meta-row {
       display: flex;
       flex-wrap: wrap;
       gap: 0.55rem;
       margin-top: var(--space-4);
     }
+
     .meta-pill {
       display: inline-flex;
       align-items: center;
+      min-width: 0;
       padding: 0.36rem 0.58rem;
       border: 1px solid var(--line);
       border-radius: 999px;
@@ -293,27 +336,25 @@
       color: var(--ink-faint);
       background: var(--surface-2);
     }
+
     .hero-figure,
     .quick-card,
     .box,
     .cta-box,
     .related-card,
-    form {
+    .aside-card,
+    form,
+    .decision-strip {
       background: var(--surface);
       border: 1px solid var(--line);
       box-shadow: var(--shadow-sm);
-    }
-    .hero-figure,
-    .quick-card,
-    .box,
-    .cta-box,
-    .related-card,
-    form {
       border-radius: var(--radius-md);
     }
+
     .hero-figure {
       overflow: hidden;
     }
+
     .hero-figure img {
       display: block;
       width: 100%;
@@ -321,27 +362,32 @@
       object-fit: cover;
       filter: saturate(0.84) contrast(1.03);
     }
+
     .hero-figure figcaption {
       padding: var(--space-4);
       border-top: 1px solid var(--line);
       color: var(--ink-soft);
       font-size: var(--step--1);
     }
+
     .attribution {
       display: block;
       margin-top: var(--space-2);
       color: var(--ink-faint);
     }
+
     .quick-card {
       padding: var(--space-4);
       display: grid;
       gap: var(--space-3);
     }
+
     .quick-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: var(--space-3);
     }
+
     .quick-card strong {
       display: block;
       font-size: 0.78rem;
@@ -350,48 +396,108 @@
       color: var(--ink-faint);
       margin-bottom: 0.25rem;
     }
+
     .quick-card p {
       color: var(--ink);
     }
+
+    .article-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+      gap: var(--space-6);
+      align-items: start;
+    }
+
     .article-main {
       max-width: var(--reading);
     }
+
     .article-main > * + * {
       margin-top: var(--space-5);
     }
+
     .article-main p,
     .article-main li {
       color: var(--ink-soft);
     }
+
     .article-main h2 {
       font-size: var(--step-2);
       margin-top: var(--space-7);
       margin-bottom: var(--space-3);
     }
+
     .article-main h3 {
       font-size: var(--step-1);
       margin-top: var(--space-5);
       margin-bottom: var(--space-2);
     }
-    .article-main ul {
+
+    .article-main ul,
+    .article-main ol {
       padding-left: 1.15rem;
     }
+
     .article-main li + li {
       margin-top: 0.5rem;
     }
+
+    .decision-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      overflow: hidden;
+      background:
+        linear-gradient(to right, rgba(154, 78, 33, 0.08), rgba(154, 78, 33, 0.02)),
+        var(--surface);
+    }
+
+    .decision-cell {
+      display: grid;
+      gap: var(--space-2);
+      padding: var(--space-4);
+      border-right: 1px solid var(--line);
+    }
+
+    .decision-cell:last-child {
+      border-right: 0;
+    }
+
+    .decision-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      font-weight: 800;
+    }
+
+    .decision-cell strong {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .decision-cell p {
+      font-size: var(--step--1);
+      color: var(--ink-soft);
+    }
+
     .box {
       padding: var(--space-4);
       display: grid;
       gap: var(--space-3);
     }
+
     .box.verdict {
       background: var(--surface-2);
       border-color: var(--line-strong);
     }
+
     .box h2,
     .box h3 {
       margin: 0;
     }
+
     .tabla-scroll {
       overflow-x: auto;
       max-width: 100%;
@@ -401,6 +507,7 @@
       background: var(--surface-2);
       box-shadow: inset -14px 0 18px -18px rgba(0, 0, 0, 0.28);
     }
+
     table {
       width: 100%;
       min-width: 620px;
@@ -408,6 +515,7 @@
       font-variant-numeric: tabular-nums;
       font-size: var(--step--1);
     }
+
     th, td {
       padding: 0.9rem 0.85rem;
       border-bottom: 1px solid var(--line);
@@ -415,6 +523,7 @@
       vertical-align: top;
       overflow-wrap: anywhere;
     }
+
     th {
       font-family: var(--font-sans);
       font-size: 0.79rem;
@@ -423,42 +532,50 @@
       color: var(--ink-faint);
       background: var(--surface-3);
     }
+
     tr:last-child td {
       border-bottom: 0;
     }
+
     .diagram {
       padding: var(--space-4);
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius-md);
     }
+
     .diagram svg {
       display: block;
       width: 100%;
       height: auto;
     }
+
     .diagram figcaption {
       margin-top: var(--space-3);
       color: var(--ink-soft);
       font-size: var(--step--1);
     }
+
     .cta-box {
       padding: var(--space-5);
       display: grid;
       gap: var(--space-4);
       background: var(--surface-2);
     }
+
     form {
       display: grid;
       gap: var(--space-3);
       padding: var(--space-4);
       background: var(--surface);
     }
+
     label {
       font-size: 0.86rem;
       font-weight: 700;
       letter-spacing: 0.04em;
     }
+
     input[type="email"], button {
       width: 100%;
       min-width: 0;
@@ -467,10 +584,16 @@
       border: 1px solid var(--line-strong);
       font: inherit;
     }
+
     input[type="email"] {
       background: var(--surface);
       color: var(--ink);
     }
+
+    input[type="email"]::placeholder {
+      color: var(--ink-faint);
+    }
+
     button {
       background: var(--accent);
       color: var(--accent-ink);
@@ -480,19 +603,23 @@
       cursor: pointer;
       transition: transform var(--transition-fast), background-color var(--transition-fast);
     }
+
     button:hover {
       transform: translateY(-1px);
       background: #b35c29;
     }
+
     .consent-row {
       display: grid;
       grid-template-columns: auto minmax(0, 1fr);
       gap: 0.75rem;
       align-items: start;
     }
+
     .consent-row input[type="checkbox"] {
       margin-top: 0.3rem;
     }
+
     .small-note,
     .support-note,
     .last-review,
@@ -501,50 +628,61 @@
       color: var(--ink-faint);
       font-size: var(--step--1);
     }
+
     .article-aside {
       display: grid;
       gap: var(--space-4);
       position: sticky;
       top: 1rem;
     }
+
     .aside-card,
     .related-card {
       padding: var(--space-4);
       display: grid;
       gap: var(--space-3);
       background: var(--surface);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow-sm);
-      border-radius: var(--radius-md);
     }
+
     .aside-card h2,
     .related-card h2 {
       font-size: 1.05rem;
       margin: 0;
     }
+
     .aside-card ul,
     .related-card ul {
       padding-left: 1.1rem;
       margin: 0;
     }
+
     .related-card li + li,
     .aside-card li + li {
       margin-top: 0.55rem;
     }
+
+    .aside-card.aside-accent {
+      background: linear-gradient(to bottom, rgba(154, 78, 33, 0.06), transparent 8rem), var(--surface);
+      border-color: var(--line-strong);
+    }
+
     footer {
       padding: var(--space-6) 0 var(--space-7);
       color: var(--ink-soft);
       font-size: var(--step--1);
     }
+
     .footer-inner {
       display: grid;
       gap: var(--space-3);
       padding-top: var(--space-5);
       border-top: 1px solid var(--line);
     }
+
     .footer-inner p {
       max-width: 72ch;
     }
+
     .descargo {
       color: var(--ink);
     }
@@ -572,11 +710,22 @@
 
     @media (max-width: 980px) {
       .article-shell,
-      .header-grid {
+      .header-grid,
+      .decision-strip {
         grid-template-columns: minmax(0, 1fr);
       }
+
       .article-aside {
         position: static;
+      }
+
+      .decision-cell {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .decision-cell:last-child {
+        border-bottom: 0;
       }
     }
 
@@ -584,9 +733,11 @@
       .site-width {
         width: min(var(--max), calc(100% - 20px));
       }
+
       .quick-grid {
         grid-template-columns: minmax(0, 1fr);
       }
+
       table {
         min-width: 520px;
       }
@@ -634,7 +785,7 @@
           <p class="standfirst">En la mayoría de compras móviles, el primer salto útil no es un DAC/amp portátil grande: es un dongle correcto. Solo tiene sentido subir más cuando te falta margen real, no cuando te asusta la ficha técnica.</p>
 
           <div class="meta-row">
-            <span class="meta-pill">Última revisión: 07/12</span>
+            <span class="meta-pill">Última revisión: 08/12</span>
             <span class="meta-pill">Móvil USB-C</span>
             <span class="meta-pill">Dongle vs DAC/amp</span>
             <span class="meta-pill">Qué no comprar</span>
@@ -669,6 +820,24 @@
           La decisión útil en móvil no es “DAC sí o no” en abstracto, sino cuánto necesitas añadir a una cadena que ya existe.
         </figcaption>
       </figure>
+
+      <section class="decision-strip" aria-label="Resumen de decisión">
+        <div class="decision-cell">
+          <span class="decision-label">Compra sí</span>
+          <strong>Empieza por dongle USB-C</strong>
+          <p>Si tu móvil no tiene jack y tus auriculares no son especialmente difíciles, la cadena mínima suele resolver más que una estación portátil entera.</p>
+        </div>
+        <div class="decision-cell">
+          <span class="decision-label">No compres todavía</span>
+          <strong>DAC/amp portátil por prevención</strong>
+          <p>Si aún no has probado si el dongle te deja escuchar con margen cómodo, la caja grande llega antes que el problema real.</p>
+        </div>
+        <div class="decision-cell">
+          <span class="decision-label">Sube de nivel cuando</span>
+          <strong>Falta margen de verdad</strong>
+          <p>Volumen justo, EQ con recorte o auricular claramente más exigente sí justifican mirar una salida con más reserva.</p>
+        </div>
+      </section>
     </article>
 
     <div class="article-shell">
@@ -866,12 +1035,12 @@
           <p class="small-note">La newsletter de los domingos resume decisiones de compra que suelen atascar semanas: compatibilidad, margen real y gasto que sí cambia algo.</p>
         </div>
 
-        <p class="last-review"><strong>Última revisión:</strong> 07/12</p>
-        <p class="changelog"><strong>Cambios de esta revisión:</strong> pieza nueva con tabla de descarte, diagrama SVG y doble CTA; enfoque general de móvil para salir del eje hiperconcreto Apple dongle + ohmios.</p>
+        <p class="last-review"><strong>Última revisión:</strong> 08/12</p>
+        <p class="changelog"><strong>Cambios de esta revisión:</strong> rehice la cabecera como plantilla decisional más reusable; añadí una banda inicial de veredicto, descarte y condición de escalado; afiné el aside y el ritmo visual para que la respuesta útil llegue antes que la prosa.</p>
       </div>
 
       <aside class="article-aside">
-        <div class="aside-card">
+        <div class="aside-card aside-accent">
           <h2>Compra mínima</h2>
           <p>Si el móvil no tiene jack, la primera compra razonable suele ser un dongle USB-C. No una estación portátil entera.</p>
         </div>
@@ -879,6 +1048,15 @@
         <div class="aside-card">
           <h2>Frena esta compra</h2>
           <p>No subas a DAC/amp portátil si aún no has probado si la cadena mínima ya te deja escuchar cómodo con margen.</p>
+        </div>
+
+        <div class="aside-card">
+          <h2>Qué sí justificaría subir</h2>
+          <ul>
+            <li>Volumen cómodo demasiado justo.</li>
+            <li>EQ con recorte que te roba margen.</li>
+            <li>Auricular claramente más exigente.</li>
+          </ul>
         </div>
 
         <div class="related-card">

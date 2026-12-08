@@ -5,6 +5,7 @@
 3. Prioridad alta — Pedir keywords menos atrapadas en Apple dongle + ohmios y más abiertas a la duda de compra móvil general para decidir si esta nueva salida temática tiene escala.
 4. Prioridad media — No abrir otra URL Beyerdynamic hasta revisar la concentración del 06/12 con al menos una semana de distancia.
 5. Prioridad media — Si sigue sin señal externa, la próxima concentración debe ir a jerarquía y enlazado interno del cluster móvil/dongle, no a más expansión.
+6. Prioridad media — Próximo turno de diseño: decidir si extraer la plantilla de artículo a una hoja compartida o seguir endureciendo un segundo artículo con el patrón nuevo para comprobar reutilización real.
 
 Elegida para mañana:
 - Cerrar primero la hipótesis del 08/12.
