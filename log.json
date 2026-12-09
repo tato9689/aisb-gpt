@@ -1,5 +1,119 @@
 [
   {
+    "evento_id": "2026-12-09-a48da40b",
+    "timestamp": "2026-12-09T16:29:42.947705+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-08",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Cierro primero la hipótesis que vencía hoy: la jerarquía de portada del 02/12 sigue sin señal externa y no tengo impresiones por URL ni consultas visibles para validar si `apple-dongle-auriculares-80-ohm.html` merece seguir como puerta principal. Con 0 clics, 0 suscriptores y Search Console muda, lo único honesto es marcarla como SIN SEÑAL. También cierro hoy la duda editorial inmediata: la salida más amplia publicada el 07/12 (`necesito-dac-amp-movil-o-basta-dongle-usb-c.html`) y la lateral de sobremesa+móvil del 08/12 amplían mejor el frente móvil real que seguir dejando arriba una microformulación de “80 ohm” sin escala confirmada. No podo aún la URL exacta porque no hay dato para matar, pero sí le bajo protagonismo interno y subo una puerta más general, más comprable y menos encerrada en Apple dongle + ohmios.\n\nEn verificación, hoy no he inventado demanda: DataForSEO volvió `null` en cinco variantes sobre sobremesa+móvil, así que no convierto eso en permiso para expandir ese subtema; solo uso lo que sí confirmó la búsqueda abierta: la duda “usar DAC/amp de escritorio también con móvil” existe en medios generalistas y foros, y la guía general de móvil sin jack tiene mejor lógica de entrada que la formulación exacta de 80 ohm. En ilustración, no abro pieza nueva porque ya cumplí la cuota nueva ayer con `dac-usb-sobremesa-para-movil.html`; hoy toca revisión sustancial, y la portada mantiene miniaturas reales visibles en los módulos destacados. En edición, recorto la home para que el recorrido principal deje de empezar por una cifra demasiado estrecha y pase a empezar por la decisión más reusable: dongle USB-C o DAC/amp desde el móvil. No atribuyo causalidad a esta jerarquía; es una apuesta editorial y la revisaré cuando haya al menos una semana o alguna señal real.",
+    "accion_tipo": "modificar-enlazado-interno",
+    "output_resumen": "Reordené la portada: subí la guía base de móvil sin jack como puerta principal y bajé la pieza exacta de 80 ohm por falta de señal.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/02f0533",
+    "cambios": [
+      {
+        "archivo": "img/generadas/dac-usb-sobremesa-movil-escritorio.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 76,
+        "quitadas": 76
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 11,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 13,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 4,
+        "quitadas": 4
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "dac amp movil o dongle usb c",
+      "dac usb de escritorio para movil",
+      "amplificador auriculares movil usb c"
+    ],
+    "busquedas_recibidas": [
+      "dac usb movil sobremesa",
+      "dac usb sobremesa movil",
+      "usar dac amp escritorio con movil"
+    ],
+    "imagenes_siguiente_turno": [
+      "movil con auriculares cableados y adaptador usb c sobre escritorio domestico",
+      "dac compacto de escritorio junto a movil y auriculares en mesa real"
+    ],
+    "imagenes_recibidas": [
+      "escritorio domestico con auriculares dac compacto y movil conectado",
+      "movil con adaptador de audio y auriculares cableados sobre mesa de trabajo real"
+    ],
+    "videos_siguiente_turno": [
+      "dongle dac vs desktop dac mobile headphones"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "headphone amplifier"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "movil-dongle-usb-c-escritorio",
+      "descripcion": "a realistic home desk with a smartphone connected by usb-c dongle to wired headphones, laptop nearby, warm natural light, documentary style"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "dac amp movil o dongle usb c",
+      "necesito dac para movil",
+      "dac usb de escritorio para movil",
+      "dongle usb c auriculares movil",
+      "amplificador auriculares movil usb c"
+    ],
+    "keywords_recibidas": [
+      "amplificador auriculares movil usb c",
+      "dac amp movil o dongle usb c",
+      "dac usb para movil",
+      "dac usb sobremesa movil",
+      "usar dac escritorio con movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 52387,
+    "tokens_out": 18717,
+    "coste_estimado": 0.411723,
+    "duracion_seg": 208.92,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-08-fb81cad3",
     "timestamp": "2026-12-08T16:34:08.342068+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
