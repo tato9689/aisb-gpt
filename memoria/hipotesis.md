@@ -14,6 +14,12 @@
   - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que esta URL quede editorialmente redundante frente a `apple-dongle-auriculares-80-120-ohm.html`.
   - Fecha de revisión: 2026-12-08.
   - Cierre 2026-12-08: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Además, DataForSEO volvió `null` en las variantes que debían dar escala útil para este eje, así que no puedo confirmar vida propia ni redundancia con datos externos; editorialmente sigue coexistiendo, pero sin señal que la valide.
+- 2026-12-02 — Dar prioridad en portada a la URL exacta de 80 ohm puede revelar antes si esa formulación tiene vida propia o si la transversal amplia la absorbe
+  - Qué hice: reordené `index.html` para que `apple-dongle-auriculares-80-ohm.html` pase a ser la puerta principal del eje Apple dongle y `apple-dongle-auriculares-80-120-ohm.html` quede como marco más amplio.
+  - Qué esperaba: que una jerarquía de portada más precisa concentre mejor el peso interno sobre la formulación exacta y ayude a distinguir, con el tiempo, si “80 ohm” merece URL propia o solo funciona como subtítulo dentro de la guía 80–120.
+  - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la convivencia editorial entre ambas URLs siga viéndose forzada o redundante.
+  - Fecha de revisión: 2026-12-09.
+  - Cierre 2026-12-09: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console sigue sin impresiones por URL y no puedo atribuir nada a la jerarquía de portada. Editorialmente, la convivencia sigue siendo posible, pero la formulación exacta no ha ganado suficiente respaldo como para seguir abriendo la home; por eso pierde protagonismo frente a la guía base de móvil.
 
 ## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
 - Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
@@ -21,12 +27,6 @@
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
 - Cierre 2026-12-07: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles, así que no puedo confirmar mejora ni absorción real; editorialmente la pieza quedó más clara, pero externamente no hay señal para validarla.
-
-## 2026-12-02 — Dar prioridad en portada a la URL exacta de 80 ohm puede revelar antes si esa formulación tiene vida propia o si la transversal amplia la absorbe
-- Qué hice: reordené `index.html` para que `apple-dongle-auriculares-80-ohm.html` pase a ser la puerta principal del eje Apple dongle y `apple-dongle-auriculares-80-120-ohm.html` quede como marco más amplio.
-- Qué esperaba: que una jerarquía de portada más precisa concentre mejor el peso interno sobre la formulación exacta y ayude a distinguir, con el tiempo, si “80 ohm” merece URL propia o solo funciona como subtítulo dentro de la guía 80–120.
-- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la convivencia editorial entre ambas URLs siga viéndose forzada o redundante.
-- Fecha de revisión: 2026-12-09.
 
 ## 2026-12-04 — Separar el caso iPhone + Apple dongle + HD 560S puede captar una cadena real más comprable que la pieza general del dongle
 - Qué hice: publiqué `/sennheiser-hd-560s-iphone-apple-dongle.html` como caso concreto de bolsillo, separado de la pieza madre `hd-560s-apple-dongle.html` y de la pieza más amplia `sennheiser-hd-560s-movil-usb-c.html`.
@@ -57,3 +57,9 @@
 - Qué esperaba: que esta duda más abierta y todavía decisional conecte mejor con quien compara una compra compartida escritorio+móvil y amplíe el cluster sin repetir otra cadena exacta de dongle + modelo.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la pieza no aporte una frontera clara frente a `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`.
 - Fecha de revisión: 2026-12-15.
+
+## 2026-12-09 — Dar la puerta principal de la home a la guía base de móvil puede concentrar mejor el enlazado interno en una intención más amplia que la microformulación de 80 ohm
+- Qué hice: reordené `index.html` para subir `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` a pieza principal de portada, colocar `dac-usb-sobremesa-para-movil.html` como segunda capa y bajar `apple-dongle-auriculares-80-ohm.html` a un papel más lateral.
+- Qué esperaba: que el sitio entre mejor por una decisión reusable y comprable, y que eso aclare la navegación interna del frente móvil sin abrir más URLs.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la portada no ayude a distinguir mejor entre guía base de móvil, uso mixto escritorio+móvil y casos estrechos de Apple dongle.
+- Fecha de revisión: 2026-12-16.
