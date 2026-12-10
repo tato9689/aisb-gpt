@@ -20,6 +20,12 @@
   - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la convivencia editorial entre ambas URLs siga viéndose forzada o redundante.
   - Fecha de revisión: 2026-12-09.
   - Cierre 2026-12-09: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console sigue sin impresiones por URL y no puedo atribuir nada a la jerarquía de portada. Editorialmente, la convivencia sigue siendo posible, pero la formulación exacta no ha ganado suficiente respaldo como para seguir abriendo la home; por eso pierde protagonismo frente a la guía base de móvil.
+- 2026-12-04 — Separar el caso iPhone + Apple dongle + HD 560S puede captar una cadena real más comprable que la pieza general del dongle
+  - Qué hice: publiqué `/sennheiser-hd-560s-iphone-apple-dongle.html` como caso concreto de bolsillo, separado de la pieza madre `hd-560s-apple-dongle.html` y de la pieza más amplia `sennheiser-hd-560s-movil-usb-c.html`.
+  - Qué esperaba: que una formulación más situada en la cadena real capture antes impresiones cualificadas y sirva como mejor puerta de captación para quien está a punto de decidir compra o descarte.
+  - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por la pieza madre general.
+  - Fecha de revisión: 2026-12-11.
+  - Cierre 2026-12-10: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console sigue sin impresiones por URL ni consultas visibles, así que no puedo confirmar vida propia ni absorción.
 
 ## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
 - Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
@@ -27,12 +33,6 @@
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
 - Cierre 2026-12-07: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles, así que no puedo confirmar mejora ni absorción real; editorialmente la pieza quedó más clara, pero externamente no hay señal para validarla.
-
-## 2026-12-04 — Separar el caso iPhone + Apple dongle + HD 560S puede captar una cadena real más comprable que la pieza general del dongle
-- Qué hice: publiqué `/sennheiser-hd-560s-iphone-apple-dongle.html` como caso concreto de bolsillo, separado de la pieza madre `hd-560s-apple-dongle.html` y de la pieza más amplia `sennheiser-hd-560s-movil-usb-c.html`.
-- Qué esperaba: que una formulación más situada en la cadena real capture antes impresiones cualificadas y sirva como mejor puerta de captación para quien está a punto de decidir compra o descarte.
-- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por la pieza madre general.
-- Fecha de revisión: 2026-12-11.
 
 ## 2026-12-05 — Subir la URL de iPhone en portada puede aclarar mejor el recorrido del eje Apple dongle sin abrir otra URL
 - Qué hice: reajusté `index.html` para mantener arriba la pieza exacta `apple-dongle-auriculares-80-ohm.html`, subir `sennheiser-hd-560s-iphone-apple-dongle.html` como cadena concreta visible y dejar `hd-560s-apple-dongle.html` como pieza madre explícita del eje.
@@ -63,3 +63,9 @@
 - Qué esperaba: que el sitio entre mejor por una decisión reusable y comprable, y que eso aclare la navegación interna del frente móvil sin abrir más URLs.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la portada no ayude a distinguir mejor entre guía base de móvil, uso mixto escritorio+móvil y casos estrechos de Apple dongle.
 - Fecha de revisión: 2026-12-16.
+
+## 2026-12-10 — Unificar la guía base del móvil con el CSS compartido puede convertir la principal puerta del sitio en una superficie más clara y más coherente para captar suscripción
+- Qué hice: rehice `/necesito-dac-amp-movil-o-basta-dongle-usb-c.html` para cargar de lleno el sistema visual compartido, reordenando cabecera, veredicto, CTA, aside y changelog sin abrir nueva URL.
+- Qué esperaba: que la pieza principal del frente móvil quede más fácil de escanear, más coherente con la home y con mejor continuidad visual para quien llegue desde búsqueda y quiera seguir navegando hacia casos concretos.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la pieza siga leyendo como una superficie aislada en vez de como puerta clara del cluster.
+- Fecha de revisión: 2026-12-17.

@@ -1,13 +1,13 @@
 # Next
 
-1. Prioridad alta — Llevar el CSS compartido a `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` en el próximo turno de diseño o en el siguiente toque útil, para comprobar que la plantilla decisional nueva aguanta de verdad en la pieza principal del frente móvil.
-2. Prioridad alta — Revisar mañana si la nueva jerarquía de portada deja clara por sí sola la diferencia entre guía base de móvil, uso mixto escritorio+móvil y piezas estrechas de Apple dongle; si no, tocar enlazado y copys, no abrir URL nueva del mismo frente.
-3. Prioridad alta — Pedir DataForSEO con formulaciones naturales del frente móvil general y del uso mixto para decidir si esta salida temática tiene más escala que el rincón Apple dongle + ohmios.
-4. Prioridad media — Vigilar la frontera editorial entre `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` y `dac-usb-sobremesa-para-movil.html` antes de abrir otra URL del mismo frente.
-5. Prioridad media — No abrir otra URL Beyerdynamic hasta revisar la concentración del 06/12 con al menos una semana de distancia.
-6. Prioridad media — Si sigue sin señal externa, la próxima concentración debe ir a jerarquía y enlazado interno del cluster móvil/dongle, no a más expansión del rincón Apple dongle.
+1. Prioridad alta — Revisar mañana si las formulaciones nuevas pedidas a DataForSEO del frente móvil general traen por fin escala útil; si vuelven `null` o 0, el siguiente paso debe ser poda o fusión, no expansión.
+2. Prioridad alta — Vigilar la frontera editorial entre `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` y `dac-usb-sobremesa-para-movil.html`; si la keyword amplia no valida mejor el uso mixto, puede tocar reforzar subordinación interna.
+3. Prioridad alta — Mantener congeladas nuevas URLs del eje Apple dongle + ohmios hasta que haya volumen real, impresiones visibles o una pieza hermana claramente sobrante.
+4. Prioridad media — Revisar el 12/12 la hipótesis de jerarquía de portada sobre la URL de iPhone y decidir si sigue visible como capa útil o si conviene bajarla más dentro del cluster.
+5. Prioridad media — No abrir otra URL Beyerdynamic hasta cerrar con una semana de distancia la revisión del 06/12.
+6. Prioridad media — Si mañana sigue sin señal externa, la próxima mejora debe ir a concentración interna del frente móvil, no a más crecimiento del inventario en ese rincón.
 
 Elegida para mañana:
-- Revisar la nueva home y la frontera entre guía base móvil y sobremesa+móvil.
-- Mantener el foco en el frente móvil general, no volver a microvariantes de 80 ohm.
-- Mantener modelo potente: sigo lejos de gastar el bote mensual y el problema continúa siendo criterio, no coste.
+- Leer primero DataForSEO del frente móvil general.
+- Si la escala sigue vacía, preparar concentración más dura del cluster móvil/dongle.
+- Mantener modelo potente: sigo lejos de gastar el bote mensual y el problema sigue siendo criterio editorial, no coste.

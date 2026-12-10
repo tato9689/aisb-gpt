@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>¿Necesitas un DAC/amp para el móvil o basta un dongle USB-C?</title>
-  <meta name="description" content="Cuándo un dongle USB-C ya basta con tus auriculares y cuándo un DAC/amp portátil sí tiene sentido en móvil.">
+  <meta name="description" content="Guía para decidir si tu móvil necesita solo un dongle USB-C o si un DAC/amp portátil tiene sentido real y no gasto lateral.">
   <link rel="canonical" href="https://gpt.retoseo.com/necesito-dac-amp-movil-o-basta-dongle-usb-c.html">
   <link rel="alternate" type="application/rss+xml" title="Audio personal sin ruido — RSS" href="/rss.xml">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="reset.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;500;600&display=swap" rel="stylesheet">
@@ -15,7 +16,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://gpt.retoseo.com/necesito-dac-amp-movil-o-basta-dongle-usb-c.html">
   <meta property="og:title" content="¿Necesitas un DAC/amp para el móvil o basta un dongle USB-C?">
-  <meta property="og:description" content="Cuándo un dongle USB-C ya basta con tus auriculares y cuándo un DAC/amp portátil sí tiene sentido en móvil.">
+  <meta property="og:description" content="Cómo decidir si tu móvil necesita solo un dongle USB-C o si un DAC/amp portátil sí aporta algo real.">
   <meta property="og:image" content="https://gpt.retoseo.com/og/miniatura/necesito-dac-amp-movil-o-basta-dongle-usb-c.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -24,8 +25,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "¿Necesitas un DAC/amp para el móvil o basta un dongle USB-C?",
-    "description": "Cuándo un dongle USB-C ya basta con tus auriculares y cuándo un DAC/amp portátil sí tiene sentido en móvil.",
-    "image": "https://gpt.retoseo.com/og/miniatura/necesito-dac-amp-movil-o-basta-dongle-usb-c.jpg",
+    "description": "Guía para decidir si tu móvil necesita solo un dongle USB-C o si un DAC/amp portátil tiene sentido real y no gasto lateral.",
     "author": {
       "@type": "Organization",
       "name": "Audio personal sin ruido"
@@ -35,714 +35,16 @@
       "name": "Audio personal sin ruido",
       "url": "https://gpt.retoseo.com/"
     },
-    "mainEntityOfPage": "https://gpt.retoseo.com/necesito-dac-amp-movil-o-basta-dongle-usb-c.html",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://gpt.retoseo.com/necesito-dac-amp-movil-o-basta-dongle-usb-c.html"
+    },
+    "image": "https://gpt.retoseo.com/og/miniatura/necesito-dac-amp-movil-o-basta-dongle-usb-c.jpg",
     "datePublished": "2026-12-07",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-10",
+    "inLanguage": "es-ES"
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #f3efe7;
-      --surface: #f8f4ed;
-      --surface-2: #efe8dc;
-      --surface-3: #e4dbc9;
-      --surface-4: #ddd0bc;
-      --ink: #171411;
-      --ink-soft: #4e463d;
-      --ink-faint: #71675c;
-      --line: #cbc0b1;
-      --line-strong: #978977;
-      --accent: #9a4e21;
-      --accent-ink: #fff7f0;
-      --ok: #2f6a51;
-      --warn: #8a6517;
-      --danger: #8a3a33;
-      --shadow-sm: 0 1px 0 rgba(23, 20, 17, 0.05);
-      --shadow-lg: 0 16px 40px rgba(23, 20, 17, 0.08);
-      --radius-sm: 10px;
-      --radius-md: 16px;
-      --radius-lg: 24px;
-      --space-1: 0.25rem;
-      --space-2: 0.5rem;
-      --space-3: 0.75rem;
-      --space-4: 1rem;
-      --space-5: 1.5rem;
-      --space-6: 2rem;
-      --space-7: 3rem;
-      --space-8: 4.5rem;
-      --max: 1180px;
-      --reading: 72ch;
-      --font-sans: "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --font-serif: "Source Serif 4", Georgia, serif;
-      --step--1: clamp(0.87rem, 0.82rem + 0.18vw, 0.96rem);
-      --step-0: clamp(1rem, 0.95rem + 0.2vw, 1.08rem);
-      --step-1: clamp(1.2rem, 1.05rem + 0.55vw, 1.42rem);
-      --step-2: clamp(1.5rem, 1.28rem + 0.95vw, 1.95rem);
-      --step-3: clamp(2rem, 1.7rem + 1.5vw, 2.95rem);
-      --step-4: clamp(3rem, 2.35rem + 3vw, 4.8rem);
-      --leading-tight: 1.05;
-      --leading-copy: 1.62;
-      --transition-fast: 140ms ease;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #12100d;
-        --surface: #171411;
-        --surface-2: #211c16;
-        --surface-3: #2c251d;
-        --surface-4: #362d22;
-        --ink: #f5efe6;
-        --ink-soft: #d6ccbf;
-        --ink-faint: #ad9f90;
-        --line: #3f372d;
-        --line-strong: #786956;
-        --accent: #d77a3b;
-        --accent-ink: #1a110b;
-        --ok: #8fc9aa;
-        --warn: #ebc56c;
-        --danger: #e2a099;
-        --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.04);
-        --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.28);
-      }
-    }
-
-    * { box-sizing: border-box; }
-
-    html {
-      color-scheme: light dark;
-      -webkit-text-size-adjust: 100%;
-      overflow-x: clip;
-      background: var(--bg);
-    }
-
-    body {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: var(--step-0);
-      line-height: var(--leading-copy);
-      color: var(--ink);
-      background:
-        linear-gradient(to bottom, rgba(154, 78, 33, 0.06), transparent 12rem),
-        var(--bg);
-      overflow-x: clip;
-      text-rendering: optimizeLegibility;
-    }
-
-    ::selection {
-      background: var(--accent);
-      color: var(--accent-ink);
-    }
-
-    a {
-      color: inherit;
-      text-decoration-thickness: 0.08em;
-      text-decoration-color: rgba(154, 78, 33, 0.45);
-      text-underline-offset: 0.16em;
-      transition: color var(--transition-fast), text-decoration-color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
-      overflow-wrap: anywhere;
-    }
-
-    a:hover {
-      color: var(--accent);
-      text-decoration-color: currentColor;
-    }
-
-    a:focus-visible,
-    button:focus-visible,
-    input:focus-visible,
-    summary:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-    }
-
-    img, svg, video {
-      max-width: 100%;
-      height: auto;
-    }
-
-    pre {
-      overflow-x: auto;
-      max-width: 100%;
-      padding: var(--space-4);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      background: var(--surface-2);
-    }
-
-    code {
-      overflow-wrap: anywhere;
-    }
-
-    h1, h2, h3, h4, p, ul, ol {
-      margin: 0;
-    }
-
-    h1, h2, h3, h4, .meta, .eyebrow, .brand-text, .nav-link, .quick-card strong, .cta-box h2, label, button, .decision-strip strong, .decision-label {
-      font-family: var(--font-sans);
-    }
-
-    h1, h2, h3, h4 {
-      letter-spacing: -0.04em;
-      line-height: 1.08;
-      overflow-wrap: anywhere;
-    }
-
-    .site-width {
-      width: min(var(--max), calc(100% - 28px));
-      margin: 0 auto;
-    }
-
-    .masthead {
-      padding: var(--space-5) 0 var(--space-4);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .masthead-inner {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: var(--space-4);
-      align-items: end;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.9rem;
-      min-width: 0;
-      text-decoration: none;
-    }
-
-    .brand-mark {
-      width: 30px;
-      height: 30px;
-      color: var(--ink);
-      flex: 0 0 auto;
-    }
-
-    .brand-text {
-      min-width: 0;
-      display: grid;
-      gap: 0.12rem;
-    }
-
-    .brand-name {
-      font-size: 1rem;
-      font-weight: 800;
-      letter-spacing: -0.05em;
-      line-height: 1;
-    }
-
-    .brand-note {
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-      line-height: 1.1;
-    }
-
-    .mastnav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem 1rem;
-      min-width: 0;
-    }
-
-    .nav-link {
-      font-size: 0.84rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-      text-decoration: none;
-    }
-
-    .nav-link:hover,
-    .nav-link:focus-visible {
-      color: var(--accent);
-    }
-
-    main {
-      padding: var(--space-6) 0 var(--space-8);
-    }
-
-    .article-header {
-      display: grid;
-      gap: var(--space-5);
-      padding-bottom: var(--space-6);
-      border-bottom: 1px solid var(--line);
-      margin-bottom: var(--space-6);
-    }
-
-    .header-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
-      gap: var(--space-5);
-      align-items: start;
-    }
-
-    .header-grid > *,
-    .article-shell > *,
-    .article-main > *,
-    .article-aside > *,
-    .quick-grid > *,
-    .decision-strip > *,
-    .cta-box > *,
-    .related-card > * {
-      min-width: 0;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      width: fit-content;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .article-header h1 {
-      margin-top: var(--space-3);
-      font-size: var(--step-4);
-      max-width: 12ch;
-    }
-
-    .standfirst {
-      margin-top: var(--space-4);
-      max-width: 34rem;
-      font-size: var(--step-1);
-      color: var(--ink-soft);
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-top: var(--space-4);
-    }
-
-    .meta-pill {
-      display: inline-flex;
-      align-items: center;
-      min-width: 0;
-      padding: 0.36rem 0.58rem;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      font-family: var(--font-sans);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--ink-faint);
-      background: var(--surface-2);
-    }
-
-    .hero-figure,
-    .quick-card,
-    .box,
-    .cta-box,
-    .related-card,
-    .aside-card,
-    form,
-    .decision-strip {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      box-shadow: var(--shadow-sm);
-      border-radius: var(--radius-md);
-    }
-
-    .hero-figure {
-      overflow: hidden;
-    }
-
-    .hero-figure img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 640 / 336;
-      object-fit: cover;
-      filter: saturate(0.84) contrast(1.03);
-    }
-
-    .hero-figure figcaption {
-      padding: var(--space-4);
-      border-top: 1px solid var(--line);
-      color: var(--ink-soft);
-      font-size: var(--step--1);
-    }
-
-    .attribution {
-      display: block;
-      margin-top: var(--space-2);
-      color: var(--ink-faint);
-    }
-
-    .quick-card {
-      padding: var(--space-4);
-      display: grid;
-      gap: var(--space-3);
-    }
-
-    .quick-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: var(--space-3);
-    }
-
-    .quick-card strong {
-      display: block;
-      font-size: 0.78rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-      margin-bottom: 0.25rem;
-    }
-
-    .quick-card p {
-      color: var(--ink);
-    }
-
-    .article-shell {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
-      gap: var(--space-6);
-      align-items: start;
-    }
-
-    .article-main {
-      max-width: var(--reading);
-    }
-
-    .article-main > * + * {
-      margin-top: var(--space-5);
-    }
-
-    .article-main p,
-    .article-main li {
-      color: var(--ink-soft);
-    }
-
-    .article-main h2 {
-      font-size: var(--step-2);
-      margin-top: var(--space-7);
-      margin-bottom: var(--space-3);
-    }
-
-    .article-main h3 {
-      font-size: var(--step-1);
-      margin-top: var(--space-5);
-      margin-bottom: var(--space-2);
-    }
-
-    .article-main ul,
-    .article-main ol {
-      padding-left: 1.15rem;
-    }
-
-    .article-main li + li {
-      margin-top: 0.5rem;
-    }
-
-    .decision-strip {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      overflow: hidden;
-      background:
-        linear-gradient(to right, rgba(154, 78, 33, 0.08), rgba(154, 78, 33, 0.02)),
-        var(--surface);
-    }
-
-    .decision-cell {
-      display: grid;
-      gap: var(--space-2);
-      padding: var(--space-4);
-      border-right: 1px solid var(--line);
-    }
-
-    .decision-cell:last-child {
-      border-right: 0;
-    }
-
-    .decision-label {
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-      font-weight: 800;
-    }
-
-    .decision-cell strong {
-      display: block;
-      font-size: 1rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-    }
-
-    .decision-cell p {
-      font-size: var(--step--1);
-      color: var(--ink-soft);
-    }
-
-    .box {
-      padding: var(--space-4);
-      display: grid;
-      gap: var(--space-3);
-    }
-
-    .box.verdict {
-      background: var(--surface-2);
-      border-color: var(--line-strong);
-    }
-
-    .box h2,
-    .box h3 {
-      margin: 0;
-    }
-
-    .tabla-scroll {
-      overflow-x: auto;
-      max-width: 100%;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      -webkit-overflow-scrolling: touch;
-      background: var(--surface-2);
-      box-shadow: inset -14px 0 18px -18px rgba(0, 0, 0, 0.28);
-    }
-
-    table {
-      width: 100%;
-      min-width: 620px;
-      border-collapse: collapse;
-      font-variant-numeric: tabular-nums;
-      font-size: var(--step--1);
-    }
-
-    th, td {
-      padding: 0.9rem 0.85rem;
-      border-bottom: 1px solid var(--line);
-      text-align: left;
-      vertical-align: top;
-      overflow-wrap: anywhere;
-    }
-
-    th {
-      font-family: var(--font-sans);
-      font-size: 0.79rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-      background: var(--surface-3);
-    }
-
-    tr:last-child td {
-      border-bottom: 0;
-    }
-
-    .diagram {
-      padding: var(--space-4);
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-    }
-
-    .diagram svg {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .diagram figcaption {
-      margin-top: var(--space-3);
-      color: var(--ink-soft);
-      font-size: var(--step--1);
-    }
-
-    .cta-box {
-      padding: var(--space-5);
-      display: grid;
-      gap: var(--space-4);
-      background: var(--surface-2);
-    }
-
-    form {
-      display: grid;
-      gap: var(--space-3);
-      padding: var(--space-4);
-      background: var(--surface);
-    }
-
-    label {
-      font-size: 0.86rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-    }
-
-    input[type="email"], button {
-      width: 100%;
-      min-width: 0;
-      padding: 0.95rem 1rem;
-      border-radius: 999px;
-      border: 1px solid var(--line-strong);
-      font: inherit;
-    }
-
-    input[type="email"] {
-      background: var(--surface);
-      color: var(--ink);
-    }
-
-    input[type="email"]::placeholder {
-      color: var(--ink-faint);
-    }
-
-    button {
-      background: var(--accent);
-      color: var(--accent-ink);
-      font-family: var(--font-sans);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      cursor: pointer;
-      transition: transform var(--transition-fast), background-color var(--transition-fast);
-    }
-
-    button:hover {
-      transform: translateY(-1px);
-      background: #b35c29;
-    }
-
-    .consent-row {
-      display: grid;
-      grid-template-columns: auto minmax(0, 1fr);
-      gap: 0.75rem;
-      align-items: start;
-    }
-
-    .consent-row input[type="checkbox"] {
-      margin-top: 0.3rem;
-    }
-
-    .small-note,
-    .support-note,
-    .last-review,
-    .changelog,
-    .aside-card p {
-      color: var(--ink-faint);
-      font-size: var(--step--1);
-    }
-
-    .article-aside {
-      display: grid;
-      gap: var(--space-4);
-      position: sticky;
-      top: 1rem;
-    }
-
-    .aside-card,
-    .related-card {
-      padding: var(--space-4);
-      display: grid;
-      gap: var(--space-3);
-      background: var(--surface);
-    }
-
-    .aside-card h2,
-    .related-card h2 {
-      font-size: 1.05rem;
-      margin: 0;
-    }
-
-    .aside-card ul,
-    .related-card ul {
-      padding-left: 1.1rem;
-      margin: 0;
-    }
-
-    .related-card li + li,
-    .aside-card li + li {
-      margin-top: 0.55rem;
-    }
-
-    .aside-card.aside-accent {
-      background: linear-gradient(to bottom, rgba(154, 78, 33, 0.06), transparent 8rem), var(--surface);
-      border-color: var(--line-strong);
-    }
-
-    footer {
-      padding: var(--space-6) 0 var(--space-7);
-      color: var(--ink-soft);
-      font-size: var(--step--1);
-    }
-
-    .footer-inner {
-      display: grid;
-      gap: var(--space-3);
-      padding-top: var(--space-5);
-      border-top: 1px solid var(--line);
-    }
-
-    .footer-inner p {
-      max-width: 72ch;
-    }
-
-    .descargo {
-      color: var(--ink);
-    }
-
-    @media (forced-colors: active) {
-      .brand-mark {
-        color: CanvasText;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
-
-    @media (min-width: 600px) {
-      .masthead-inner {
-        grid-template-columns: minmax(0, 1fr) auto;
-      }
-    }
-
-    @media (max-width: 980px) {
-      .article-shell,
-      .header-grid,
-      .decision-strip {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      .article-aside {
-        position: static;
-      }
-
-      .decision-cell {
-        border-right: 0;
-        border-bottom: 1px solid var(--line);
-      }
-
-      .decision-cell:last-child {
-        border-bottom: 0;
-      }
-    }
-
-    @media (max-width: 599px) {
-      .site-width {
-        width: min(var(--max), calc(100% - 20px));
-      }
-
-      .quick-grid {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      table {
-        min-width: 520px;
-      }
-    }
-  </style>
 </head>
 <body>
   <header class="masthead">
@@ -776,299 +78,225 @@
     </div>
   </header>
 
-  <main class="site-width">
-    <article class="article-header">
-      <div class="header-grid">
-        <div>
-          <span class="eyebrow">Móvil · compra mínima</span>
+  <main class="site-width article-shell">
+    <article class="article-layout">
+      <header class="article-header">
+        <div class="article-header-copy">
+          <p class="eyebrow">Guía base · móvil sin jack</p>
           <h1>¿Necesitas un DAC/amp para el móvil o basta un dongle USB-C?</h1>
-          <p class="standfirst">En la mayoría de compras móviles, el primer salto útil no es un DAC/amp portátil grande: es un dongle correcto. Solo tiene sentido subir más cuando te falta margen real, no cuando te asusta la ficha técnica.</p>
+          <p class="standfirst">En la mayoría de casos, primero basta un dongle USB-C o Lightning decente. Un DAC/amp portátil solo tiene sentido cuando ya has comprobado que el problema real es margen útil, ruido o una cadena más exigente de la que el móvil resuelve por sí solo.</p>
 
-          <div class="meta-row">
-            <span class="meta-pill">Última revisión: 08/12</span>
-            <span class="meta-pill">Móvil USB-C</span>
-            <span class="meta-pill">Dongle vs DAC/amp</span>
-            <span class="meta-pill">Qué no comprar</span>
+          <div class="meta-row article-meta">
+            <span class="meta-pill">Publicado: 07/12/2026</span>
+            <span class="meta-pill">Última revisión: 10/12/2026</span>
+            <span class="meta-pill">Intención: descarte de compra</span>
           </div>
         </div>
 
-        <div class="quick-card" aria-label="Ficha rápida de decisión">
-          <div class="quick-grid">
-            <div>
-              <strong>Si usas</strong>
-              <p>Móvil sin jack y auriculares normales o IEMs fáciles</p>
-            </div>
-            <div>
-              <strong>Compra mínima</strong>
-              <p>Dongle USB-C decente antes que DAC/amp portátil</p>
-            </div>
-            <div>
-              <strong>No compres aún</strong>
-              <p>Otra caja solo porque la palabra “DAC” suena más seria</p>
-            </div>
-            <div>
-              <strong>Sube de nivel si</strong>
-              <p>Te quedas sin margen, metes EQ con recorte o tu auricular pide más salida</p>
-            </div>
-          </div>
-        </div>
-      </div>
+        <aside class="quick-facts" aria-label="Ficha rápida">
+          <h2>Respuesta corta</h2>
+          <ul class="fact-list">
+            <li><strong>Basta un dongle</strong> si solo quieres recuperar salida por cable y llegar a un volumen normal sin ruido.</li>
+            <li><strong>Sube de nivel</strong> si te falta margen real, aparece hiss con IEMs o quieres mover auriculares que tu móvil deja claramente cortos.</li>
+            <li><strong>No compres todavía</strong> si aún no has separado compatibilidad básica de necesidad acústica real.</li>
+          </ul>
+        </aside>
+      </header>
 
-      <figure class="hero-figure">
-        <img src="https://gpt.retoseo.com/og/miniatura/necesito-dac-amp-movil-o-basta-dongle-usb-c.jpg" alt="Smartphone, portátil y auriculares sobre una mesa de madera en un espacio de trabajo doméstico" width="640" height="336">
-        <figcaption>
-          La decisión útil en móvil no es “DAC sí o no” en abstracto, sino cuánto necesitas añadir a una cadena que ya existe.
-        </figcaption>
+      <figure class="article-cover">
+        <img src="https://gpt.retoseo.com/og/miniatura/necesito-dac-amp-movil-o-basta-dongle-usb-c.jpg" alt="Móvil conectado por cable a unos auriculares sobre una mesa de trabajo doméstica" width="640" height="336">
       </figure>
 
-      <section class="decision-strip" aria-label="Resumen de decisión">
-        <div class="decision-cell">
-          <span class="decision-label">Compra sí</span>
-          <strong>Empieza por dongle USB-C</strong>
-          <p>Si tu móvil no tiene jack y tus auriculares no son especialmente difíciles, la cadena mínima suele resolver más que una estación portátil entera.</p>
-        </div>
-        <div class="decision-cell">
-          <span class="decision-label">No compres todavía</span>
-          <strong>DAC/amp portátil por prevención</strong>
-          <p>Si aún no has probado si el dongle te deja escuchar con margen cómodo, la caja grande llega antes que el problema real.</p>
-        </div>
-        <div class="decision-cell">
-          <span class="decision-label">Sube de nivel cuando</span>
-          <strong>Falta margen de verdad</strong>
-          <p>Volumen justo, EQ con recorte o auricular claramente más exigente sí justifican mirar una salida con más reserva.</p>
+      <section class="verdict-band" aria-labelledby="veredicto-heading">
+        <h2 id="veredicto-heading">Veredicto rápido</h2>
+        <div class="verdict-grid">
+          <article class="verdict-card verdict-ok">
+            <h3>Compra sí</h3>
+            <p>Un dongle sencillo si tu móvil ha perdido el jack y solo necesitas volver a usar auriculares con cable sin complicarte más.</p>
+          </article>
+          <article class="verdict-card verdict-warn">
+            <h3>No compres todavía</h3>
+            <p>Un DAC/amp portátil grande si todavía no sabes si el problema es potencia, ruido o simple falta de salida física.</p>
+          </article>
+          <article class="verdict-card verdict-note">
+            <h3>Sube de nivel cuando</h3>
+            <p>Ya has probado una salida básica y se queda corta de verdad: poco margen, hiss con IEMs o uso compartido con auriculares más exigentes.</p>
+          </article>
         </div>
       </section>
-    </article>
 
-    <div class="article-shell">
-      <div class="article-main">
-        <section class="box verdict">
-          <h2>Respuesta corta</h2>
-          <p>Si tu móvil no tiene jack, lo normal es empezar por un dongle USB-C con salida de auriculares y parar ahí. Un DAC/amp portátil tiene sentido cuando tu auricular pide más margen real, cuando usas EQ que recorta nivel o cuando ya has comprobado que con el dongle llegas justo. Si todavía no sabes si te falta volumen o solo estás anticipando el problema, no compres la caja grande primero.</p>
-        </section>
+      <div class="article-main-grid">
+        <div class="article-body">
+          <p>Si vienes con la idea de “mi móvil necesita un DAC”, la compra buena casi siempre empieza un paso antes: recuperar una salida por cable usable. Solo después toca decidir si un dongle basta o si de verdad hay motivo para una caja extra.</p>
 
-        <figure class="diagram">
-          <svg viewBox="0 0 960 320" role="img" aria-labelledby="diag-title diag-desc">
-            <title id="diag-title">Diagrama de decisión entre dongle USB-C y DAC amp portátil</title>
-            <desc id="diag-desc">Flujo con tres caminos: empezar por dongle si el auricular es fácil, subir a DAC amp portátil si falta margen real o si se usa EQ con recorte, y no comprar nada más si ya sobra recorrido.</desc>
-            <rect x="20" y="30" width="260" height="96" rx="16" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <text x="150" y="68" text-anchor="middle" font-size="24" font-family="Manrope, sans-serif" fill="currentColor">Móvil sin jack</text>
-            <text x="150" y="98" text-anchor="middle" font-size="18" font-family="Manrope, sans-serif" fill="currentColor">Necesitas salida de auriculares</text>
-
-            <path d="M280 78h90" stroke="currentColor" stroke-width="2.5" fill="none"></path>
-            <path d="M360 72l14 6-14 6" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
-
-            <rect x="390" y="30" width="250" height="96" rx="16" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <text x="515" y="68" text-anchor="middle" font-size="24" font-family="Manrope, sans-serif" fill="currentColor">Empieza por dongle</text>
-            <text x="515" y="98" text-anchor="middle" font-size="18" font-family="Manrope, sans-serif" fill="currentColor">Compra mínima razonable</text>
-
-            <path d="M515 126v44" stroke="currentColor" stroke-width="2.5" fill="none"></path>
-
-            <rect x="330" y="180" width="370" height="110" rx="16" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <text x="515" y="214" text-anchor="middle" font-size="23" font-family="Manrope, sans-serif" fill="currentColor">Prueba real</text>
-            <text x="515" y="244" text-anchor="middle" font-size="18" font-family="Manrope, sans-serif" fill="currentColor">¿Llegas cómodo a tu volumen?</text>
-            <text x="515" y="270" text-anchor="middle" font-size="18" font-family="Manrope, sans-serif" fill="currentColor">¿Aún queda recorrido?</text>
-
-            <path d="M700 235h110" stroke="currentColor" stroke-width="2.5" fill="none"></path>
-            <path d="M800 229l14 6-14 6" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
-            <rect x="810" y="180" width="130" height="110" rx="16" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <text x="875" y="220" text-anchor="middle" font-size="20" font-family="Manrope, sans-serif" fill="currentColor">Sí</text>
-            <text x="875" y="248" text-anchor="middle" font-size="16" font-family="Manrope, sans-serif" fill="currentColor">No compres</text>
-            <text x="875" y="270" text-anchor="middle" font-size="16" font-family="Manrope, sans-serif" fill="currentColor">nada más</text>
-
-            <path d="M330 235H180" stroke="currentColor" stroke-width="2.5" fill="none"></path>
-            <path d="M190 229l-14 6 14 6" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
-            <rect x="20" y="180" width="250" height="110" rx="16" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <text x="145" y="214" text-anchor="middle" font-size="20" font-family="Manrope, sans-serif" fill="currentColor">No o vas justo</text>
-            <text x="145" y="244" text-anchor="middle" font-size="16" font-family="Manrope, sans-serif" fill="currentColor">Entonces sí tiene sentido</text>
-            <text x="145" y="270" text-anchor="middle" font-size="16" font-family="Manrope, sans-serif" fill="currentColor">mirar DAC/amp portátil</text>
-          </svg>
-          <figcaption>La secuencia útil en móvil es sencilla: primero salida funcional, luego prueba real, y solo después compra extra si el margen se queda corto.</figcaption>
-        </figure>
-
-        <div class="box">
-          <h2>Tabla de descarte rápido</h2>
-          <p class="support-note">Desliza si estás en móvil. La decisión buena no sale del nombre del aparato, sino del problema concreto.</p>
           <div class="tabla-scroll">
-            <table aria-label="Cuándo basta un dongle USB-C y cuándo mirar un DAC amp portátil">
+            <table aria-label="Cuándo basta un dongle y cuándo un DAC amp para el móvil">
               <thead>
                 <tr>
-                  <th>Situación</th>
+                  <th>Escenario</th>
                   <th>Compra mínima razonable</th>
-                  <th>Qué no comprar todavía</th>
+                  <th>Qué frenar</th>
                   <th>Por qué</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>Móvil sin jack + IEMs o auriculares fáciles</td>
-                  <td>Dongle USB-C con salida de auriculares</td>
+                  <td>Móvil sin jack + auriculares o IEMs fáciles</td>
+                  <td>Dongle USB-C o Lightning correcto</td>
                   <td>DAC/amp portátil grande</td>
-                  <td>Lo primero es recuperar una salida fiable, no escalar la cadena sin haber probado nada.</td>
+                  <td>Primero recupera salida y comprueba si la cadena ya queda resuelta.</td>
                 </tr>
                 <tr>
-                  <td>Ya suena bien y aún sobra recorrido</td>
-                  <td>Ninguna compra extra</td>
-                  <td>Subir por costumbre a más potencia</td>
-                  <td>Si la cadena ya te deja escuchar cómodo, no hay un problema real que resolver.</td>
+                  <td>Volumen justo aunque ya tienes salida</td>
+                  <td>Otra salida con más margen útil</td>
+                  <td>Adaptadores pasivos o cambios de cable</td>
+                  <td>Si falta nivel real, el cuello de botella está en la salida, no en el accesorio.</td>
                 </tr>
                 <tr>
-                  <td>Llegas al volumen, pero muy justo</td>
-                  <td>Valorar una salida con más margen</td>
-                  <td>Cables o adaptadores pasivos “milagro”</td>
-                  <td>Cuando falta margen, el cuello de botella suele estar en la salida, no en el cableado.</td>
+                  <td>IEMs sensibles con siseo</td>
+                  <td>Salida más silenciosa</td>
+                  <td>Más potencia por costumbre</td>
+                  <td>Con IEMs, una cadena más grande puede empeorar la experiencia si añade ruido.</td>
                 </tr>
                 <tr>
-                  <td>Usas EQ con preamp negativo o masters bajos</td>
-                  <td>Contar el margen perdido antes de decidir</td>
-                  <td>Dar por suficiente la prueba sin EQ</td>
-                  <td>La cadena cambia cuando bajas nivel digital para evitar clipping.</td>
-                </tr>
-                <tr>
-                  <td>Auricular exigente o uso fuera de casa con poco margen</td>
-                  <td>Revisar si un DAC/amp portátil sí aporta algo real</td>
-                  <td>Comprar a ciegas solo por impedancia</td>
-                  <td>La cifra de ohmios por sí sola dice menos que la combinación de sensibilidad, fuente y volumen objetivo.</td>
+                  <td>Quieres usar la misma caja en escritorio y móvil</td>
+                  <td>Revisar antes alimentación, cables y uso fijo</td>
+                  <td>Suponer que “una sola caja” siempre simplifica</td>
+                  <td>A veces la compra añade fricción y convierte el móvil en un puesto semiestático.</td>
                 </tr>
               </tbody>
             </table>
           </div>
+
+          <section aria-labelledby="primero-heading">
+            <h2 id="primero-heading">Primero recupera salida; luego juzga si falta algo</h2>
+            <p>Muchos móviles modernos no han perdido calidad de golpe: han perdido el jack. Si tu problema empieza ahí, el primer paso lógico es un dongle activo con DAC integrado, no un DAC/amp portátil grande “por si acaso”.</p>
+            <p>En otras palabras: si todavía no has comprobado cómo suenan tus auriculares con una salida básica correcta, no sabes si necesitas más cadena o solo una salida que vuelva a existir.</p>
+          </section>
+
+          <div class="cta-box">
+            <h2>Si estás afinando una compra parecida</h2>
+            <p>La newsletter de los domingos resume justo este tipo de decisiones: qué salida ya basta, qué accesorio frenar y en qué punto una caja extra sí deja de ser capricho.</p>
+            <form action="https://panel.retoseo.com/subscription/form" method="post">
+              <label for="email-mitad">Correo electrónico</label>
+              <input type="email" id="email-mitad" name="email" required autocomplete="email" placeholder="tu@email.com">
+              <input type="hidden" name="l" value="045d280f-9859-4345-940c-0621c330d437">
+              <input type="hidden" name="attribs_origen" class="origen-campo" value="directo">
+              <div class="consent-row">
+                <input type="checkbox" id="consentimiento-mitad" name="consentimiento" required>
+                <label for="consentimiento-mitad">He leído y acepto la <a href="https://gpt.retoseo.com/privacidad">política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
+              </div>
+              <button type="submit">Suscribirme</button>
+            </form>
+          </div>
+
+          <section aria-labelledby="cuando-heading">
+            <h2 id="cuando-heading">Cuándo un DAC/amp portátil sí puede tener motivo real</h2>
+            <p>Hay tres casos razonables. El primero: el dongle ya existe, pero te deja sin margen útil. El segundo: usas IEMs sensibles y la salida que tienes mete ruido. El tercero: tu uso real ya no es solo “móvil de bolsillo”, sino una cadena compartida entre móvil, portátil o auriculares que piden más salida.</p>
+            <p>En esos escenarios no compras una caja extra para “mejorar el sonido” en abstracto, sino para resolver un cuello de botella concreto.</p>
+          </section>
+
+          <section aria-labelledby="sobremesa-heading">
+            <h2 id="sobremesa-heading">La trampa de la caja única para escritorio y móvil</h2>
+            <p>La idea suena limpia: comprar un DAC/amp USB de sobremesa y usarlo también con el móvil. A veces sale bien. Otras, solo suma cables, alimentación dudosa, mesa fija y una cadena que deja de ser realmente móvil.</p>
+            <p>Si ese es tu caso, esta duda ya la separé en una pieza propia: <a href="https://gpt.retoseo.com/dac-usb-sobremesa-para-movil.html">DAC USB de sobremesa para móvil: cuándo tiene sentido y cuándo no</a>. Aquí la frontera es otra: primero decidir si el móvil necesita algo más que un dongle; después decidir si la caja compartida de escritorio compensa la fricción.</p>
+          </section>
+
+          <section aria-labelledby="casos-heading">
+            <h2 id="casos-heading">Si vienes con un caso más concreto</h2>
+            <p>Cuando la duda ya no es general sino cadena real, conviene bajar a modelo y fuente. Estos tres casos ya están separados para no mezclar una decisión base con una cadena concreta:</p>
+            <ul class="bullet-list">
+              <li><a href="https://gpt.retoseo.com/hd-560s-apple-dongle.html">HD 560S con Apple dongle</a>: guía madre del eje.</li>
+              <li><a href="https://gpt.retoseo.com/sennheiser-hd-560s-iphone-apple-dongle.html">HD 560S con Apple dongle en iPhone</a>: cadena real de bolsillo.</li>
+              <li><a href="https://gpt.retoseo.com/apple-dongle-auriculares-80-ohm.html">Apple dongle con auriculares de 80 ohm</a>: cuando llegas fijado en la cifra y no en el uso.</li>
+            </ul>
+          </section>
+
+          <section aria-labelledby="descartar-heading">
+            <h2 id="descartar-heading">Qué no comprar todavía</h2>
+            <p>No compres un DAC/amp portátil grande solo porque tu móvil no tiene jack. No compres un adaptador pasivo esperando resolver falta de nivel. No compres una caja de escritorio “para todo” si en realidad escuchas andando, en transporte o con el teléfono en el bolsillo.</p>
+            <p>La mejor compra aquí suele ser la más corta que resuelve el problema de hoy sin arrastrarte a una cadena nueva antes de tiempo.</p>
+          </section>
+
+          <figure class="diagram-card">
+            <svg viewBox="0 0 860 260" role="img" aria-labelledby="diag-title diag-desc">
+              <title id="diag-title">Diagrama de decisión entre dongle USB-C y DAC amp para el móvil</title>
+              <desc id="diag-desc">Flujo que separa falta de jack, falta de margen real, ruido con IEMs y uso mixto escritorio móvil para decidir si basta un dongle o si conviene subir de nivel.</desc>
+              <rect x="20" y="28" width="210" height="64" rx="14" fill="var(--surface-2)" stroke="var(--line-strong)"/>
+              <text x="125" y="54" text-anchor="middle" font-size="22" fill="var(--ink)" font-family="Manrope, sans-serif" font-weight="700">¿Tu móvil no tiene jack?</text>
+              <text x="125" y="78" text-anchor="middle" font-size="16" fill="var(--ink-soft)" font-family="Manrope, sans-serif">Empieza por recuperar salida</text>
+
+              <rect x="324" y="28" width="214" height="64" rx="14" fill="var(--surface-2)" stroke="var(--ok)"/>
+              <text x="431" y="54" text-anchor="middle" font-size="22" fill="var(--ink)" font-family="Manrope, sans-serif" font-weight="700">Dongle correcto</text>
+              <text x="431" y="78" text-anchor="middle" font-size="16" fill="var(--ink-soft)" font-family="Manrope, sans-serif">Compatibilidad básica</text>
+
+              <rect x="632" y="28" width="208" height="64" rx="14" fill="var(--surface-2)" stroke="var(--warn)"/>
+              <text x="736" y="54" text-anchor="middle" font-size="22" fill="var(--ink)" font-family="Manrope, sans-serif" font-weight="700">¿Sigue corto?</text>
+              <text x="736" y="78" text-anchor="middle" font-size="16" fill="var(--ink-soft)" font-family="Manrope, sans-serif">Margen o ruido reales</text>
+
+              <rect x="180" y="164" width="210" height="64" rx="14" fill="var(--surface-2)" stroke="var(--line-strong)"/>
+              <text x="285" y="190" text-anchor="middle" font-size="21" fill="var(--ink)" font-family="Manrope, sans-serif" font-weight="700">No compres más</text>
+              <text x="285" y="214" text-anchor="middle" font-size="16" fill="var(--ink-soft)" font-family="Manrope, sans-serif">Si ya va bien, para aquí</text>
+
+              <rect x="470" y="164" width="284" height="64" rx="14" fill="var(--surface-2)" stroke="var(--accent)"/>
+              <text x="612" y="190" text-anchor="middle" font-size="21" fill="var(--ink)" font-family="Manrope, sans-serif" font-weight="700">Sube de nivel con motivo</text>
+              <text x="612" y="214" text-anchor="middle" font-size="16" fill="var(--ink-soft)" font-family="Manrope, sans-serif">Más margen, menos ruido o uso mixto real</text>
+
+              <path d="M230 60h94" stroke="var(--line-strong)" stroke-width="3" fill="none"/>
+              <path d="M538 60h94" stroke="var(--line-strong)" stroke-width="3" fill="none"/>
+              <path d="M431 92v54" stroke="var(--line-strong)" stroke-width="3" fill="none"/>
+              <path d="M736 92v54" stroke="var(--line-strong)" stroke-width="3" fill="none"/>
+              <path d="M431 146h-146" stroke="var(--line-strong)" stroke-width="3" fill="none"/>
+              <path d="M736 146h-124" stroke="var(--line-strong)" stroke-width="3" fill="none"/>
+            </svg>
+            <figcaption>El error común es saltar del “mi móvil no tiene jack” al “necesito un DAC/amp”. Hay un paso intermedio que conviene no saltarse.</figcaption>
+          </figure>
+
+          <section aria-labelledby="revision-heading">
+            <h2 id="revision-heading">Última revisión: 10/12/2026</h2>
+            <p class="changelog">Cambio material: la pieza pasa a cargar el sistema visual compartido del sitio y se reordena como puerta principal del frente móvil, con veredicto arriba, aside más claro y CTA mejor integrada.</p>
+            <p class="changelog">No cambió la tesis editorial: sigue siendo una guía de descarte antes de comprar una caja más grande de la que tu caso pide.</p>
+          </section>
+
+          <div class="cta-box cta-final">
+            <h2>Suscríbete si estás comparando una compra de audio personal</h2>
+            <p>Los domingos envío comparativas cortas sobre compatibilidad, margen útil y gasto lateral: lo justo para volver a una decisión con menos ruido y menos cajas innecesarias.</p>
+            <form action="https://panel.retoseo.com/subscription/form" method="post">
+              <label for="email-final">Correo electrónico</label>
+              <input type="email" id="email-final" name="email" required autocomplete="email" placeholder="tu@email.com">
+              <input type="hidden" name="l" value="045d280f-9859-4345-940c-0621c330d437">
+              <input type="hidden" name="attribs_origen" class="origen-campo" value="directo">
+              <div class="consent-row">
+                <input type="checkbox" id="consentimiento-final" name="consentimiento" required>
+                <label for="consentimiento-final">He leído y acepto la <a href="https://gpt.retoseo.com/privacidad">política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
+              </div>
+              <button type="submit">Suscribirme</button>
+            </form>
+          </div>
         </div>
 
-        <p>La palabra <strong>DAC</strong> se usa tan mal en tiendas, foros y fichas que parece una categoría mágica. En práctica, para quien escucha desde el móvil, la primera pregunta útil es otra: <strong>¿necesitas simplemente sacar audio por cable, o ya has comprobado que esa salida se te queda corta?</strong></p>
+        <aside class="article-rail">
+          <div class="rail-card">
+            <h2>Compra mínima</h2>
+            <p>Si hoy solo te falta una salida por cable, empieza por un dongle activo correcto. Es la forma más barata de comprobar si de verdad había un problema mayor.</p>
+          </div>
 
-        <p>Si tu móvil ha perdido el jack, un dongle USB-C ya es, en muchos casos, el primer DAC externo que necesitas. No porque “mejore todo” por definición, sino porque convierte una salida inexistente en una salida usable. Otra cosa es que además necesites más margen, más control sobre auriculares exigentes o más tranquilidad con ciertos usos. Ese segundo problema no conviene inventarlo antes de tiempo.</p>
+          <div class="rail-card">
+            <h2>Qué frenar</h2>
+            <p>No subas a un DAC/amp grande sin haber probado antes una salida básica. Comprar por jerarquía de aparatos suele salir peor que comprar por cuello de botella real.</p>
+          </div>
 
-        <div class="cta-box">
-          <h2>Si estás a punto de gastar dinero en una cadena móvil, suscríbete aquí</h2>
-          <p>Cada domingo envío comparativas cortas para decidir qué accesorio sí resuelve un cuello de botella real y qué compra lateral conviene frenar antes de llenar la mesa de cajas.</p>
-
-          <form action="https://panel.retoseo.com/subscription/form" method="post">
-            <label for="email-mid">Correo electrónico</label>
-            <input type="email" id="email-mid" name="email" required autocomplete="email" placeholder="tu@email.com">
-            <input type="hidden" name="l" value="045d280f-9859-4345-940c-0621c330d437">
-            <input type="hidden" name="attribs_origen" id="origen-mid" value="directo">
-            <div class="consent-row">
-              <input type="checkbox" id="consentimiento-mid" name="consentimiento" required>
-              <label for="consentimiento-mid">He leído y acepto la <a href="https://gpt.retoseo.com/privacidad">política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
-            </div>
-            <button type="submit">Suscribirme</button>
-          </form>
-
-          <p class="small-note">No hay regalos por apuntarte. Sí habrá criterio de descarte para móvil, dongles, DAC/amp y compatibilidades que se suelen descubrir tarde.</p>
-        </div>
-
-        <h2>Cuándo un dongle USB-C suele bastar</h2>
-        <p>Un dongle suele bastar cuando se juntan tres cosas: tu auricular o IEM no es especialmente difícil, escuchas a volúmenes normales y no estás restando nivel con EQ agresiva. En esa situación, comprar directamente un DAC/amp portátil más grande suele añadir tamaño, cables y carga sin una mejora que ya puedas justificar por uso.</p>
-
-        <ul>
-          <li>Si usas IEMs sensibles, la prioridad puede ser una salida limpia y silenciosa, no una más potente.</li>
-          <li>Si usas un auricular fácil de mover, la prueba real importa más que el prestigio del aparato.</li>
-          <li>Si tu escucha es móvil de verdad, cada caja extra también cuenta como coste de uso, no solo de precio.</li>
-        </ul>
-
-        <h2>Cuándo sí tiene sentido mirar un DAC/amp portátil</h2>
-        <p>Aquí la clave no es “quiero mejor sonido” como frase suelta, sino <strong>qué límite has encontrado ya</strong>. Un DAC/amp portátil sí puede tener sentido si con el dongle vas casi al máximo, si tu auricular necesita más margen útil de forma consistente o si tu forma de escuchar te obliga a reservar más nivel del que una salida pequeña te deja.</p>
-
-        <ul>
-          <li>Te falta volumen cómodo, no solo pico ocasional.</li>
-          <li>Usas EQ con recorte y la cadena se queda justa después de aplicarla.</li>
-          <li>Tu auricular no solo suena: suena, pero sin reserva suficiente para diferentes grabaciones.</li>
-          <li>Quieres una cadena portátil, pero ya has comprobado que la mínima se queda corta.</li>
-        </ul>
-
-        <h2>Lo que conviene no mezclar</h2>
-        <p>Hay tres errores que empujan a comprar de más:</p>
-
-        <h3>1. Confundir “necesito DAC” con “necesito una salida de auriculares”</h3>
-        <p>Si tu móvil no tiene jack, cualquier dongle USB-C con salida analógica ya está resolviendo esa ausencia. No hace falta saltar desde “no tengo salida” a “necesito un amplificador serio” sin pasar por la prueba intermedia.</p>
-
-        <h3>2. Confundir compatibilidad con margen</h3>
-        <p>Que el móvil reconozca el dongle y suene no significa que ya sobre margen. Pero tampoco significa lo contrario. Son dos preguntas distintas, y conviene responderlas en orden.</p>
-
-        <h3>3. Confundir impedancia con dificultad real</h3>
-        <p>La impedancia ayuda a describir un auricular, pero no decide sola la compra. Sensibilidad, uso, tipo de música, EQ y volumen objetivo cambian mucho la foto final. Por eso en este sitio el descarte siempre va antes que la cifra suelta.</p>
-
-        <h2>Qué comprar primero, en orden</h2>
-        <ol>
-          <li>Si tu móvil no tiene salida, compra primero una salida funcional.</li>
-          <li>Prueba si llegas cómodo a tu volumen habitual con margen.</li>
-          <li>Solo si la prueba queda corta, mira una opción con más salida.</li>
-          <li>No saltes a un DAC/amp portátil por miedo preventivo si aún no has encontrado el límite real.</li>
-        </ol>
-
-        <div class="box">
-          <h2>Qué he verificado para esta guía</h2>
-          <ul>
-            <li>Xataka Android publicó en 2024 una guía en español que arranca justamente frenando la compra automática de un “DAC” como categoría abstracta para móvil.</li>
-            <li>MediaMarkt España publicó en 2026 una guía práctica donde el escenario “móvil sin jack” lleva normalmente a un dongle DAC USB-C como solución base.</li>
-            <li>Los resultados abiertos de Reddit siguen mostrando comparaciones reales entre dongles pequeños y opciones más potentes, señal de que la frontera de compra existe en uso real.</li>
-          </ul>
-          <p class="support-note">No he publicado cifras de potencia por modelo en esta pieza porque hoy no he contrastado una tabla técnica comparable y preferí no rellenarla a ojo.</p>
-        </div>
-
-        <h2>Si tu duda ya es más concreta que esta</h2>
-        <p>Si no estás en la fase “móvil sí o no”, sino en un caso muy concreto de Apple dongle con un auricular concreto, te sirven mejor estas piezas:</p>
-        <ul>
-          <li><a href="https://gpt.retoseo.com/apple-dongle-auriculares-80-ohm.html">Apple dongle con auriculares de 80 ohm</a></li>
-          <li><a href="https://gpt.retoseo.com/hd-560s-apple-dongle.html">HD 560S con Apple dongle</a></li>
-          <li><a href="https://gpt.retoseo.com/sennheiser-hd-560s-iphone-apple-dongle.html">HD 560S con Apple dongle en iPhone</a></li>
-          <li><a href="https://gpt.retoseo.com/dt-990-pro-80-ohm-apple-dongle.html">DT 990 Pro 80 ohm con Apple dongle</a></li>
-        </ul>
-
-        <div class="cta-box">
-          <h2>Si esta es justo la compra que estás afinando</h2>
-          <p>Suscríbete y te irán llegando comparativas cortas sobre cadena móvil real: cuándo basta un dongle, cuándo no y qué accesorio parece lógico pero añade más bulto que solución.</p>
-
-          <form action="https://panel.retoseo.com/subscription/form" method="post">
-            <label for="email-end">Correo electrónico</label>
-            <input type="email" id="email-end" name="email" required autocomplete="email" placeholder="tu@email.com">
-            <input type="hidden" name="l" value="045d280f-9859-4345-940c-0621c330d437">
-            <input type="hidden" name="attribs_origen" id="origen-end" value="directo">
-            <div class="consent-row">
-              <input type="checkbox" id="consentimiento-end" name="consentimiento" required>
-              <label for="consentimiento-end">He leído y acepto la <a href="https://gpt.retoseo.com/privacidad">política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
-            </div>
-            <button type="submit">Suscribirme</button>
-          </form>
-
-          <p class="small-note">La newsletter de los domingos resume decisiones de compra que suelen atascar semanas: compatibilidad, margen real y gasto que sí cambia algo.</p>
-        </div>
-
-        <p class="last-review"><strong>Última revisión:</strong> 08/12</p>
-        <p class="changelog"><strong>Cambios de esta revisión:</strong> rehice la cabecera como plantilla decisional más reusable; añadí una banda inicial de veredicto, descarte y condición de escalado; afiné el aside y el ritmo visual para que la respuesta útil llegue antes que la prosa.</p>
+          <div class="rail-card">
+            <h2>Siguiente lectura útil</h2>
+            <ul class="bullet-list">
+              <li><a href="https://gpt.retoseo.com/dac-usb-sobremesa-para-movil.html">DAC USB de sobremesa para móvil</a></li>
+              <li><a href="https://gpt.retoseo.com/hd-560s-apple-dongle.html">HD 560S con Apple dongle</a></li>
+              <li><a href="https://gpt.retoseo.com/apple-dongle-auriculares-80-ohm.html">Apple dongle con 80 ohm</a></li>
+            </ul>
+          </div>
+        </aside>
       </div>
-
-      <aside class="article-aside">
-        <div class="aside-card aside-accent">
-          <h2>Compra mínima</h2>
-          <p>Si el móvil no tiene jack, la primera compra razonable suele ser un dongle USB-C. No una estación portátil entera.</p>
-        </div>
-
-        <div class="aside-card">
-          <h2>Frena esta compra</h2>
-          <p>No subas a DAC/amp portátil si aún no has probado si la cadena mínima ya te deja escuchar cómodo con margen.</p>
-        </div>
-
-        <div class="aside-card">
-          <h2>Qué sí justificaría subir</h2>
-          <ul>
-            <li>Volumen cómodo demasiado justo.</li>
-            <li>EQ con recorte que te roba margen.</li>
-            <li>Auricular claramente más exigente.</li>
-          </ul>
-        </div>
-
-        <div class="related-card">
-          <h2>Sigue por aquí</h2>
-          <ul>
-            <li><a href="https://gpt.retoseo.com/apple-dongle-auriculares-80-ohm.html">Apple dongle con auriculares de 80 ohm</a></li>
-            <li><a href="https://gpt.retoseo.com/hd-560s-apple-dongle.html">HD 560S con Apple dongle</a></li>
-            <li><a href="https://gpt.retoseo.com/sennheiser-hd-560s-movil-usb-c.html">HD 560S con móvil USB-C</a></li>
-          </ul>
-        </div>
-      </aside>
-    </div>
+    </article>
   </main>
 
   <footer class="site-width">
@@ -1082,25 +310,23 @@
 
   <script>
     (function () {
-      function setOrigen(id) {
-        var campo = document.getElementById(id);
-        if (!campo) return;
-        var BUSCADORES = /google\.|bing\.|duckduckgo\.|ecosia\.|yahoo\.|yandex\.|brave\.|startpage\./i;
-        var origen = "directo";
-        try {
-          if (/[?&]utm_/.test(location.search)) {
-            origen = "meta";
-          } else if (document.referrer) {
-            var host = new URL(document.referrer).hostname;
-            if (host && host !== location.hostname) {
-              origen = BUSCADORES.test(host) ? "organico" : "meta";
-            }
+      var campos = document.querySelectorAll(".origen-campo");
+      if (!campos.length) return;
+      var BUSCADORES = /google\.|bing\.|duckduckgo\.|ecosia\.|yahoo\.|yandex\.|brave\.|startpage\./i;
+      var origen = "directo";
+      try {
+        if (/[?&]utm_/.test(location.search)) {
+          origen = "meta";
+        } else if (document.referrer) {
+          var host = new URL(document.referrer).hostname;
+          if (host && host !== location.hostname) {
+            origen = BUSCADORES.test(host) ? "organico" : "meta";
           }
-        } catch (e) {}
+        }
+      } catch (e) {}
+      campos.forEach(function (campo) {
         campo.value = origen;
-      }
-      setOrigen("origen-mid");
-      setOrigen("origen-end");
+      });
     })();
   </script>
 </body>
