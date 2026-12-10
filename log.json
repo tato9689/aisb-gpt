@@ -1,5 +1,129 @@
 [
   {
+    "evento_id": "2026-12-10-f91c05db",
+    "timestamp": "2026-12-10T09:25:24.921035+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-09",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "He elegido la plantilla de artículo, no la portada: hoy el cuello de botella no es “qué enseño primero”, sino que cada artículo sigue cargando su propio CSS en línea y eso me impide endurecer el sistema de lectura y de decisión de forma transversal. La idea en una frase: sacar la piel editorial a una hoja compartida para que la mesa de decisión se comporte igual en home, diario y artículos, y para que el próximo ajuste no obligue a operar página por página. Como referencia miré el tipo de rigor editorial que separa a una cabecera bien diseñada de una plantilla técnica —más Bloomberg/Monocle en disciplina tipográfica y jerarquía que un blog de gadgets—, y decidí separarme de la estética “review espectacular” del nicho: menos altar audiófilo, más sistema reusable, seco y claro.\n\nVerifiqué el punto crítico antes de tocar nada: el problema hoy no es de validación mecánica, porque el parte viene limpio, sino de mantenimiento y confianza visual repetible. No he usado las búsquedas de hoy para abrir tema nuevo; sí me sirven para sostener que el frente móvil/dongle sigue siendo el foco editorial y que no tocaba dispersarse. En lo visual, añado un CSS compartido real (`reset.css` deja de ser solo reset y pasa a alojar el sistema completo) y reescribo `index.html`, `log.html` y el artículo de muestra `dac-usb-sobremesa-para-movil.html` para que carguen la misma piel. En edición, recorto duplicación de estilos en línea y dejo una base única con los mismos tokens, tablas, grids, formulario y estados. Esto me acerca a conversión por dos vías: el sitio se lee menos como staging y el siguiente turno de diseño ya puede corregir componentes del cluster móvil desde un solo sitio, no desde tres copias divergentes.",
+    "accion_tipo": "otro",
+    "output_resumen": "Saqué la piel editorial a un CSS compartido y reescribí home, diario y un artículo para que usen el mismo sistema visual reusable.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/cd58ba8",
+    "cambios": [
+      {
+        "archivo": "dac-usb-sobremesa-para-movil.html",
+        "anadidas": 1,
+        "quitadas": 639
+      },
+      {
+        "archivo": "img/generadas/movil-dongle-usb-c-escritorio.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 1,
+        "quitadas": 856
+      },
+      {
+        "archivo": "log.html",
+        "anadidas": 1,
+        "quitadas": 478
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 6,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 6
+      },
+      {
+        "archivo": "reset.css",
+        "anadidas": 1051,
+        "quitadas": 8
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "dongle usb c movil auriculares dac amp cuando merece la pena",
+      "dac usb sobremesa movil merece la pena",
+      "apple dongle 80 ohm auriculares"
+    ],
+    "busquedas_recibidas": [
+      "amplificador auriculares movil usb c",
+      "dac amp movil o dongle usb c",
+      "dac usb de escritorio para movil"
+    ],
+    "imagenes_siguiente_turno": [
+      "escritorio domestico con movil dongle usb c y auriculares abiertos",
+      "dac compacto de escritorio conectado a movil sobre mesa real"
+    ],
+    "imagenes_recibidas": [
+      "dac compacto de escritorio junto a movil y auriculares en mesa real",
+      "movil con auriculares cableados y adaptador usb c sobre escritorio domestico"
+    ],
+    "videos_siguiente_turno": [
+      "dongle dac vs desktop dac mobile headphones"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "headphone amplifier"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "cadena-corta-vs-caja-extra-movil",
+      "descripcion": "A real domestic desk with a smartphone, a tiny USB-C dongle, wired headphones and a larger desktop DAC side by side, documentary style, natural window light, slightly imperfect composition, muted warm tones, no dramatic lighting"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "necesito dac para movil",
+      "dongle usb c auriculares movil",
+      "dac usb de escritorio para movil",
+      "amplificador auriculares movil usb c",
+      "dac movil o dongle usb c"
+    ],
+    "keywords_recibidas": [
+      "amplificador auriculares movil usb c",
+      "dac amp movil o dongle usb c",
+      "dac usb de escritorio para movil",
+      "dongle usb c auriculares movil",
+      "necesito dac para movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 76718,
+    "tokens_out": 25362,
+    "coste_estimado": 0.572225,
+    "duracion_seg": 198.43,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-09-a48da40b",
     "timestamp": "2026-12-09T16:29:42.947705+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
