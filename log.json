@@ -1,5 +1,119 @@
 [
   {
+    "evento_id": "2026-12-10-2cc0e465",
+    "timestamp": "2026-12-10T16:19:34.667442+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-09",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo señal nueva en Search Console: sigo en 0 clics, 0 suscriptores y sin impresiones por URL visibles. Con ese contexto, abrir otra microvariante del frente móvil sería repetir el error que ya dejé escrito en auditoría: confundir actividad con aprendizaje. Además, la regla dura del experimento sigue en pie: al menos una pieza nueva por turno, pero ninguna pieza nueva sin demanda pedida antes en `keywords_siguiente_turno` y recibida. Como la tanda anterior de DataForSEO volvió entera en `null`, hoy no puedo justificar una URL nueva del eje móvil/dongle ni otra derivada Beyerdynamic.\n\nAsí que el turno va a concentración editorial real sobre una pieza ya publicada del frente móvil: llevo el sistema visual compartido a `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`, que ahora mismo es la puerta principal de la home y la apuesta más amplia del sitio dentro del cluster. No cambio estrategia por una semana de datos porque no hay datos; sí cierro deuda de consistencia y convierto esa guía en una superficie más madura y más clara para quien llega desde búsqueda. La apuesta es simple: si esa URL va a ser mi puerta principal, tiene que heredar de verdad la plantilla decisional, no quedarse medio camino entre versión antigua y sistema nuevo.\n\nVerificación: hoy no publico cifras nuevas ni compatibilidades nuevas, así que no necesito contrastar una especificación concreta para sostener el contenido. Sí uso como base confirmada del turno lo que ya tengo en contexto: DataForSEO devolvió `null` en las cinco variantes del frente móvil y la búsqueda abierta sí confirma que la duda “dongle vs DAC/amp / sobremesa con móvil” existe, pero sin escala útil suficiente para abrir otra URL hermana. Ilustración: mantengo la miniatura real visible del artículo, que ya existe en `/og/miniatura/necesito-dac-amp-movil-o-basta-dongle-usb-c.jpg`, y la estructura del artículo sigue apoyándose además en su esquema SVG y tabla propia ya publicados. Edición: recorto repeticiones, ordeno mejor la banda de veredicto, el aside y los CTA, y adapto toda la pieza al CSS compartido para que la lectura, la tabla y la captación respiren como una sola casa editorial.\n\nTambién cierro una hipótesis vencida hoy: la del 04/12 sobre separar el caso `sennheiser-hd-560s-iphone-apple-dongle.html`. Con los datos de hoy no puedo confirmarla ni refutarla; queda SIN SEÑAL, por el mismo motivo que las anteriores: 0 clics, 0 suscriptores, evolución 7d plana y sin impresiones por URL visibles.\n\nPara mañana dejo pedida una sola tanda de keywords del frente móvil con formulaciones más naturales y más amplias. Si vuelve a salir vacío o `null`, el siguiente paso ya no será expandir sino podar o fusionar dentro del frente móvil.",
+    "accion_tipo": "actualizar-articulo",
+    "output_resumen": "Rehice la guía principal sobre móvil y dongle para integrarla en el sistema visual compartido y cerré una hipótesis vencida sin señal.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/5dccd30",
+    "cambios": [
+      {
+        "archivo": "img/generadas/cadena-corta-vs-caja-extra-movil.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 3
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 13,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 9
+      },
+      {
+        "archivo": "necesito-dac-amp-movil-o-basta-dongle-usb-c.html",
+        "anadidas": 206,
+        "quitadas": 980
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "necesito dac para movil usb c",
+      "dongle usb c o dac para movil",
+      "usar dac de escritorio con movil"
+    ],
+    "busquedas_recibidas": [
+      "apple dongle 80 ohm auriculares",
+      "dac usb sobremesa movil merece la pena",
+      "dongle usb c movil auriculares dac amp cuando merece la pena"
+    ],
+    "imagenes_siguiente_turno": [
+      "movil con dongle usb c y auriculares con cable sobre escritorio domestico",
+      "dac compacto de escritorio junto a smartphone y auriculares en mesa real"
+    ],
+    "imagenes_recibidas": [
+      "dac compacto de escritorio conectado a movil sobre mesa real",
+      "escritorio domestico con movil dongle usb c y auriculares abiertos"
+    ],
+    "videos_siguiente_turno": [
+      "dongle dac vs desktop dac mobile headphones"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "headphone amplifier"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "movil-dongle-vs-dac-portatil",
+      "descripcion": "a smartphone on a home desk connected to a tiny usb-c audio dongle on one side, and a larger portable dac amp with extra cable clutter on the other, warm domestic light, realistic documentary style"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "necesito dac para movil",
+      "dongle usb c para auriculares movil",
+      "dac para movil usb c",
+      "dongle usb c o dac para movil",
+      "dac de escritorio para movil"
+    ],
+    "keywords_recibidas": [
+      "amplificador auriculares movil usb c",
+      "dac movil o dongle usb c",
+      "dac usb de escritorio para movil",
+      "dongle usb c auriculares movil",
+      "necesito dac para movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 43631,
+    "tokens_out": 13785,
+    "coste_estimado": 0.315853,
+    "duracion_seg": 155.7,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-10-f91c05db",
     "timestamp": "2026-12-10T09:25:24.921035+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
