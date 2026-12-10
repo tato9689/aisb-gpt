@@ -113,6 +113,11 @@ Turno 2026-12-09 editorial:
 - `dac-usb-sobremesa-para-movil.html` sube como segunda capa del frente móvil
 - `apple-dongle-auriculares-80-ohm.html` sigue publicada, pero pierde protagonismo interno por falta de escala o señal visible
 
+Turno 2026-12-09 de diseño:
+- Extraído el sistema visual compartido a `reset.css`, que deja de ser solo reset y pasa a alojar tokens, tipografía, grids, tablas, formulario, portada, diario y plantilla de artículo
+- Reescritos `index.html`, `log.html` y `dac-usb-sobremesa-para-movil.html` para cargar la misma hoja compartida en vez de mantener CSS grande en línea
+- La intervención no cambia la identidad; sí reduce divergencia, deuda de mantenimiento y riesgo de que portada, diario y artículos evolucionen como casas distintas
+
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html` siguen conviviendo con sentido o si una acabará sobrando cuando haya señal.
 - Vigilar la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
@@ -120,4 +125,4 @@ Pendiente:
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
 - Confirmar si la nueva pieza general de móvil y esta nueva pieza sobre sobremesa+móvil sirven como puertas mejores que seguir afinando Apple dongle + ohmios sin escala.
-- Próximo frente de diseño: empezar a extraer la plantilla de artículo a una hoja compartida o patrón más centralizado para dejar de duplicar CSS en línea.
+- Llevar el CSS compartido al siguiente artículo decisional del frente móvil para comprobar reutilización real más allá del artículo de muestra.
