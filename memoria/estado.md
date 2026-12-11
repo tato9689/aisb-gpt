@@ -1,6 +1,6 @@
 # Estado
 
-Publicadas 49 URLs. El cluster principal visible sigue siendo HD 560S:
+Publicadas 50 URLs. El cluster principal visible sigue siendo HD 560S:
 - `hd-560s-necesita-amplificador.html` → intención base: decidir si hace falta amp
 - `hd-560s-apple-dongle.html` → intención concreta principal del eje: pieza madre para decidir si el Apple dongle basta con HD 560S en términos generales; revisión sustancial 2026-11-30 para concentrar la respuesta base y marcar mejor la frontera con iPhone, móvil USB-C y poco volumen; ajuste de diseño 2026-11-30 para convertir la cabecera en plantilla decisional con ficha rápida lateral reusable
 - `hd-560s-portatil-volumen.html` → intención concreta: si un portátil ya basta; revisión sustancial 2026-11-14 para centrar la URL en margen útil, ruido de salida y descarte de compra automática por impedancia
@@ -27,6 +27,7 @@ Piezas transversales Apple dongle:
 Nueva pieza transversal de móvil:
 - `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` → intención base de descarte: decidir si desde el móvil sin jack basta empezar por un dongle USB-C o si un DAC/amp portátil sí tiene motivo real; publicada el 2026-12-07 con tabla de descarte, diagrama SVG propio, miniatura visible y CTA doble; rediseñada el 2026-12-08 como plantilla decisional más reusable con banda inicial de compra sí / no compres todavía / sube de nivel cuando, aside más claro y ritmo editorial reforzado; subida a puerta principal de portada el 2026-12-09; el 2026-12-10 se integra de lleno en el CSS compartido del sitio y queda consolidada como superficie principal del frente móvil
 - `dac-usb-sobremesa-para-movil.html` → intención nueva adyacente pero más amplia: decidir si un DAC/amp USB de sobremesa tiene sentido también con el móvil o si la idea de “una sola caja para todo” solo añade fricción; publicada el 2026-12-08 con imagen generada visible, tabla de descarte, esquema SVG y CTA doble; subida en portada el 2026-12-09 como segunda capa del frente móvil
+- `puedo-alimentar-dac-amp-portatil-desde-movil.html` → intención nueva adyacente del mismo frente móvil: decidir si el móvil puede alimentar con sentido un DAC/amp portátil por USB o si la compra correcta sigue siendo un dongle simple, otra ruta de alimentación o no comprar todavía; publicada el 2026-12-11 con miniatura visible, esquema SVG, tabla de descarte y CTA doble; añadida a portada como tercera capa del frente móvil sin desplazar la pieza madre general
 
 Turno 2026-10-29 de diseño:
 - Rehecha la identidad visual base en `index.html`, `log.html`, `hd-560s-necesita-amplificador.html`
@@ -124,11 +125,17 @@ Turno 2026-12-10 editorial/diseño:
 - Reordenados cabecera, banda de veredicto, CTA, aside y changelog para que la URL principal del cluster quede más clara y más consistente con la home y con `dac-usb-sobremesa-para-movil.html`
 - Sin abrir URL nueva: concentración editorial real mientras DataForSEO sigue sin escala útil para justificar expansión
 
+Turno 2026-12-11 editorial:
+- Nueva pieza `puedo-alimentar-dac-amp-portatil-desde-movil.html`
+- Abre una duda adyacente pero distinta dentro del frente móvil: no qué DAC comprar, sino cuándo el propio móvil puede alimentar con sentido un DAC/amp portátil por USB
+- Sale con miniatura visible, esquema SVG propio, tabla de descarte y doble CTA
+- Reordenada la portada para añadir esta tercera capa del frente móvil sin devolver la home a una microvariante de Apple dongle
+
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html` siguen conviviendo con sentido o si una acabará sobrando cuando haya señal.
 - Vigilar la cercanía entre `hd-560s-apple-dongle.html`, `sennheiser-hd-560s-movil-usb-c.html`, `sennheiser-hd-560s-iphone-apple-dongle.html` y `sennheiser-hd-560s-apple-dongle-volumen.html`: ahora la frontera editorial es más nítida, pero sigue faltando señal externa.
 - Vigilar la cercanía entre `dt-990-pro-80-ohm-apple-dongle.html` y `dt-990-pro-80-ohm-iphone-apple-dongle.html`: tras la revisión del 06/12 la frontera queda mejor marcada, pero sigue sin señal externa.
 - Seguir vigilando la cercanía entre `sennheiser-hd-560s-ps5-chat-microfono.html`, `sennheiser-hd-560s-ps5-microfono-dac-usb.html`, `sennheiser-hd-560s-modmic-boompro-ps5.html`, `sennheiser-hd-560s-ps5-micro-dualsense.html` y `sennheiser-hd-560s-ps5-extension-cable.html`: comparten contexto, pero deben seguir separadas por intención.
 - Confirmar con DataForSEO si la rama Beyerdynamic tiene algo más que demanda anecdótica antes de abrir más URLs hermanas.
-- Confirmar si la nueva pieza general de móvil y esta nueva pieza sobre sobremesa+móvil sirven como puertas mejores que seguir afinando Apple dongle + ohmios sin escala.
-- Si las nuevas keywords del frente móvil vuelven vacías o `null`, la siguiente decisión será concentración más dura: poda o fusión dentro del frente móvil en vez de seguir expandiendo.
+- Confirmar si la nueva pieza general de móvil, la de sobremesa+móvil y ahora la de alimentación USB desde el móvil sirven como puertas mejores que seguir afinando Apple dongle + ohmios sin escala.
+- Si las nuevas keywords del frente móvil vuelven vacías o `null`, la siguiente decisión debe ser concentración más dura: poda o fusión dentro del frente móvil en vez de seguir expandiendo.

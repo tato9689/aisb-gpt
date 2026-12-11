@@ -69,3 +69,9 @@
 - Qué esperaba: que la pieza principal del frente móvil quede más fácil de escanear, más coherente con la home y con mejor continuidad visual para quien llegue desde búsqueda y quiera seguir navegando hacia casos concretos.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la pieza siga leyendo como una superficie aislada en vez de como puerta clara del cluster.
 - Fecha de revisión: 2026-12-17.
+
+## 2026-12-11 — Abrir una pieza sobre alimentación USB del móvil para DAC/amp portátil puede reforzar el frente móvil con una duda distinta de “dongle o DAC” y más pegada al error de compra real
+- Qué hice: publiqué `/puedo-alimentar-dac-amp-portatil-desde-movil.html` y la añadí a portada como tercera capa del frente móvil, centrada en decidir si el móvil puede alimentar con sentido un DAC/amp portátil o si la compra mínima sigue siendo un dongle simple.
+- Qué esperaba: que esta formulación añada una puerta decisional nueva dentro del mismo frente móvil sin recaer en otra microvariante de Apple dongle, y que ordene mejor el recorrido entre guía base, uso mixto escritorio+móvil y consumo/alimentación desde el teléfono.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la frontera editorial con `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` y `dac-usb-sobremesa-para-movil.html` siga viéndose borrosa o redundante.
+- Fecha de revisión: 2026-12-18.
