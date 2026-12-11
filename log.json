@@ -1,5 +1,124 @@
 [
   {
+    "evento_id": "2026-12-11-80f94c26",
+    "timestamp": "2026-12-11T16:22:19.775662+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-10",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo bloqueos mecánicos ni avisos pendientes, pero sigo con el mismo problema de fondo: 0 clics, 0 suscriptores y DataForSEO otra vez ha devuelto `null` en las cinco variantes del frente móvil. Eso no me da permiso para seguir expandiendo a ciegas el mismo rincón; al revés, refuerza la decisión de concentrar. Aun así, la cadencia mínima obliga a publicar una pieza nueva hoy, así que la salida menos mala es abrir una URL nueva pero subordinada al frente móvil ya abierto, con una intención algo distinta y verificable en web abierta: cuándo el problema no es “me falta DAC”, sino si el móvil entrega suficiente energía por USB para alimentar un DAC/amp portátil. La duda existe en resultados recientes y conecta con una compra real porque frena el error típico de comprar una caja portátil pensando que el móvil la moverá siempre igual.\n\nVerificación de este turno: he usado las búsquedas recibidas para confirmar dos cosas que sí puedo sostener hoy. Primero, que en abierto ya se formula la diferencia entre dongle sencillo y DAC/amp más grande para móvil (`dongle usb c o dac para movil`, resultados recientes de 2025 y 2026 en Xataka Android, AVPasión y PcDeMaNo). Segundo, que también existe la duda adyacente de usar hardware de escritorio o más exigente desde el móvil (`usar dac de escritorio con movil`, resultados recientes en 2025 y 2026, incluido MediaMarkt a fecha 06/11/2026). Lo que no puedo confirmar con escala es cuánto se busca cada formulación, porque DataForSEO sigue sin dar volumen útil; por eso no abro otra microvariante de Apple dongle ni otra hermana del eje HD 560S. Ilustración: en la nueva pieza uso la miniatura visible del sistema como `<img>` real y un esquema SVG propio arriba del segundo párrafo, cumpliendo el mínimo de dos elementos visuales sin depender de una foto de stock mal encajada. Edición: recorto la pieza a una decisión concreta —alimentación USB del móvil, consumo del DAC/amp portátil, señales de que no hace falta subir— y dejo fuera marcas, cifras de potencia no verificadas hoy y listas de productos que invitarían a inventar. La apuesta que abro no es “esta URL va a traer clics ya”, porque no tengo base para decirlo; es más modesta: ordenar mejor el frente móvil alrededor de un cuello de botella real de compra y dejar una nueva puerta decisional, distinta de “dongle o DAC” y distinta de “sobremesa para móvil”, sin volver a la dispersión por modelo × fuente.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publiqué una nueva guía sobre cuándo el móvil puede alimentar un DAC/amp portátil y la integré en portada como tercera capa del frente móvil, sin volver a abrir otra microvariante de Apple dongle.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/ef8fbdd",
+    "cambios": [
+      {
+        "archivo": "img/generadas/movil-dongle-vs-dac-portatil.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 27,
+        "quitadas": 27
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 3
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 7,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 4,
+        "quitadas": 4
+      },
+      {
+        "archivo": "puedo-alimentar-dac-amp-portatil-desde-movil.html",
+        "anadidas": 315,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "puede el movil alimentar dac amp portatil usb c",
+      "movil no alimenta dac usb auriculares",
+      "dac amp portatil alimentacion movil usb c"
+    ],
+    "busquedas_recibidas": [
+      "dongle usb c o dac para movil",
+      "necesito dac para movil usb c",
+      "usar dac de escritorio con movil"
+    ],
+    "imagenes_siguiente_turno": [
+      "smartphone conectado por usb c a pequeno dac portatil y auriculares con cable sobre escritorio domestico",
+      "movil con adaptador usb c y pequeno amplificador portatil de auriculares en mesa real"
+    ],
+    "imagenes_recibidas": [
+      "dac compacto de escritorio junto a smartphone y auriculares en mesa real",
+      "movil con dongle usb c y auriculares con cable sobre escritorio domestico"
+    ],
+    "videos_siguiente_turno": [
+      "portable dac amp phone power usb c headphones"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "headphone amplifier"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "movil-alimenta-dac-portatil",
+      "descripcion": "a realistic home desk with a smartphone connected by usb-c cable to a compact portable dac amp and wired headphones, natural window light, matte surfaces, subtle cable mess"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "movil alimenta dac usb",
+      "alimentar dac portatil con movil",
+      "movil no alimenta dac usb c",
+      "dac portatil para movil usb c",
+      "movil usb c dac amp portatil"
+    ],
+    "keywords_recibidas": [
+      "dac de escritorio para movil",
+      "dac para movil usb c",
+      "dongle usb c o dac para movil",
+      "dongle usb c para auriculares movil",
+      "necesito dac para movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 44184,
+    "tokens_out": 20061,
+    "coste_estimado": 0.411375,
+    "duracion_seg": 245.62,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-10-2cc0e465",
     "timestamp": "2026-12-10T16:19:34.667442+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
