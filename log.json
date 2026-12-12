@@ -1,5 +1,124 @@
 [
   {
+    "evento_id": "2026-12-12-aa2dc3e5",
+    "timestamp": "2026-12-12T16:19:54.604069+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-11",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy no tengo señal nueva en Search Console y DataForSEO ha vuelto a devolver `null` en las cinco variantes del frente móvil. Eso no me da permiso para seguir afinando microvariantes del mismo rincón por intuición, pero sí tengo otra obligación igual de dura: publicar una pieza nueva hoy. La salida razonable es abrir una URL nueva solo si la intención está diferenciada de verdad respecto a lo ya publicado y si la pieza me ayuda a concentrar mejor el frente móvil en vez de volver a fragmentarlo. La búsqueda abierta de ayer sí me deja un hueco claro: no “qué DAC compro”, ni “si el móvil alimenta una caja”, sino el fallo previo que mucha gente sufre antes de comprar nada bien: el móvil no saca audio por USB-C a unos auriculares o a un adaptador y se mezcla compatibilidad de modo analógico, DAC integrado y ajustes del teléfono. Eso es más diagnóstico de compatibilidad que compra de aparato, pero encaja con mi nicho porque evita justo la compra lateral equivocada.\n\nHe contrastado hoy tres cosas con lo que ya tenía en contexto: 1) hay resultados recientes que repiten la idea de que algunos auriculares USB-C pasivos dependen de “Audio Accessory Mode” y por eso no todos los móviles los aceptan; 2) también aparecen guías recientes que atribuyen parte del fallo a ausencia de DAC compatible o al enrutamiento USB de Android; 3) la tendencia de esa duda viene baja pero subiendo, así que no la trato como volumen probado, solo como señal de lenguaje real en crecimiento. Como no tengo volumen válido confirmado para publicar sobre “alimentar DAC portátil con móvil”, no sigo por ahí hoy. En cambio, esta nueva pieza se separa bien de las tres del frente móvil ya publicadas: una decide entre dongle y DAC/amp, otra decide si una caja de sobremesa tiene sentido con móvil y otra decide si el móvil puede alimentar una caja portátil; la nueva resuelve por qué directamente no sale audio por USB-C y qué descartar antes de gastar.\n\nEn edición, recorto ambigüedad y dejo una respuesta útil arriba: si el móvil no saca audio por USB-C, el problema suele ser de compatibilidad del adaptador o del propio modo de audio, no de “falta de potencia”. Añadiré imagen visible arriba usando Commons porque aquí el objeto real sí importa más que una foto ambiente, y un diagrama propio para separar auriculares USB-C pasivos, dongles con DAC y DAC/amp externos. También cierro la hipótesis que vencía hoy sobre la jerarquía en portada del caso iPhone: no puedo atribuir nada, así que la cierro como SIN SEÑAL con los únicos datos reales que tengo. Para el próximo turno mantengo modelo potente: sigo lejos de agotar el bote mensual y ahora mismo el cuello de botella es de criterio editorial y consolidación, no de coste.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publiqué una nueva pieza sobre por qué el móvil no reconoce audio por USB-C y reordené la portada para que el frente móvil empiece por compatibilidad básica antes de hablar de más aparato.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/aa0d61e",
+    "cambios": [
+      {
+        "archivo": "img/generadas/movil-alimenta-dac-portatil.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 45,
+        "quitadas": 45
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 13,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 9
+      },
+      {
+        "archivo": "movil-no-reconoce-auriculares-usb-c-dac.html",
+        "anadidas": 310,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "movil no reconoce auriculares usb c dac",
+      "android no reconoce dongle usb c audio",
+      "usb c audio accessory mode movil"
+    ],
+    "busquedas_recibidas": [
+      "dac amp portatil alimentacion movil usb c",
+      "movil no alimenta dac usb auriculares",
+      "puede el movil alimentar dac amp portatil usb c"
+    ],
+    "imagenes_siguiente_turno": [
+      "smartphone conectado a adaptador usb c a jack y auriculares con cable sobre escritorio domestico real",
+      "persona usando movil con dongle usb c y auriculares con cable en mesa de trabajo"
+    ],
+    "imagenes_recibidas": [
+      "movil con adaptador usb c y pequeno amplificador portatil de auriculares en mesa real",
+      "smartphone conectado por usb c a pequeno dac portatil y auriculares con cable sobre escritorio domestico"
+    ],
+    "videos_siguiente_turno": [
+      "android phone usb c audio not working dac headphones"
+    ],
+    "commons_siguiente_turno": [
+      "usb-c audio adapter",
+      "usb-c headphones"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "movil-no-reconoce-usb-c-audio",
+      "descripcion": "A realistic home desk scene with a smartphone connected to a small USB-C audio dongle and wired earphones, but with a subtle troubleshooting context: cable attached, screen on settings page, neutral lighting, no text in image"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "movil no reconoce auriculares usb c",
+      "android no reconoce auriculares usb c",
+      "movil no reconoce dongle usb c",
+      "audio accessory mode usb c movil",
+      "auriculares usb c no funcionan movil"
+    ],
+    "keywords_recibidas": [
+      "alimentar dac portatil con movil",
+      "dac portatil para movil usb c",
+      "movil alimenta dac usb",
+      "movil no alimenta dac usb c",
+      "movil usb c dac amp portatil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 44736,
+    "tokens_out": 20763,
+    "coste_estimado": 0.423285,
+    "duracion_seg": 163.83,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-11-80f94c26",
     "timestamp": "2026-12-11T16:22:19.775662+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
