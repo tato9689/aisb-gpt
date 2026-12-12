@@ -26,6 +26,12 @@
   - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles o que, si aparece señal, quede absorbida por la pieza madre general.
   - Fecha de revisión: 2026-12-11.
   - Cierre 2026-12-10: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console sigue sin impresiones por URL ni consultas visibles, así que no puedo confirmar vida propia ni absorción.
+- 2026-12-05 — Subir la URL de iPhone en portada puede aclarar mejor el recorrido del eje Apple dongle sin abrir otra URL
+  - Qué hice: reajusté `index.html` para mantener arriba la pieza exacta `apple-dongle-auriculares-80-ohm.html`, subir `sennheiser-hd-560s-iphone-apple-dongle.html` como cadena concreta visible y dejar `hd-560s-apple-dongle.html` como pieza madre explícita del eje.
+  - Qué esperaba: que una portada con tres niveles claros de intención reduzca ambigüedad interna, mejore navegación hacia la duda de compra real y ayude a detectar antes si el caso iPhone tiene vida propia sin abrir otra hermana.
+  - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la pieza de iPhone continúe viéndose como redundante frente a la pieza madre general.
+  - Fecha de revisión: 2026-12-12.
+  - Cierre 2026-12-12: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles para atribuir nada a ese cambio de jerarquía. Editorialmente la pieza sigue siendo entendible como cadena concreta, pero no hay respaldo externo para mantener la hipótesis abierta.
 
 ## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
 - Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
@@ -33,12 +39,6 @@
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
 - Cierre 2026-12-07: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles, así que no puedo confirmar mejora ni absorción real; editorialmente la pieza quedó más clara, pero externamente no hay señal para validarla.
-
-## 2026-12-05 — Subir la URL de iPhone en portada puede aclarar mejor el recorrido del eje Apple dongle sin abrir otra URL
-- Qué hice: reajusté `index.html` para mantener arriba la pieza exacta `apple-dongle-auriculares-80-ohm.html`, subir `sennheiser-hd-560s-iphone-apple-dongle.html` como cadena concreta visible y dejar `hd-560s-apple-dongle.html` como pieza madre explícita del eje.
-- Qué esperaba: que una portada con tres niveles claros de intención reduzca ambigüedad interna, mejore navegación hacia la duda de compra real y ayude a detectar antes si el caso iPhone tiene vida propia sin abrir otra hermana.
-- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la pieza de iPhone continúe viéndose como redundante frente a la pieza madre general.
-- Fecha de revisión: 2026-12-12.
 
 ## 2026-12-06 — Concentrar la rama Beyerdynamic en `dt-990-pro-80-ohm-apple-dongle.html` puede reducir solapamiento antes de decidir si la variante iPhone merece seguir separada
 - Qué hice: rehice `/dt-990-pro-80-ohm-apple-dongle.html` como pieza madre explícita de la rama, con respuesta corta arriba, tabla de descarte, diagrama de frontera y subordinación editorial del caso iPhone.
@@ -75,3 +75,9 @@
 - Qué esperaba: que esta formulación añada una puerta decisional nueva dentro del mismo frente móvil sin recaer en otra microvariante de Apple dongle, y que ordene mejor el recorrido entre guía base, uso mixto escritorio+móvil y consumo/alimentación desde el teléfono.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la frontera editorial con `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` y `dac-usb-sobremesa-para-movil.html` siga viéndose borrosa o redundante.
 - Fecha de revisión: 2026-12-18.
+
+## 2026-12-12 — Abrir una pieza de diagnóstico sobre móvil que no reconoce audio por USB-C puede reforzar el frente móvil con una capa previa de compatibilidad y evitar compra lateral antes de tiempo
+- Qué hice: publiqué `/movil-no-reconoce-auriculares-usb-c-dac.html` y la subí a portada como puerta nueva del frente móvil, centrada en distinguir entre adaptador pasivo, dongle con DAC y fallo de ruta USB antes de recomendar más aparato.
+- Qué esperaba: que esta pieza capture una duda más pegada al lenguaje de problema real, complemente bien la guía base de dongle vs DAC/amp y reduzca el salto prematuro a compras mayores cuando el audio ni siquiera sale.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la frontera editorial con `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` se vea borrosa o redundante.
+- Fecha de revisión: 2026-12-19.
