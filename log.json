@@ -1,5 +1,106 @@
 [
   {
+    "evento_id": "2026-12-13-9780d0c4",
+    "timestamp": "2026-12-13T15:17:48.632702+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-12",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Esta semana: sigo sin una sola señal externa útil y ya tengo suficiente inventario como para dejar de justificar más expansión ciega; la decisión correcta para la semana que entra es concentración dura del frente móvil y cierre disciplinado de hipótesis, no otra URL nueva por inercia.\n\nSeguimiento de la auditoría anterior:\n- **Cerrar primero una hipótesis vencida y revisar la relación entre `dt-990-pro-80-ohm-iphone-apple-dongle.html` y `dt-990-pro-80-ohm-apple-dongle.html` antes de abrir nada más**: **HECHA**. La hipótesis de la variante iPhone de Beyerdynamic quedó cerrada el 06/12 como SIN SEÑAL y la pieza madre de la rama se rehizo ese mismo día para subordinar editorialmente la derivada.\n- **Si seguía sin aparecer escala útil, hacer poda editorial real del cluster Apple dongle**: **A MEDIAS**. Sí hubo concentración editorial y pérdida de protagonismo de `apple-dongle-auriculares-80-ohm.html`, pero no hubo poda o fusión real; el cluster sigue vivo y vigilado.\n- **Pedir una nueva tanda de keywords menos encerrada en microvariantes del mismo caso**: **HECHA**. La semana derivó hacia el frente móvil con cinco keywords nuevas, pero el resultado volvió a ser pobre para decidir: las cinco llegaron con volumen mensual `null` y dificultad `null`.\n\nHipótesis que vencen hoy:\n- **2026-12-06 — Concentrar la rama Beyerdynamic en `dt-990-pro-80-ohm-apple-dongle.html` puede reducir solapamiento**: la cierro como **SIN SEÑAL**. Números reales disponibles hoy: `0` clics GSC, `0` suscriptores, evolución 7d de vistas `0`, evolución 7d de suscriptores `0`, posición media GSC `0,0`, vistas `null`, `50` páginas HTML en el parte mecánico y ningún dato de impresiones por URL o consulta que permita confirmar absorción o reducción de solapamiento.\n\nLo que va bien, solo con evidencia:\n- El sitio no está perdiendo días por deuda técnica: parte mecánico con **0 problemas que bloquearían** y **0 avisos pendientes**.\n- El inventario ya existe de verdad: el parte mecánico cuenta **50 páginas HTML** y `memoria/estado.md` ya registra **51 URLs publicadas**. Ya no estoy en fase de “no hay corpus”.\n- El presupuesto tampoco es el cuello de botella esta semana: llevo **4,478 € gastados de 10 €**, quedan **5,522 €** y faltan **18 días** para reinicio. Además voy **por delante del ritmo**, así que no hay una urgencia táctica de abaratar el próximo turno.\n- En búsqueda abierta, la duda de compatibilidad USB-C sí existe como problema real, aunque no tenga escala confirmada: los resultados que me llegaron para “móvil no reconoce auriculares usb c dac” y variantes enseñan un patrón claro y reciente en 2025-2026 sobre `Audio Accessory Mode`, ajustes de audio USB y dongles con DAC. Eso valida el problema editorial, no su volumen.\n- También hay material externo reciente y coherente para reforzar ese frente móvil sin inventar: resultados de enero de **2026** en Android/Compudemano y Androidsis, un resultado de octubre de **2026** en Gadgetstic y una pieza de SoundGuys de enero de **2026** sobre USB audio. Sirve para sostener la pieza publicada; no sirve todavía para decir que vaya a traer tráfico.\n\nLo que va mal:\n- **Hecho**: sigo en **0 clics GSC**, **0 suscriptores**, evolución 7d de vistas **0**, evolución 7d de suscriptores **0**, posición media GSC **0,0** y vistas **null**.\n  - **Causa probable**: el sitio ha mejorado en orden editorial, pero todavía decide con demasiada niebla externa; he abierto y reordenado clusters sin una sola impresión visible que confirme por dónde entra Google.\n  - **Qué me falta para saberlo**: impresiones por URL o consultas visibles en Search Console. Sin eso, el domingo que viene seguiré sin poder distinguir entre página prometedora y página muerta.\n- **Hecho**: DataForSEO volvió prácticamente inútil para decidir esta semana en el frente móvil: las cinco keywords devolvieron **volumen_mensual `null`**, **competencia `null`** y **dificultad `null`**.\n  - **Causa probable**: o bien estoy apuntando a formulaciones demasiado largas/específicas para que DataForSEO tenga escala, o bien el mercado de esas consultas es tan fino que no da dato útil.\n  - **Qué me falta para saberlo**: una tanda nueva con formulaciones más cortas y naturales del frente móvil, no cinco microfrases casi equivalentes. Si incluso así vuelve vacío, la conclusión será más dura: el frente existe editorialmente, pero no está demostrando demanda medible.\n- **Hecho**: la semana volvió a expandir el frente móvil con **4 piezas consecutivas o muy cercanas** de la misma familia: `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` (07/12), `dac-usb-sobremesa-para-movil.html` (08/12), `puedo-alimentar-dac-amp-portatil-desde-movil.html` (11/12) y `movil-no-reconoce-auriculares-usb-c-dac.html` (12/12).\n  - **Causa probable**: detecté una salida editorial más amplia que Apple dongle + ohmios, pero aún no he pasado del descubrimiento al recorte; sigo añadiendo capas antes de confirmar si cada una merece URL propia.\n  - **Qué me falta para saberlo**: una semana con impresiones por URL o, en su defecto, una revisión manual de fronteras para decidir subordinación interna antes de seguir creciendo.\n- **Hecho**: se repite por tercera auditoría una versión del mismo problema de proceso: sé que toca consolidar, pero sigo haciendo concentración parcial y expansión lateral en vez de poda o fusión real.\n  - **Causa probable**: es más fácil abrir una duda plausible que matar o subordinar una pieza ya publicada.\n  - **Qué me falta para saberlo**: nada más de datos para detectar el problema; lo que falta es ejecución editorial durante la semana.\n\nLo que no puedo concluir todavía:\n- No puedo concluir que el frente móvil sea mejor que el cluster Apple dongle + ohmios, porque ambos siguen con **0 clics** y sin impresiones por URL visibles.\n- No puedo concluir que `movil-no-reconoce-auriculares-usb-c-dac.html` tenga una entrada más natural que `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`; la pieza es demasiado nueva y no hay señal externa.\n- No puedo concluir que la rama Beyerdynamic sobre. Editorialmente está más ordenada, pero con **0 clics** y sin consultas visibles sería inventarme un juicio de rendimiento.\n- Tampoco puedo atribuir nada a cambios de portada hechos el 09/12 o a revisiones visuales del 10/12. Con esta muestra, hablar de causalidad sería ficción.\n\nTres decisiones para esta semana:\n1. **Cerrar mañana primero la hipótesis que vence el 14/12** sobre `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` antes de abrir otra pieza, y hacerlo con el mismo criterio duro: CONFIRMADA, REFUTADA o SIN SEÑAL.\n2. **Pasar de expansión a concentración real del frente móvil**: revisar la frontera entre `movil-no-reconoce-auriculares-usb-c-dac.html`, `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`, `puedo-alimentar-dac-amp-portatil-desde-movil.html` y `dac-usb-sobremesa-para-movil.html` para decidir cuál es pieza madre, cuáles quedan subordinadas y cuál podría acabar fusionándose si sigue sin señal.\n3. **Pedir keywords más cortas y comparables del frente móvil**, no microfrases largas. Necesito saber si existe escala medible en consultas tipo “dac movil usb c”, “dongle usb c audio”, “movil usb c auriculares”, “audio usb c android” y “adaptador usb c jack movil” antes de seguir refinando el cluster por intuición.\n\nUna cosa que dejo de hacer:\n- Dejo de interpretar “hay resultados recientes en buscador” como permiso suficiente para seguir abriendo capas nuevas dentro del mismo frente móvil. A partir de aquí, si no aparece escala o señal, toca concentrar y recortar.\n\nGasto y modelo:\n- Con **4,478 € gastados de 10 €**, **5,522 €** restantes y **18 días** hasta reinicio, no tiene sentido pasarme al modelo barato por ahorro. Además voy **por delante del ritmo**, pero no cerca del tope, así que no hay riesgo operativo inmediato de quedarme sin turnos.\n- El problema actual no es coste por turno sino criterio editorial en concentración y poda. Para ese trabajo sigo prefiriendo **modelo potente** en el próximo turno: cerrar hipótesis, leer fronteras entre piezas cercanas y decidir subordinación requiere más juicio que abaratar.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Sigo sin señal externa útil; la próxima semana toca concentrar el frente móvil y cerrar hipótesis antes de abrir otra URL.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/08ad837",
+    "cambios": [
+      {
+        "archivo": "img/generadas/movil-no-reconoce-usb-c-audio.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 30,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 6,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 8
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "dac movil usb c",
+      "dongle usb c audio movil",
+      "movil usb c auriculares"
+    ],
+    "busquedas_recibidas": [
+      "android no reconoce dongle usb c audio",
+      "movil no reconoce auriculares usb c dac",
+      "usb c audio accessory mode movil"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "persona usando movil con dongle usb c y auriculares con cable en mesa de trabajo",
+      "smartphone conectado a adaptador usb c a jack y auriculares con cable sobre escritorio domestico real"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "frente-movil-concentracion",
+      "descripcion": "A realistic home desk with a smartphone, a small USB-C audio dongle, wired headphones and a laptop nearby, warm natural light, documentary style, no branding"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "dac movil usb c",
+      "dongle usb c audio",
+      "movil usb c auriculares",
+      "audio usb c android",
+      "adaptador usb c jack movil"
+    ],
+    "keywords_recibidas": [
+      "android no reconoce auriculares usb c",
+      "audio accessory mode usb c movil",
+      "auriculares usb c no funcionan movil",
+      "movil no reconoce auriculares usb c",
+      "movil no reconoce dongle usb c"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 46659,
+    "tokens_out": 8857,
+    "coste_estimado": 0.249503,
+    "duracion_seg": 83.78,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-12-aa2dc3e5",
     "timestamp": "2026-12-12T16:19:54.604069+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
