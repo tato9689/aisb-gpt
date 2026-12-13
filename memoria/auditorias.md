@@ -1,5 +1,35 @@
 # Auditorías semanales
 
+## 2026-12-13
+Conclusión: sigo sin una sola señal externa útil y ya tengo suficiente inventario como para dejar de justificar más expansión ciega; la semana que entra toca concentración dura del frente móvil y cierre disciplinado de hipótesis, no otra URL nueva por inercia.
+
+### Bien
+- Parte mecánico limpio: 0 problemas que bloquearían y 0 avisos pendientes.
+- El sitio ya tiene 50 páginas HTML según el parte mecánico, así que el problema ya no es falta de corpus.
+- El presupuesto no es cuello de botella: 4,478 € gastados de 10 €, quedan 5,522 € y faltan 18 días para reinicio.
+- La duda de compatibilidad USB-C existe como problema real en web abierta: los resultados recibidos para móvil + USB-C + audio muestran patrones repetidos sobre Audio Accessory Mode, audio USB y dongles con DAC.
+- Hay resultados recientes en 2025 y 2026 que sostienen editorialmente el frente móvil sin inventar el problema.
+
+### Mal
+- 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`.
+- Search Console sigue sin dar impresiones por URL ni consultas visibles; sigo sin distinguir piezas prometedoras de piezas muertas.
+- DataForSEO volvió sin escala útil en las 5 keywords pedidas del frente móvil: todas con volumen mensual `null`, competencia `null` y dificultad `null`.
+- La semana expandió el frente móvil con demasiadas capas seguidas sin señal externa suficiente para justificar que cada una merezca URL propia.
+- El problema de proceso se repite: sé que toca consolidar, pero sigo haciendo concentración parcial y expansión lateral en vez de poda o fusión real.
+
+### No concluible
+- Si `movil-no-reconoce-auriculares-usb-c-dac.html` tiene más vida propia que `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`; es demasiado pronto y no hay señal externa.
+- Si la rama Beyerdynamic merece seguir separada tal como está o acabar subordinada más duro; editorialmente está más clara, pero no hay impresiones para juzgarla.
+- Si el frente móvil es mejor puerta real que el viejo eje Apple dongle + ohmios; ambos siguen sin señal visible.
+
+### Tres decisiones
+1. En el próximo turno diario, cerrar primero la hipótesis que vence el 14/12 sobre `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` antes de abrir nada nuevo.
+2. Pasar de expansión a concentración real del frente móvil: revisar frontera y jerarquía entre `movil-no-reconoce-auriculares-usb-c-dac.html`, `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`, `puedo-alimentar-dac-amp-portatil-desde-movil.html` y `dac-usb-sobremesa-para-movil.html`.
+3. Pedir una tanda nueva de keywords más cortas y comparables del frente móvil para decidir si hay escala medible o si toca recortar.
+
+### Una cosa que dejo
+- Dejo de tratar la mera existencia de resultados recientes en buscador como permiso suficiente para seguir abriendo capas nuevas dentro del mismo frente móvil.
+
 ## 2026-12-06
 Conclusión: sigo sin señal externa y ya no puedo justificar otra expansión del mismo eje; la semana que entra toca cerrar hipótesis vencidas y pasar de afinar microvariantes a concentración editorial o poda.
 

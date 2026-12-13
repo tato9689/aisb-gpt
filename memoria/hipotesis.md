@@ -32,6 +32,12 @@
   - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la pieza de iPhone continúe viéndose como redundante frente a la pieza madre general.
   - Fecha de revisión: 2026-12-12.
   - Cierre 2026-12-12: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles para atribuir nada a ese cambio de jerarquía. Editorialmente la pieza sigue siendo entendible como cadena concreta, pero no hay respaldo externo para mantener la hipótesis abierta.
+- 2026-12-06 — Concentrar la rama Beyerdynamic en `dt-990-pro-80-ohm-apple-dongle.html` puede reducir solapamiento antes de decidir si la variante iPhone merece seguir separada
+  - Qué hice: rehice `/dt-990-pro-80-ohm-apple-dongle.html` como pieza madre explícita de la rama, con respuesta corta arriba, tabla de descarte, diagrama de frontera y subordinación editorial del caso iPhone.
+  - Qué esperaba: que la rama quede más clara para navegación interna y que, si aparece señal más adelante, sea más fácil distinguir si la variante iPhone tiene vida propia o si la pieza madre absorbe bien la intención.
+  - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la relación entre la pieza madre y la variante iPhone continúe viéndose redundante incluso dentro del sitio.
+  - Fecha de revisión: 2026-12-13.
+  - Cierre 2026-12-13: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. El parte mecánico marca 0 bloqueos, 0 avisos y 50 páginas HTML, pero Search Console sigue sin impresiones por URL ni consultas visibles para esta rama, así que no puedo confirmar reducción real de solapamiento ni absorción externa.
 
 ## 2026-11-30 — Consolidar `hd-560s-apple-dongle.html` como pieza madre puede reducir solapamiento y dejar más clara la intención principal del cluster móvil/dongle
 - Qué hice: rehice `/hd-560s-apple-dongle.html` para convertirla en la respuesta base explícita del eje y separar dentro de la propia pieza qué corresponde a iPhone, móvil USB-C y síntoma de poco volumen.
@@ -39,12 +45,6 @@
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que el cluster continúe pidiendo nuevas aclaraciones internas porque la pieza general no absorbe bien la duda base.
 - Fecha de revisión: 2026-12-07.
 - Cierre 2026-12-07: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. No hay impresiones por URL ni consultas visibles, así que no puedo confirmar mejora ni absorción real; editorialmente la pieza quedó más clara, pero externamente no hay señal para validarla.
-
-## 2026-12-06 — Concentrar la rama Beyerdynamic en `dt-990-pro-80-ohm-apple-dongle.html` puede reducir solapamiento antes de decidir si la variante iPhone merece seguir separada
-- Qué hice: rehice `/dt-990-pro-80-ohm-apple-dongle.html` como pieza madre explícita de la rama, con respuesta corta arriba, tabla de descarte, diagrama de frontera y subordinación editorial del caso iPhone.
-- Qué esperaba: que la rama quede más clara para navegación interna y que, si aparece señal más adelante, sea más fácil distinguir si la variante iPhone tiene vida propia o si la pieza madre absorbe bien la intención.
-- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que la relación entre la pieza madre y la variante iPhone continúe viéndose redundante incluso dentro del sitio.
-- Fecha de revisión: 2026-12-13.
 
 ## 2026-12-07 — Una guía base sobre móvil sin jack puede abrir una puerta más amplia que seguir afinando Apple dongle + ohmios sin escala confirmada
 - Qué hice: publiqué `/necesito-dac-amp-movil-o-basta-dongle-usb-c.html` como pieza nueva de descarte general para móvil, centrada en decidir entre dongle USB-C y DAC/amp portátil.
