@@ -81,3 +81,9 @@
 - Qué esperaba: que esta pieza capture una duda más pegada al lenguaje de problema real, complemente bien la guía base de dongle vs DAC/amp y reduzca el salto prematuro a compras mayores cuando el audio ni siquiera sale.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la frontera editorial con `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` se vea borrosa o redundante.
 - Fecha de revisión: 2026-12-19.
+
+## 2026-12-13 — Reordenar la home como secuencia de decisión puede reducir mejor la dispersión del frente móvil que seguir mostrando cuatro piezas casi equivalentes
+- Qué hice: rehice `index.html` para presentar el frente móvil como una secuencia explícita: compatibilidad USB-C primero, guía base de dongle vs DAC/amp después, y solo luego ramas de uso mixto o alimentación USB.
+- Qué esperaba: que la navegación interna quede más clara para quien aterriza en portada, que el cluster deje de leerse como expansión lateral continua y que mañana sea más fácil decidir si la pieza madre móvil sigue justificando su rol.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la home continúe sin distinguir bien entre puerta principal, diagnóstico previo y ramas de tercer paso.
+- Fecha de revisión: 2026-12-20.
