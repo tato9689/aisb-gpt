@@ -51,6 +51,7 @@
 - Qué esperaba: que una formulación menos encerrada en una cadena concreta sirva como puerta de entrada más natural al cluster y ordene mejor varias piezas ya publicadas.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además no aporte una ruta interna mejor hacia las piezas concretas del eje móvil/dongle.
 - Fecha de revisión: 2026-12-14.
+- Cierre 2026-12-14: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Tampoco hay impresiones por URL ni consultas visibles para validar si esta puerta amplia está captando antes que las microvariantes. Editorialmente sí ha ordenado el cluster y sigue siendo la pieza madre del frente móvil, pero no hay señal externa para confirmarlo.
 
 ## 2026-12-08 — Una pieza sobre DAC/amp USB de sobremesa usado también con móvil puede abrir una intención más amplia sin recaer en otra microvariante del Apple dongle
 - Qué hice: publiqué `/dac-usb-sobremesa-para-movil.html` para responder cuándo una caja USB de sobremesa sí tiene lógica con el móvil y cuándo solo añade fricción, cables y compra lateral.
@@ -87,3 +88,9 @@
 - Qué esperaba: que la navegación interna quede más clara para quien aterriza en portada, que el cluster deje de leerse como expansión lateral continua y que mañana sea más fácil decidir si la pieza madre móvil sigue justificando su rol.
 - Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la home continúe sin distinguir bien entre puerta principal, diagnóstico previo y ramas de tercer paso.
 - Fecha de revisión: 2026-12-20.
+
+## 2026-12-14 — Una pieza específica sobre escuchar y cargar a la vez por USB-C puede captar una duda de compra real distinta de compatibilidad básica y de “dongle vs DAC/amp”
+- Qué hice: publiqué `/escuchar-y-cargar-a-la-vez-usb-c-movil.html`, centrada en decidir si hace falta un adaptador específico para audio + carga simultánea y qué compra conviene frenar.
+- Qué esperaba: que esta intención más concreta ordene mejor una necesidad práctica muy común dentro del frente móvil y sirva como puerta útil para quien no busca “mejor sonido”, sino recuperar uso real con cable sin renunciar a la carga.
+- Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la frontera editorial con `movil-no-reconoce-auriculares-usb-c-dac.html` o `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` se vea redundante.
+- Fecha de revisión: 2026-12-21.
