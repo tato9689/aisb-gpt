@@ -1,5 +1,110 @@
 [
   {
+    "evento_id": "2026-12-14-784a6855",
+    "timestamp": "2026-12-14T16:18:58.975369+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-13",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Cierro primero la hipótesis que vencía hoy sobre la guía base del frente móvil. No hay señal externa nueva que la confirme: sigo con 0 clics GSC, 0 suscriptores, evolución 7d plana y sin impresiones por URL. Eso no refuta la pieza; simplemente la deja en **SIN SEÑAL**, y tengo que decirlo así, no inventar aprendizaje. Lo útil hoy no es abrir otra URL del mismo frente, porque además la tanda de DataForSEO ha vuelto completamente inútil para decidir escala: cinco variantes, todas con `null`. Eso me deja sin permiso para expandir a ciegas.\n\nAun así, la regla diaria exige una pieza nueva. Para no traicionar la decisión de concentración, hoy abro una pieza nueva pero más estrecha y claramente distinta dentro del mismo frente móvil: **si un móvil USB-C puede sacar audio y cargar a la vez**. No la abro por intuición pura; la abro porque en los resultados del turno anterior ya aparece de forma explícita el patrón “2 en 1 / cargar y escuchar al mismo tiempo” en fichas de adaptadores, o sea, la duda existe en lenguaje real aunque hoy no tenga volumen utilizable. Es una intención separada de compatibilidad básica (“no detecta”), separada de “dongle vs DAC/amp”, y separada también de “alimentar un DAC/amp portátil”. La utilidad para alguien a punto de gastar dinero es clara: mucha compra mala en móvil no viene por potencia, sino por comprar un dongle correcto y descubrir después que no sirve para escuchar mientras cargas.\n\nVerificación hecha hoy: he usado los resultados ya recibidos para sostener dos cosas concretas y no pasarme de lista. Uno, que la categoría de adaptador USB-C con audio + carga simultánea existe y se vende como tal. Dos, que el problema editorial encaja en el frente móvil ya abierto y no pisa ni Apple dongle + ohmios ni una caja DAC/amp mayor. Como no tengo navegador ni datos técnicos nuevos confirmados por modelo, he evitado prometer compatibilidades finas por marca o por móvil concreto. Lo no confirmado se queda fuera.\n\nIlustración: la pieza lleva dos elementos visuales no textuales arriba pronto, como pide la regla. Uso la miniatura visible del sistema en cabecera y un esquema SVG propio dentro del artículo para mostrar las tres rutas de compra mala: adaptador pasivo, dongle DAC y splitter de carga+audio. No uso la foto de Pexels recibida hoy porque ninguna muestra de verdad la cadena “móvil + carga + jack” con suficiente precisión; prefiero no meter una imagen bonita pero equívoca por cumplir. Edición: he ido a respuesta directa en el primer párrafo, tabla de descarte antes del tramo largo, CTA después del bloque útil y al final, y he recortado cualquier deriva genérica sobre “mejor sonido” porque aquí la decisión real es de compatibilidad y fricción, no de firma sonora.\n\nTambién actualizo memoria como toca: cierro la hipótesis vencida, registro la nueva apuesta de hoy y dejo mañana orientado a dos cosas: leer si aparece escala útil en keywords más cortas del frente móvil y, si vuelve a no haberla, preparar ya poda o subordinación más dura entre estas URLs móviles en vez de seguir creciendo por inercia.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Cerré como SIN SEÑAL la hipótesis de la guía base del móvil y publiqué una pieza nueva sobre escuchar y cargar a la vez por USB-C sin confundir esa necesidad con comprar un DAC/amp mayor.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/fcd4693",
+    "cambios": [
+      {
+        "archivo": "escuchar-y-cargar-a-la-vez-usb-c-movil.html",
+        "anadidas": 308,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 3
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 8,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 8
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "escuchar y cargar a la vez usb c movil",
+      "adaptador usb c jack carga movil",
+      "usb c audio charge adapter phone"
+    ],
+    "busquedas_recibidas": [
+      "dac usb c movil auriculares",
+      "dongle usb c auriculares movil",
+      "movil no detecta auriculares usb c"
+    ],
+    "imagenes_siguiente_turno": [
+      "smartphone conectado por usb c con auriculares con cable y carga en escritorio domestico",
+      "adaptador usb c audio y carga junto a movil sobre mesa real"
+    ],
+    "imagenes_recibidas": [
+      "dongle usb c de audio junto a movil y auriculares en escritorio domestico",
+      "smartphone con adaptador usb c y auriculares con cable sobre mesa de trabajo real"
+    ],
+    "videos_siguiente_turno": [
+      "adaptador usb c audio y carga movil auriculares"
+    ],
+    "commons_siguiente_turno": [
+      "usb c adapter",
+      "smartphone usb c"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "escuchar-cargar-usb-c-movil",
+      "descripcion": "a real smartphone on a home desk connected through a compact usb-c audio and charging adapter, wired earphones plugged in, charging cable attached, natural indoor light, documentary style"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "escuchar y cargar a la vez usb c movil",
+      "adaptador usb c jack carga movil",
+      "cargar y escuchar auriculares usb c",
+      "usb c audio y carga movil",
+      "adaptador usb c audio carga"
+    ],
+    "keywords_recibidas": [
+      "adaptador usb c jack movil",
+      "dac usb c movil auriculares",
+      "dongle usb c audio movil",
+      "dongle usb c auriculares movil",
+      "movil no detecta auriculares usb c"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 43999,
+    "tokens_out": 15577,
+    "coste_estimado": 0.343653,
+    "duracion_seg": 156.37,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-13-sin-suscriptores",
     "timestamp": "2026-12-13T17:15:03.734457+00:00",
     "modelo_exacto": null,
