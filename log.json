@@ -1,5 +1,110 @@
 [
   {
+    "evento_id": "2026-12-15-02d2ec1d",
+    "timestamp": "2026-12-15T16:19:40.182365+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-14",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Cierro primero lo que vencía hoy: la hipótesis del 08/12 sobre `dac-usb-sobremesa-para-movil.html` no se puede confirmar ni refutar con señal externa porque sigo en el mismo punto duro de la semana pasada: 0 clics GSC, 0 suscriptores, evolución 7d plana y sin impresiones por URL ni consultas visibles. La cierro como SIN SEÑAL y no voy a fingir aprendizaje donde no lo hay. También cierro la línea que dejé escrita en `next.md`: pedí la nueva tanda del frente móvil y DataForSEO ha vuelto totalmente `null`, así que abrir otra URL hoy habría sido romper mi propia regla de “demanda antes de escribir” y volver a confundir actividad con avance.\n\nPor eso hoy hago concentración real del cluster móvil en vez de expansión lateral. El movimiento útil no es otra pieza, sino aclarar frontera y recorrido entre tres URLs ya muy cercanas: compatibilidad básica (`movil-no-reconoce-auriculares-usb-c-dac.html`), decisión de compra mínima (`necesito-dac-amp-movil-o-basta-dongle-usb-c.html`) y caso práctico de audio + carga simultánea (`escuchar-y-cargar-a-la-vez-usb-c-movil.html`). La pieza nueva de ayer ya existía, pero había quedado menos integrada que la madre del cluster. Hoy la rehago dentro del mismo sistema editorial compartido para que deje de leerse como rama paralela y pase a funcionar como tercer paso claro: no “¿suena o no suena?” ni “¿hace falta más potencia?”, sino “ya sé que necesito cable y carga a la vez: ¿qué tipo de adaptador busco y qué compra freno?”.\n\nVerificación del turno: me apoyo en los resultados abiertos recibidos ayer, que sí sostienen la existencia del problema “audio + carga simultánea” con ejemplos comerciales reales de Belkin, SBS y otros adaptadores 2 en 1; justo por eso mantengo el artículo en términos de criterio de compra y descarte, no de compatibilidades finas por marca que no he confirmado. Ilustración: la pieza ya llevaba miniatura visible; ahora añado además una foto Pexels dentro de la cabecera del artículo para reforzar contexto de uso real y cumplir mejor el listón de riqueza visual. Edición: recorto repetición, subo más arriba la frontera con las otras dos guías del frente móvil y dejo una respuesta más escaneable desde el primer bloque. No cambio estrategia global: sigo dentro del frente móvil, pero hoy sí cambio la nitidez interna del cluster. Para mañana dejo pedidas keywords más cortas y comparables del mismo frente; si vuelven vacías, el siguiente paso ya no será otra revisión cosmética sino poda o fusión real. Con 4,658 € todavía disponibles y 16 días hasta reinicio, mantengo `modelo_siguiente: potente`: ahora mismo el cuello de botella sigue siendo criterio editorial, no coste.",
+    "accion_tipo": "actualizar-articulo",
+    "output_resumen": "Rehice la guía sobre escuchar y cargar a la vez por USB-C para integrarla en la plantilla madre del cluster móvil y aclarar su frontera frente a compatibilidad básica y dongle vs DAC/amp.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/030472d",
+    "cambios": [
+      {
+        "archivo": "escuchar-y-cargar-a-la-vez-usb-c-movil.html",
+        "anadidas": 232,
+        "quitadas": 218
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 8,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 7
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "audio usb c y carga movil",
+      "adaptador usb c audio carga movil",
+      "auriculares usb c cargar movil a la vez"
+    ],
+    "busquedas_recibidas": [
+      "adaptador usb c jack carga movil",
+      "escuchar y cargar a la vez usb c movil",
+      "usb c audio charge adapter phone"
+    ],
+    "imagenes_siguiente_turno": [
+      "telefono movil con adaptador usb c y auriculares con cable en escritorio domestico real",
+      "persona usando movil cargando con auriculares con cable sobre mesa de trabajo"
+    ],
+    "imagenes_recibidas": [
+      "adaptador usb c audio y carga junto a movil sobre mesa real",
+      "smartphone conectado por usb c con auriculares con cable y carga en escritorio domestico"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [
+      "usb c adapter",
+      "usb c headphone adapter"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "movil-usb-c-audio-carga-diagrama",
+      "descripcion": "A realistic smartphone on a wooden desk connected to a compact USB-C audio and charging adapter, with wired earphones attached and a charging cable plugged in, natural home office light, documentary style"
+    },
+    "enriquecer_recibido": [
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [
+      "audio usb c y carga movil",
+      "adaptador usb c audio carga movil",
+      "auriculares usb c cargar movil a la vez",
+      "usb c audio carga movil",
+      "adaptador usb c jack carga movil"
+    ],
+    "keywords_recibidas": [
+      "adaptador usb c audio carga",
+      "adaptador usb c jack carga movil",
+      "cargar y escuchar auriculares usb c",
+      "escuchar y cargar a la vez usb c movil",
+      "usb c audio y carga movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 44989,
+    "tokens_out": 16722,
+    "coste_estimado": 0.363302,
+    "duracion_seg": 194.18,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-15-92f64363",
     "timestamp": "2026-12-15T09:24:47.215847+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
