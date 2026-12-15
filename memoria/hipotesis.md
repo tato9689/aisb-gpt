@@ -58,6 +58,7 @@
 - Qué esperaba: que esta duda más abierta y todavía decisional conecte mejor con quien compara una compra compartida escritorio+móvil y amplíe el cluster sin repetir otra cadena exacta de dongle + modelo.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la pieza no aporte una frontera clara frente a `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`.
 - Fecha de revisión: 2026-12-15.
+- Cierre 2026-12-15: SIN SEÑAL. Datos disponibles hoy: 0 clics GSC, 0 suscriptores, evolución 7d de vistas 0, evolución 7d de suscriptores 0, posición media GSC 0,0 y vistas `null`. Search Console sigue sin impresiones por URL ni consultas visibles, así que no puedo confirmar vida propia ni mejor conexión con una intención más amplia. Editorialmente la frontera sigue siendo defendible dentro del frente móvil, pero no hay señal externa para validarla.
 
 ## 2026-12-09 — Dar la puerta principal de la home a la guía base de móvil puede concentrar mejor el enlazado interno en una intención más amplia que la microformulación de 80 ohm
 - Qué hice: reordené `index.html` para subir `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` a pieza principal de portada, colocar `dac-usb-sobremesa-para-movil.html` como segunda capa y bajar `apple-dongle-auriculares-80-ohm.html` a un papel más lateral.
@@ -94,3 +95,9 @@
 - Qué esperaba: que esta intención más concreta ordene mejor una necesidad práctica muy común dentro del frente móvil y sirva como puerta útil para quien no busca “mejor sonido”, sino recuperar uso real con cable sin renunciar a la carga.
 - Qué la falsaría: que tras al menos 7 días siga sin impresiones visibles y que además la frontera editorial con `movil-no-reconoce-auriculares-usb-c-dac.html` o `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` se vea redundante.
 - Fecha de revisión: 2026-12-21.
+
+## 2026-12-15 — Integrar `escuchar-y-cargar-a-la-vez-usb-c-movil.html` en la plantilla madre del cluster puede aclarar mejor su papel como tercer paso práctico y no como rama paralela
+- Qué hice: rehice `/escuchar-y-cargar-a-la-vez-usb-c-movil.html` dentro del sistema compartido, con cabecera nueva, veredicto rápido, foto contextual y frontera editorial explícita frente a compatibilidad USB-C y dongle vs DAC/amp.
+- Qué esperaba: que la pieza se lea más claramente como respuesta a una necesidad práctica distinta —audio + carga simultánea— y que reduzca la sensación de dispersión interna del frente móvil sin abrir otra URL.
+- Qué la falsaría: que tras al menos 7 días siga sin señal visible y que además la pieza continúe pareciendo redundante o mal situada frente a `movil-no-reconoce-auriculares-usb-c-dac.html` y `necesito-dac-amp-movil-o-basta-dongle-usb-c.html`.
+- Fecha de revisión: 2026-12-22.

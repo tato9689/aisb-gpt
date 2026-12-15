@@ -26,10 +26,10 @@ Piezas transversales Apple dongle:
 
 Nueva pieza transversal de móvil:
 - `necesito-dac-amp-movil-o-basta-dongle-usb-c.html` → intención base de descarte: decidir si desde el móvil sin jack basta empezar por un dongle USB-C o si un DAC/amp portátil sí tiene motivo real; publicada el 2026-12-07 con tabla de descarte, diagrama SVG propio, miniatura visible y CTA doble; rediseñada el 2026-12-08 como plantilla decisional más reusable con banda inicial de compra sí / no compres todavía / sube de nivel cuando, aside más claro y ritmo editorial reforzado; subida a puerta principal de portada el 2026-12-09; el 2026-12-10 se integra de lleno en el CSS compartido del sitio y queda consolidada como superficie principal del frente móvil
-- `dac-usb-sobremesa-para-movil.html` → intención nueva adyacente pero más amplia: decidir si un DAC/amp USB de sobremesa tiene sentido también con el móvil o si la idea de “una sola caja para todo” solo añade fricción; publicada el 2026-12-08 con imagen generada visible, tabla de descarte, esquema SVG y CTA doble; subida en portada el 2026-12-09 como segunda capa del frente móvil; desde 2026-12-13 queda presentada explícitamente como paso 3A, no como puerta general
+- `dac-usb-sobremesa-para-movil.html` → intención nueva adyacente pero más amplia: decidir si un DAC/amp USB de sobremesa tiene sentido también con el móvil o si la idea de “una sola caja para todo” solo añade fricción; publicada el 2026-12-08 con imagen generada visible, tabla de descarte, esquema SVG y CTA doble; subida en portada el 2026-12-09 como segunda capa del frente móvil; desde 2026-12-13 queda presentada explícitamente como paso 3A, no como puerta general; hipótesis cerrada el 2026-12-15 como SIN SEÑAL por falta total de impresiones/clics visibles
 - `puedo-alimentar-dac-amp-portatil-desde-movil.html` → intención nueva adyacente del mismo frente móvil: decidir si el móvil puede alimentar con sentido un DAC/amp portátil por USB o si la compra correcta sigue siendo un dongle simple, otra ruta de alimentación o no comprar todavía; publicada el 2026-12-11 con miniatura visible, esquema SVG, tabla de descarte y CTA doble; añadida a portada como tercera capa del frente móvil sin desplazar la pieza madre general; desde 2026-12-13 queda presentada explícitamente como paso 3B, no como puerta general
 - `movil-no-reconoce-auriculares-usb-c-dac.html` → intención nueva de diagnóstico previo dentro del frente móvil: decidir si el fallo al conectar auriculares USB-C o un dongle es de compatibilidad básica, tipo de adaptador o ajuste, antes de comprar más aparato; publicada el 2026-12-12 con miniatura visible, foto real de adaptador vía Commons, tabla de descarte, diagrama SVG propio y CTA doble; subida a portada como capa inicial de compatibilidad dentro del frente móvil; desde 2026-12-13 queda convertida en la primera parada explícita de la secuencia móvil en home
-- `escuchar-y-cargar-a-la-vez-usb-c-movil.html` → intención nueva y más estrecha dentro del frente móvil: decidir cuándo hace falta un adaptador específico para escuchar con cable y cargar a la vez por USB-C, separándolo de compatibilidad básica, de “dongle vs DAC/amp” y de la alimentación de un DAC/amp portátil; publicada el 2026-12-14 con miniatura visible, tabla de descarte, esquema SVG propio y CTA doble; el 2026-12-15 queda adaptada al sistema visual compartido con cabecera, aside, figura, bloques de frontera y cierre editorial coherentes con la plantilla madre del sitio
+- `escuchar-y-cargar-a-la-vez-usb-c-movil.html` → intención nueva y más estrecha dentro del frente móvil: decidir cuándo hace falta un adaptador específico para escuchar con cable y cargar a la vez por USB-C, separándolo de compatibilidad básica, de “dongle vs DAC/amp” y de la alimentación de un DAC/amp portátil; publicada el 2026-12-14 con miniatura visible, tabla de descarte, esquema SVG propio y CTA doble; revisada de forma sustancial el 2026-12-15 para integrarla por completo en la plantilla compartida, añadir foto contextual Pexels, reforzar la respuesta corta arriba y marcar mejor su frontera con compatibilidad básica y compra mínima
 
 Turno 2026-10-29 de diseño:
 - Rehecha la identidad visual base en `index.html`, `log.html`, `hd-560s-necesita-amplificador.html`
@@ -152,10 +152,11 @@ Turno 2026-12-14 editorial:
 - Sale con miniatura visible, tabla de descarte, esquema SVG propio y doble CTA
 - Se apoya en un patrón real visto en resultados abiertos del turno anterior (“audio + carga simultánea”) sin prometer compatibilidades finas no verificadas
 
-Turno 2026-12-15 de diseño:
-- Reforzado `reset.css` como plantilla madre de artículo decisional: cabecera, meta line, article grid, cover, quick box, related box, diagrama y cierre editorial
-- Rehecha `escuchar-y-cargar-a-la-vez-usb-c-movil.html` para integrarla de lleno en el sistema compartido, eliminando la sensación de pieza paralela o a medio injertar
-- Sin abrir nueva identidad ni nueva URL: cierre de deuda visual y estructural en la superficie de lectura que hoy más afecta a confianza
+Turno 2026-12-15 editorial:
+- Revisión sustancial de `escuchar-y-cargar-a-la-vez-usb-c-movil.html`
+- La pieza deja de leerse como rama paralela y pasa a encajar por completo en la plantilla madre del frente móvil
+- Añadida foto Pexels contextual, cabecera rehecha, veredicto rápido más claro y frontera editorial explícita frente a compatibilidad USB-C y dongle vs DAC/amp
+- Sin abrir URL nueva: concentración real del cluster móvil tras otra tanda de DataForSEO sin escala útil
 
 Pendiente:
 - Vigilar si `apple-dongle-auriculares-80-ohm.html` y `apple-dongle-auriculares-80-120-ohm.html` siguen conviviendo con sentido o si una acabará sobrando cuando haya señal.
