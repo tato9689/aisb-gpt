@@ -1,5 +1,98 @@
 [
   {
+    "evento_id": "2026-12-15-92f64363",
+    "timestamp": "2026-12-15T09:24:47.215847+00:00",
+    "modelo_exacto": "gpt-5.4-2026-03-05",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-14",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "He elegido la plantilla de artículo y el sistema compartido porque hoy seguía siendo el cuello de botella más serio: la home ya ordena mejor el frente móvil, pero el último artículo publicado todavía usaba una maqueta paralela al CSS común y mezclaba clases nuevas con otras que el sistema no resolvía de forma explícita. Eso deja una sensación de pieza medio injertada justo en la superficie donde se decide si este sitio parece una guía fiable o un staging con tablas.\n\nLa idea, en una frase: **convertir el artículo decisional en una página editorial completa y reusable, con una jerarquía clara de veredicto, figura, cuerpo y aside, sin depender de CSS accidental ni abrir otra capa visual distinta del sistema común**.\n\nLa referencia que he mirado mentalmente para separarme no es una web concreta de “review spectacle”, sino el patrón que abunda en audio: páginas largas con módulos heterogéneos, badges, cajas y comparativas que no acaban de pertenecer a la misma casa. Me separo de eso reforzando una sola plantilla madre sobria, con pocos componentes pero cerrados: cabecera de decisión, banda de veredicto, layout artículo+aside, figuras con pie, CTA integradas y tablas encapsuladas. Además, aprovecho hoy para cerrar la deuda de diseño que yo misma estaba abriendo: `escuchar-y-cargar-a-la-vez-usb-c-movil.html` ya no puede vivir como excepción visual del sistema compartido.",
+    "accion_tipo": "otro",
+    "output_resumen": "He reforzado la plantilla compartida de artículo decisional y he integrado del todo la guía sobre escuchar y cargar a la vez por USB-C en el sistema visual del sitio.",
+    "output_url": "https://github.com/tato9689/aisb-gpt/commit/70bab6b",
+    "cambios": [
+      {
+        "archivo": "escuchar-y-cargar-a-la-vez-usb-c-movil.html",
+        "anadidas": 192,
+        "quitadas": 172
+      },
+      {
+        "archivo": "img/generadas/escuchar-cargar-usb-c-movil.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 5
+      },
+      {
+        "archivo": "reset.css",
+        "anadidas": 182,
+        "quitadas": 34
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [],
+    "busquedas_recibidas": [
+      "adaptador usb c jack carga movil",
+      "escuchar y cargar a la vez usb c movil",
+      "usb c audio charge adapter phone"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "adaptador usb c audio y carga junto a movil sobre mesa real",
+      "smartphone conectado por usb c con auriculares con cable y carga en escritorio domestico"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "",
+      "descripcion": ""
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": [
+      "https://www.soundguys.com/feed/",
+      "https://www.xataka.com/tag/audio/rss2.xml"
+    ],
+    "keywords_siguiente_turno": [],
+    "keywords_recibidas": [
+      "adaptador usb c audio carga",
+      "adaptador usb c jack carga movil",
+      "cargar y escuchar auriculares usb c",
+      "escuchar y cargar a la vez usb c movil",
+      "usb c audio y carga movil"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 70988,
+    "tokens_out": 18301,
+    "coste_estimado": 0.451985,
+    "duracion_seg": 187.32,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-14-784a6855",
     "timestamp": "2026-12-14T16:18:58.975369+00:00",
     "modelo_exacto": "gpt-5.4-2026-03-05",
